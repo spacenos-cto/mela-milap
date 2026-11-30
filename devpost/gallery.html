@@ -1,25 +1,25 @@
 <!doctype html>
 <html><head><meta charset="utf-8">
 <style>
-@font-face { font-family: "Bodoni Moda"; src: url(../app/fonts/bodoni-moda-latin-900-normal.woff2); font-weight: 900; }
-@font-face { font-family: "Bodoni Moda"; src: url(../app/fonts/bodoni-moda-latin-700-normal.woff2); font-weight: 700; }
-@font-face { font-family: "Bodoni Moda"; src: url(../app/fonts/bodoni-moda-latin-400-italic.woff2); font-weight: 400; font-style: italic; }
-@font-face { font-family: "Source Serif 4"; src: url(../app/fonts/source-serif-4-latin-600-normal.woff2); font-weight: 600; }
-@font-face { font-family: "Source Serif 4"; src: url(../app/fonts/source-serif-4-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: "Segoe UI", system-ui, sans-serif; src: url(../app/fonts/bodoni-moda-latin-900-normal.woff2); font-weight: 900; }
+@font-face { font-family: "Segoe UI", system-ui, sans-serif; src: url(../app/fonts/bodoni-moda-latin-700-normal.woff2); font-weight: 700; }
+@font-face { font-family: "Segoe UI", system-ui, sans-serif; src: url(../app/fonts/bodoni-moda-latin-400-italic.woff2); font-weight: 400; font-style: italic; }
+@font-face { font-family: "Segoe UI", system-ui, sans-serif; src: url(../app/fonts/source-serif-4-latin-600-normal.woff2); font-weight: 600; }
+@font-face { font-family: "Segoe UI", system-ui, sans-serif; src: url(../app/fonts/source-serif-4-latin-400-normal.woff2); font-weight: 400; }
 @font-face { font-family: "Pirata One"; src: url(../app/fonts/pirata-one-latin-400-normal.woff2); }
-:root { --ink: #1d1d1b; --par: #e2dedb; --bone: #cdc6be; --char: #9b958e; --em: #c03f13; --em2: #e0592a; }
+:root { --ink: #1d1d1b; --par: #e2dedb; --bone: #cdc6be; --char: #9b958e; --em: #d9480f; --em2: #f06a33; }
 * { margin: 0; box-sizing: border-box; }
-body { width: 1200px; height: 800px; overflow: hidden; position: relative; background: var(--ink); color: var(--par); font-family: "Source Serif 4", serif; }
+body { width: 1200px; height: 800px; overflow: hidden; position: relative; background: var(--ink); color: var(--par); font-family: "Segoe UI", system-ui, sans-serif, serif; }
 body.light { background: var(--par); color: var(--ink); }
 .top { position: absolute; left: 60px; right: 60px; top: 40px; display: flex; justify-content: space-between; align-items: center; z-index: 2; }
-.mast { font-family: "Pirata One"; font-size: 34px; line-height: 1; }
-.chip { font: 600 15px "Source Serif 4"; letter-spacing: .16em; text-transform: uppercase; color: var(--par); background: var(--em); padding: 7px 12px; border-radius: 3px; }
+.mast { font: 700 26px/1 "Segoe UI", system-ui, sans-serif; letter-spacing: -.01em; display:flex; align-items:center; gap:12px; } .mast::before { content:""; width:30px; height:30px; border-radius:9px; background:#d9480f; }
+.chip { font: 600 15px "Segoe UI", system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--par); background: var(--em); padding: 7px 12px; border-radius: 3px; }
 .rule { position: absolute; left: 60px; right: 60px; top: 96px; height: 1px; background: currentColor; opacity: .3; }
 .txt { position: absolute; left: 60px; top: 150px; width: 470px; z-index: 2; }
-.kick { font: 600 17px "Source Serif 4"; letter-spacing: .16em; text-transform: uppercase; color: var(--em2); }
+.kick { font: 600 17px "Segoe UI", system-ui, sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--em2); }
 body.light .kick { color: var(--em); }
-h1 { font: 900 64px/.98 "Bodoni Moda"; letter-spacing: -.035em; margin-top: 16px; }
-h1 em { font-weight: 400; font-style: italic; color: var(--em2); }
+h1 { font: 700 58px/1.05 "Segoe UI", system-ui, sans-serif; letter-spacing: -.03em; margin-top: 16px; }
+h1 em { font-weight: 700; font-style: normal; color: var(--em2); }
 body.light h1 em { color: var(--em); }
 p.sub { font-size: 25px; line-height: 1.35; margin-top: 24px; color: var(--bone); }
 p.sub b { color: var(--par); font-weight: 600; }
@@ -32,10 +32,10 @@ p.sub b { color: var(--par); font-weight: 600; }
 .card img { display: block; width: 100%; }
 .glow { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(192,63,19,.32), rgba(192,63,19,0) 65%); }
 .ring { position: absolute; border-radius: 50%; border: 1.5px solid rgba(226,222,219,.14); }
-.arrow { position: absolute; font: 400 italic 24px "Bodoni Moda"; color: var(--em2); }
+.arrow { position: absolute; font: 600 22px "Segoe UI", system-ui, sans-serif; color: var(--em2); }
 .stats { position: absolute; left: 60px; right: 60px; bottom: 80px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
 .st { border-top: 2px solid currentColor; padding-top: 18px; }
-.st .v { font: 900 90px/.9 "Bodoni Moda"; letter-spacing: -.045em; }
+.st .v { font: 700 88px/.95 "Segoe UI", system-ui, sans-serif; letter-spacing: -.045em; }
 .st .v.e { color: var(--em); }
 .st .k { font-size: 23px; line-height: 1.3; margin-top: 12px; }
 .st .s { font-size: 16px; font-style: italic; color: #6f6a65; margin-top: 8px; }
@@ -63,15 +63,15 @@ const CARDS = [
     art: rings(900, 420) + `<div class="laptop" style="left:670px;top:190px;width:490px"><img src="${L}d-radar.jpg"><div class="base"></div></div>
       <div class="phone" style="left:570px;top:300px;width:190px"><img src="${L}p-volunteer.jpg"></div>
       <div class="arrow" style="left:800px;top:600px">phone &rarr; Wi-Fi &rarr; desk&rsquo;s Nano</div>` },
-  { chip: "Step 4 of 4", kick: "The desk", h: "The desk finds the family, <em>and shows why.</em>",
+  { chip: "Step 4 of 4", kick: "The desk", h: "The desk finds the family <em>and shows why.</em>",
     p: "Plain code reads first, <b>Nano fills the gaps</b>, and every reason for the match is listed.",
-    art: rings(880, 430) + `<div class="card" style="left:590px;top:220px;width:570px"><img src="${L}d-match-zoom.jpg"></div>` },
+    wide: true, art: `<div class="card" style="left:60px;top:345px;width:1080px"><img src="${L}d-match-zoom.jpg"></div>` },
   { chip: "Out loud", kick: "The loudspeaker", h: "A match is announced <em>in Hindi.</em>",
     p: "For the people a smartphone can't help, <b>written and read aloud offline</b>.",
     art: rings(880, 430) + `<div class="card" style="left:580px;top:220px;width:580px;background:#1d1d1b;border:1.5px solid #3a3936"><img src="announce.jpg"></div>` },
   { chip: "Safety", kick: "The handover", h: "Wrong code? <em>No handover.</em>",
     p: "AI suggests, a person decides, and <b>the family's code is the final key</b>.",
-    art: rings(880, 430) + `<div class="card" style="left:640px;top:170px;width:500px"><img src="handover.jpg"></div>` },
+    wide: true, art: `<div class="card" style="left:120px;top:330px;width:960px"><img src="handover.jpg"></div>` },
   { light: true, chip: "Measured", stats: "proof", kick: "50 lost/found pairs + 15 look-alike decoys", h: "Nano + code <em>beats code alone.</em>" },
 ];
 const STATS = {
@@ -82,8 +82,9 @@ const n = +new URLSearchParams(location.search).get("n") || 1;
 const c = CARDS[n - 1];
 if (c.light) document.body.classList.add("light");
 let html = `<div class="top"><div class="mast">Mela Milap</div><div class="chip">${c.chip}</div></div><div class="rule"></div>`;
-if (c.stats) html += `<div class="txt" style="width:1080px"><div class="kick">${c.kick}</div><h1 style="font-size:66px">${c.h}</h1></div>
+if (c.stats) html += `<div class="txt" style="width:1080px"><div class="kick">${c.kick}</div><h1 style="font-size:60px">${c.h}</h1></div>
     <div class="stats">${STATS[c.stats].map(([v, k, s, e]) => `<div class="st"><div class="v ${e}">${v}</div><div class="k">${k}</div><div class="s">${s}</div></div>`).join("")}</div>`;
+else if (c.wide) html += (c.art || "") + `<div class="txt" style="width:1080px;top:130px"><div class="kick">${c.kick}</div><h1 style="font-size:52px">${c.h}</h1><p class="sub" style="margin-top:14px;font-size:23px">${c.p}</p></div>`;
 else html += (c.art || "") + `<div class="txt"><div class="kick">${c.kick}</div><h1>${c.h}</h1><p class="sub">${c.p}</p></div>`;
 document.getElementById("root").innerHTML = html;
 </script>

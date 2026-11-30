@@ -15,7 +15,7 @@
     .lp-hero { min-height: calc(100vh - 62px); display: grid; grid-template-rows: 1fr auto; gap: 22px; padding: 26px 0 22px; }
     .lp-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 48px; align-items: center; }
     .lp-hero h1 { font: 900 clamp(40px, 4.4vw, 64px)/.94 var(--display); letter-spacing: -.04em; margin: 14px 0 0; }
-    .lp-hero h1 em { font-weight: 400; font-style: italic; color: var(--ember); letter-spacing: -.02em; }
+    .lp-hero h1 em { font-style: normal; color: var(--ember); }
     .lp-hero .lp-lede { font-size: 19px; line-height: 1.38; margin-top: 18px; max-width: 34em; }
     .lp-hero .lp-lede b { font-weight: 600; }
     .lp-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
@@ -38,14 +38,14 @@
     /* Screen 2 */
     .lp-how { min-height: 100vh; padding: 56px 0 28px; display: grid; grid-template-rows: auto 1fr auto auto; gap: 26px; border-top: 2px solid var(--ink); }
     .lp-how h2 { font: 900 clamp(32px, 3.8vw, 54px)/.95 var(--display); letter-spacing: -.035em; margin-top: 10px; }
-    .lp-how h2 em { font-weight: 400; font-style: italic; color: var(--ember); }
+    .lp-how h2 em { font-style: normal; color: var(--ember); }
     .lp-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
     .lp-step { display: grid; grid-template-rows: auto auto auto; gap: 12px; align-content: start; }
     .lp-pic { height: 290px; background: var(--ink); border-radius: var(--r-card); overflow: hidden; display: grid; place-items: start center; padding: 52px 18px 0; position: relative; }
     .lp-pic img { width: 100%; border-radius: 6px 6px 0 0; display: block; }
     .lp-pic.fill img { height: 100%; object-fit: cover; object-position: left top; }
     .lp-pic.ph img { width: 72%; }
-    .lp-pic .n { position: absolute; left: 14px; top: 10px; font: 400 italic 30px/1 var(--display); color: var(--ember); z-index: 1; }
+    .lp-pic .n { position: absolute; left: 14px; top: 10px; font: 700 15px/1 var(--display); letter-spacing: .08em; color: #fff; background: var(--ember); padding: 5px 8px; border-radius: 6px; z-index: 1; }
     .lp-step h3 { font: 700 25px/1.05 var(--display); letter-spacing: -.025em; }
     .lp-step p { font-size: 16.5px; line-height: 1.35; }
     .lp-safe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; background: var(--bone); border-radius: var(--r-card); padding: 18px 22px; }
@@ -112,13 +112,13 @@
       <h2>Four steps. <em>None of them needs the internet.</em></h2>
     </div>
     <div class="lp-steps">
-      <div class="lp-step"><div class="lp-pic"><span class="n">I.</span><img src="landing/gate.jpg" alt="Wristband and family card with reunion code" /></div>
+      <div class="lp-step"><div class="lp-pic"><span class="n">STEP 1</span><img src="landing/gate.jpg" alt="Wristband and family card with reunion code" /></div>
         <h3>A wristband at the gate</h3><p>Elders and kids get a QR band. The family keeps a card with a 4-digit reunion code.</p></div>
-      <div class="lp-step"><div class="lp-pic ph"><span class="n">II.</span><img src="landing/p-beacon.jpg" alt="Pilgrim phone showing a live beacon QR" /></div>
+      <div class="lp-step"><div class="lp-pic ph"><span class="n">STEP 2</span><img src="landing/p-beacon.jpg" alt="Pilgrim phone showing a live beacon QR" /></div>
         <h3>Any phone becomes a beacon</h3><p>"I lost someone", "I found someone" or "I am lost". No signal? It shows a code to scan.</p></div>
-      <div class="lp-step"><div class="lp-pic ph"><span class="n">III.</span><img src="landing/p-volunteer.jpg" alt="Volunteer phone carrying a report to the desk" /></div>
+      <div class="lp-step"><div class="lp-pic ph"><span class="n">STEP 3</span><img src="landing/p-volunteer.jpg" alt="Volunteer phone carrying a report to the desk" /></div>
         <h3>Volunteers borrow the desk's AI</h3><p>A cheap phone carries the report to the desk and uses the laptop's Gemini Nano over Wi-Fi.</p></div>
-      <div class="lp-step"><div class="lp-pic fill"><span class="n">IV.</span><img src="landing/d-match-zoom.jpg" alt="Desk showing a likely match with reasons" /></div>
+      <div class="lp-step"><div class="lp-pic fill"><span class="n">STEP 4</span><img src="landing/d-match-zoom.jpg" alt="Desk showing a likely match with reasons" /></div>
         <h3>Match, announce, hand over</h3><p>The desk shows why it matched, calls the family in Hindi, and checks their code.</p></div>
     </div>
     <div class="lp-safe">

@@ -1,5 +1,5 @@
 // Offline app shell for the volunteer phone (only runs on HTTPS, e.g. Firebase Hosting, or localhost).
-const CACHE = "mela-milap-v4";
+const CACHE = "mela-milap-v5";
 const FILES = ["./", "index.html", "desk.html", "style.css", "manifest.webmanifest", "data/reports.json",
   "sos.html", "study.html", "band.html", "landing.html", "src/band.js", "src/band-page.js", "src/speaker.js", "fonts/bodoni-moda-latin-700-normal.woff2", "fonts/bodoni-moda-latin-900-normal.woff2", "fonts/bodoni-moda-latin-400-italic.woff2", "fonts/source-serif-4-latin-300-normal.woff2", "fonts/source-serif-4-latin-300-italic.woff2", "fonts/source-serif-4-latin-400-normal.woff2", "fonts/source-serif-4-latin-600-normal.woff2", "fonts/source-serif-4-latin-ext-300-normal.woff2", "fonts/pirata-one-latin-400-normal.woff2", "fonts/noto-serif-devanagari-devanagari-400-normal.woff2", "src/phone.js", "src/desk.js", "src/sos.js", "src/beacon.js", "src/icons.js", "src/radar.js", "src/ai.js", "src/ui.js", "src/store.js", "src/link-rtc.js", "src/sync.js", "src/firebase-config.js",
   "src/core/aliases.js", "src/core/fields.js", "src/core/matcher.js", "src/core/rules-extract.js", "src/core/study.js",

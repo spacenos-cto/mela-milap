@@ -5,7 +5,7 @@
 export class Radar {
   constructor(canvas, opts = {}) {
     this.c = canvas; this.g = canvas.getContext("2d");
-    this.color = opts.color || "#1d1d1b"; this.accent = opts.accent || "#c03f13";
+    this.color = opts.color || "#17171a"; this.accent = opts.accent || "#d9480f";
     this.rings = opts.rings ?? 4; this.speed = opts.speed ?? 0.9;          // radians per second
     this.labels = opts.labels ?? true; this.center = opts.center || null;   // label at the centre ("DESK")
     this.blips = new Map(); this.pulses = [];
@@ -71,12 +71,12 @@ export class Radar {
       g.fillStyle = col(0.18 * glow + flash * 0.3); g.beginPath(); g.arc(x, y, 9 + flash * 10, 0, Math.PI * 2); g.fill();
       g.fillStyle = col(glow); g.beginPath(); g.arc(x, y, 3.5, 0, Math.PI * 2); g.fill();
       if (flash) { g.strokeStyle = col(flash); g.lineWidth = 1.5; g.beginPath(); g.arc(x, y, 6 + (1 - flash) * 22, 0, Math.PI * 2); g.stroke(); }
-      if (this.labels && b.label) { g.fillStyle = this.rgba(0.35 + glow * 0.5); g.font = "italic 300 12px \"Source Serif 4\", Georgia, serif"; g.fillText(b.label, x + 8, y - 6); }
+      if (this.labels && b.label) { g.fillStyle = this.rgba(0.35 + glow * 0.5); g.font = "600 11px system-ui, \"Segoe UI\", Roboto, sans-serif"; g.fillText(b.label, x + 8, y - 6); }
     }
     // centre
     g.fillStyle = this.accentRgba(1); g.beginPath(); g.arc(cx, cy, 4.5, 0, Math.PI * 2); g.fill();
     g.strokeStyle = this.accentRgba(0.5 + 0.5 * Math.sin(now / 400)); g.lineWidth = 1.5; g.beginPath(); g.arc(cx, cy, 9, 0, Math.PI * 2); g.stroke();
-    if (this.center) { g.fillStyle = this.rgba(0.7); g.font = "400 11px \"Source Serif 4\", Georgia, serif"; g.textAlign = "center"; g.fillText(this.center, cx, cy + 24); g.textAlign = "start"; }
+    if (this.center) { g.fillStyle = this.rgba(0.7); g.font = "700 11px system-ui, \"Segoe UI\", Roboto, sans-serif"; g.textAlign = "center"; g.fillText(this.center, cx, cy + 24); g.textAlign = "start"; }
   }
   rgba(a) { return this.hexA(this.color, a); }
   accentRgba(a) { return this.hexA(this.accent, a); }
