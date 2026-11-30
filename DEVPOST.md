@@ -108,7 +108,7 @@ Mela Milap is a **Web/Chrome** app built on **Firebase AI Logic hybrid inference
 2. **Borrow-a-Nano:** phones without Nano send their report to the desk over local Wi-Fi (a Node relay or a WebRTC data channel set up by QR code), and the desk runs it on its own Nano. A phone picks the route in this order: its own Nano → the desk's Nano → cloud → an offline queue (`app/src/phone.js`).
 3. **Cloud (Gemini via Firebase AI Logic):** `InferenceMode.ONLY_IN_CLOUD` fills fields for phones that have signal but no desk, and gives a "second look" at uncertain matches (`ai.js:66`, `ai.js:78`, `desk.js:365`).
 4. **Code first, AI fills gaps:** plain code reads every note; Nano only fills empty fields, and its guesses can add points but never veto a match. Measured on 50 test pairs: 74% confident matches with Nano + code vs 60% with code alone, and 0 wrong "strong" matches (`STUDY.md`).
-5. **Other Firebase products:** App Check with reCAPTCHA v3 (`ai.js:18`), Cloud Firestore with an offline persistent cache for syncing desks (`app/src/sync.js:12`), and Firebase Hosting.
+5. **Other Firebase products:** **Cloud Firestore** is the shared list across desks: each desk keeps reports on the laptop, and when signal returns the Sync button pushes its reports and pulls other desks' reports, so a family at Sector 2 can find a person found at Sector 6. The offline persistent cache queues writes made with no signal (`app/src/sync.js:12`). Deployed security rules allow only lost/found reports with fixed fields, text under 2,000 characters, and no deletes (`firestore.rules`). Also used: App Check with reCAPTCHA v3 (`ai.js:18`) and Firebase Hosting.
 
 ### URL to a working demo
 
