@@ -75,7 +75,7 @@ function renderHero() {
     ${url ? `<div class="url">${esc(url)}</div>` : `<p class="small" style="color:var(--ember)">No Wi-Fi found. Turn on a phone hotspot (mobile data off), join it from this laptop, then reload.</p>`}
     ${kpis}
     <div class="row"><button class="btn btn-ghost btn-sm" id="lendOff">${icon("pause", 14)}Stop lending</button>
-      <label class="row small" style="gap:8px; cursor:pointer"><input type="checkbox" id="autoAnn" ${autoAnnounce ? "checked" : ""} style="width:18px;height:18px;accent-color:#d9480f" />Announce new arrivals on the speaker</label></div>`;
+      <label class="row small" style="gap:8px; cursor:pointer"><input type="checkbox" id="autoAnn" ${autoAnnounce ? "checked" : ""} style="width:18px;height:18px;accent-color:#3B82F6" />Announce new arrivals on the speaker</label></div>`;
   $("#lendOff").onclick = () => setLending(false);
   $("#autoAnn").onchange = (e) => { autoAnnounce = e.target.checked; localStorage.setItem("melaMilap.autoAnnounce", autoAnnounce ? "on" : "off"); };
 }
@@ -182,7 +182,7 @@ document.addEventListener("click", (e) => {
       const inResult = !!v.closest("#deskResult");
       store.update(a, { reunited: true, handover: "code verified" }); store.update(b, { reunited: true });
       if (inResult) $("#deskResult").innerHTML = resultTitle("ok", "Reunited. Code verified.", "Marked on the board.");
-    } else { const m = v.closest(".stack").querySelector("[data-msg]"); m.textContent = "Code does not match. Do not hand over. Call the desk supervisor."; m.style.color = "#d9480f"; }
+    } else { const m = v.closest(".stack").querySelector("[data-msg]"); m.textContent = "Code does not match. Do not hand over. Call the desk supervisor."; m.style.color = "#F87171"; }
     return;
   }
   const t = e.target.closest("[data-reunite],[data-reject]"); if (!t) return;

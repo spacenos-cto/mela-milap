@@ -3,52 +3,53 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#e2dedb" />
+  <meta name="theme-color" content="#0A1628" />
   <title>Mela Milap · Lost in a crowd of 660 million, found with no internet</title>
   <meta name="description" content="At the Kumbh Mela, one lost-and-found desk laptop runs Gemini Nano on-device and lends it to every cheap phone nearby, over local Wi-Fi, to reunite families." />
   <link rel="icon" href="icon.svg" />
   <link rel="stylesheet" href="style.css" />
   <style>
     .lp { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
-    .lp-kick { font: 600 14px var(--serif); letter-spacing: .16em; text-transform: uppercase; color: var(--ember); }
+    .lp-kick { font: 500 12.5px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--blue-2); }
     /* Screen 1 */
     .lp-hero { min-height: calc(100vh - 62px); display: grid; grid-template-rows: 1fr auto; gap: 22px; padding: 26px 0 22px; }
     .lp-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 48px; align-items: center; }
-    .lp-hero h1 { font: 900 clamp(40px, 4.4vw, 64px)/.94 var(--display); letter-spacing: -.04em; margin: 14px 0 0; }
-    .lp-hero h1 em { font-style: normal; color: var(--ember); }
+    .lp-hero h1 { font: 700 clamp(38px, 4.2vw, 60px)/1.02 var(--display); letter-spacing: -.045em; margin: 14px 0 0; }
+    .lp-hero h1 em { font-style: normal; color: var(--blue-2); }
     .lp-hero .lp-lede { font-size: 19px; line-height: 1.38; margin-top: 18px; max-width: 34em; }
     .lp-hero .lp-lede b { font-weight: 600; }
     .lp-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
     .lp-ctas .btn { padding: 13px 16px; font-size: 16px; }
     /* product shot: laptop + phone */
     .lp-shot { position: relative; padding: 0 26px 120px 70px; overflow-x: clip; }
-    .lp-laptop { border: 12px solid var(--ink); border-bottom-width: 16px; border-radius: 12px 12px 4px 4px; background: var(--ink); box-shadow: rgba(29,29,27,.28) -8px 14px 28px; }
+    .lp-laptop { border: 12px solid #050B16; border-bottom-width: 16px; border-radius: 12px 12px 4px 4px; background: #050B16; box-shadow: 0 0 0 1px var(--line-2), 0 30px 80px rgba(0,0,0,.55), 0 0 120px rgba(59,130,246,.18); }
     .lp-laptop img { display: block; width: 100%; border-radius: 3px; }
-    .lp-laptop + .lp-base { height: 12px; margin: 0 -26px; background: #2b2a28; border-radius: 0 0 12px 12px; }
-    .lp-phone { position: absolute; left: 0; bottom: 0; width: 29%; border: 7px solid var(--ink); border-radius: 12px; overflow: hidden; background: var(--ink); box-shadow: rgba(29,29,27,.35) -6px 12px 24px; }
+    .lp-laptop + .lp-base { height: 12px; margin: 0 -26px; background: linear-gradient(#1C2B44, #0F1A2C); border-radius: 0 0 12px 12px; box-shadow: 0 0 0 1px var(--line-2); }
+    .lp-phone { position: absolute; left: 0; bottom: 0; width: 29%; border: 7px solid #050B16; border-radius: 22px; overflow: hidden; background: #050B16; box-shadow: 0 0 0 1px var(--line-2), 0 24px 60px rgba(0,0,0,.6); }
+    .lp-phone img { border-radius: 15px; }
     .lp-phone img { display: block; width: 100%; }
-    .lp-tagpill { position: absolute; right: 10px; top: -14px; background: var(--ember); color: var(--parchment); font: 600 13px var(--serif); letter-spacing: .12em; text-transform: uppercase; padding: 7px 11px; border-radius: var(--r-tag); }
-    .lp-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
-    .lp-fact { padding: 16px 20px 0 0; margin-right: 20px; border-right: 1px solid var(--ink); }
+    .lp-tagpill { position: absolute; right: 10px; top: -14px; background: var(--blue); color: #fff; font: 500 12px var(--mono); letter-spacing: .1em; text-transform: uppercase; padding: 7px 11px; box-shadow: 0 6px 20px rgba(59,130,246,.45); border-radius: var(--r-tag); }
+    .lp-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--line); }
+    .lp-fact { padding: 16px 20px 0 0; margin-right: 20px; border-right: 1px solid var(--line); }
     .lp-fact:last-child { border: 0; margin: 0; }
-    .lp-fact .v { font: 900 clamp(34px, 3.6vw, 52px)/.9 var(--display); letter-spacing: -.04em; }
-    .lp-fact .v.em { color: var(--ember); }
+    .lp-fact .v { font: 700 clamp(30px, 3.2vw, 46px)/1 var(--mono); letter-spacing: -.05em; }
+    .lp-fact .v.em { color: var(--blue-2); } .lp-fact .v.am { color: var(--amber); }
     .lp-fact .k { font-size: 16px; line-height: 1.3; margin-top: 8px; }
-    .lp-fact .s { font-size: 13px; color: var(--charcoal); font-style: italic; margin-top: 4px; }
+    .lp-fact .s { font: 500 11px var(--mono); letter-spacing: .04em; color: var(--dim); margin-top: 6px; }
     /* Screen 2 */
-    .lp-how { min-height: 100vh; padding: 56px 0 28px; display: grid; grid-template-rows: auto 1fr auto auto; gap: 26px; border-top: 2px solid var(--ink); }
-    .lp-how h2 { font: 900 clamp(32px, 3.8vw, 54px)/.95 var(--display); letter-spacing: -.035em; margin-top: 10px; }
-    .lp-how h2 em { font-style: normal; color: var(--ember); }
+    .lp-how { min-height: 100vh; padding: 56px 0 28px; display: grid; grid-template-rows: auto 1fr auto auto; gap: 26px; border-top: 1px solid var(--line); }
+    .lp-how h2 { font: 700 clamp(30px, 3.4vw, 46px)/1.05 var(--display); letter-spacing: -.04em; margin-top: 10px; }
+    .lp-how h2 em { font-style: normal; color: var(--blue-2); }
     .lp-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
     .lp-step { display: grid; grid-template-rows: auto auto auto; gap: 12px; align-content: start; }
-    .lp-pic { height: 290px; background: var(--ink); border-radius: var(--r-card); overflow: hidden; display: grid; place-items: start center; padding: 52px 18px 0; position: relative; }
+    .lp-pic { height: 290px; background: linear-gradient(180deg, var(--surface-2), var(--surface)); border: 1px solid var(--line); border-radius: var(--r-card); overflow: hidden; display: grid; place-items: start center; padding: 52px 18px 0; position: relative; }
     .lp-pic img { width: 100%; border-radius: 6px 6px 0 0; display: block; }
     .lp-pic.fill img { height: 100%; object-fit: cover; object-position: left top; }
     .lp-pic.ph img { width: 72%; }
     .lp-pic .n { position: absolute; left: 14px; top: 10px; font: 700 15px/1 var(--display); letter-spacing: .08em; color: #fff; background: var(--ember); padding: 5px 8px; border-radius: 6px; z-index: 1; }
     .lp-step h3 { font: 700 25px/1.05 var(--display); letter-spacing: -.025em; }
     .lp-step p { font-size: 16.5px; line-height: 1.35; }
-    .lp-safe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; background: var(--bone); border-radius: var(--r-card); padding: 18px 22px; }
+    .lp-safe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); padding: 18px 22px; }
     .lp-safe div { font-size: 16.5px; line-height: 1.35; }
     .lp-safe b { display: block; font: 700 20px/1.1 var(--display); letter-spacing: -.02em; margin-bottom: 4px; }
     .lp-try { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
@@ -100,7 +101,7 @@
     <div class="lp-facts">
       <div class="lp-fact"><div class="v">660M</div><div class="k">visits to the 2025 Maha Kumbh, in 45 days</div><div class="s">UP government / PIB</div></div>
       <div class="lp-fact"><div class="v">50,000+</div><div class="k">people lost, then reunited by desks still run on paper</div><div class="s">UP government, Feb 2025</div></div>
-      <div class="lp-fact"><div class="v em">&minus;40%</div><div class="k">mobile 5G speed on peak bathing days</div><div class="s">Ookla, Jan 2025</div></div>
+      <div class="lp-fact"><div class="v am">&minus;40%</div><div class="k">mobile 5G speed on peak bathing days</div><div class="s">Ookla, Jan 2025</div></div>
       <div class="lp-fact"><div class="v em">74%</div><div class="k">families confidently matched with Nano, vs 60% by code alone</div><div class="s">Our test: 50 pairs + 15 decoys, synthetic</div></div>
     </div>
   </section>

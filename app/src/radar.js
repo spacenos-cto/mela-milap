@@ -5,7 +5,7 @@
 export class Radar {
   constructor(canvas, opts = {}) {
     this.c = canvas; this.g = canvas.getContext("2d");
-    this.color = opts.color || "#17171a"; this.accent = opts.accent || "#d9480f";
+    this.color = opts.color || "#BFD6F6"; this.accent = opts.accent || "#60A5FA";
     this.rings = opts.rings ?? 4; this.speed = opts.speed ?? 0.9;          // radians per second
     this.labels = opts.labels ?? true; this.center = opts.center || null;   // label at the centre ("DESK")
     this.blips = new Map(); this.pulses = [];

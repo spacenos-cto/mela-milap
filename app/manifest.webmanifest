@@ -3,7 +3,7 @@
   "short_name": "Mela Milap",
   "start_url": "index.html",
   "display": "standalone",
-  "background_color": "#060b13",
-  "theme_color": "#060b13",
+  "background_color": "#0A1628",
+  "theme_color": "#0A1628",
   "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
 }
