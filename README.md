@@ -4,12 +4,14 @@
 The desk laptop runs Gemini Nano in Chrome and **lends it to volunteer phones that have no on-device AI**, over the desk's own Wi-Fi or hotspot, with no internet.
 When signal returns, desks match across the whole Mela through Firebase (Cloud Firestore + cloud Gemini).
 
-Prototype. Every report in this repo is synthetic. Plan: `N:\_BRAIN\02_Research\borrow-a-nano-plan.md`.
+Prototype. Every report in this repo is synthetic.
+
+**Result (STUDY.md):** on 50 lost/found pairs + 15 look-alike decoys, Gemini Nano + plain code confidently matched **37 of 50 families (74%)** vs **30 (60%)** for code alone, with **0 wrong "likely" matches**. Failures are published.
 
 ## Who it's for
 A 70-year-old woman separated from her son at the Kumbh. She can't read, has no phone, speaks Awadhi.
 A volunteer types what she says: *"old lady approx 70, hari saree, Gonda ki hai, beta Ramesh ko dhundh rahi"*.
-Maha Kumbh 2025 reunited 54,357 people, 35,083 through 10 digital Khoya-Paya desks. Next: Nashik Kumbh 2027.
+Maha Kumbh 2025 (660 million visits in 45 days) reunited 50,000+ people, 35,083 of them through 10 digital Khoya-Paya desks. Next: Nashik Kumbh 2027.
 
 ## For judges
 - **`app/landing.html`**: one page that explains the product with the sound off (problem, how it works, a live radar, screenshots, measured results, how to try it).
@@ -22,7 +24,7 @@ Maha Kumbh 2025 reunited 54,357 people, 35,083 through 10 digital Khoya-Paya des
 - **Speaker (`app/src/speaker.js`):** every new arrival can be announced. A Hindi script (plus English) is written from the report fields, shown full-screen, preceded by a two-tone chime and read aloud with the browser's offline voice. On Windows, add the Hindi voice in Settings > Time & language > Speech; otherwise it reads the English version.
 
 ## Design
-Broadsheet on warm parchment: ink black, one ember-orange accent used like a stamp, Bodoni Moda display type, Source Serif 4 Light body, Pirata One wordmark. Fonts are bundled in `app/fonts/` (SIL Open Font License) so the look holds offline. Screenshots are in `screenshots/`.
+"Mission Control": a dark navy operations console. Blue = action and live, amber = a person must check, green = confirmed match, red = stop. Geist for the interface and Geist Mono for codes, call signs and numbers. QR codes stay black-on-white so cameras read them; wristbands and family cards stay light because they are printed. Fonts are bundled in `app/fonts/` (SIL Open Font License) so the look holds offline. Screenshots are in `screenshots/`; Devpost gallery images in `devpost/`.
 
 ## Anyone in the crowd can report: the beacon hop
 **Three screens, one design system** (dark operations look, line icons, live radar):

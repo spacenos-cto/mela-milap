@@ -120,9 +120,9 @@ No login or credentials are needed. Use **Chrome desktop 139 or newer**.
 
 1. **To see Gemini Nano on-device (optional):** in `chrome://flags`, enable *Prompt API for Gemini Nano* and *Enables optimization guide on device*, then restart Chrome. Without Nano, the desk still works on plain code, and the screen says so.
 2. **Desk (2 minutes):** open https://mela-milap.web.app/desk.html. Demo reports are already loaded. Under **New report**, choose **"A family looking for someone"** and paste: `My mother Sita Devi, 72 years, from Gonda. Green saree, white shawl. Reported by son Ramesh.`, then click **Find a match**. A match card shows every reason for the match.
-3. **Wristband → volunteer (1 minute):** open https://mela-milap.web.app/band.html, click **Use an example → Make wristband**, then **"Test: open as a volunteer would"**. The volunteer screen reads the wristband.
+3. **Wristband → volunteer (1 minute):** open https://mela-milap.web.app/band.html, click **Use an example → Make wristband**, then **"Test: open as a volunteer would"**. The volunteer phone reads the wristband with no typing and no AI, and carries it to the desk.
 4. **Pilgrim beacon on a phone:** open https://mela-milap.web.app/sos.html, choose **"I am lost"**, write a line, and send. With no desk in range, it shows a beacon QR code that any volunteer phone can scan.
-5. **Full offline multi-device test:** run `npm start` on a laptop (desk at `http://localhost:8088/desk.html`), connect phones to the same Wi-Fi or hotspot, and scan the desk's QR code. The phones now borrow the laptop's Nano.
+5. **Full offline multi-device test:** run `npm start` on a laptop (desk at `http://localhost:8080/desk.html`), connect phones to the same Wi-Fi or hotspot, and scan the desk's QR code. The phones now borrow the laptop's Nano.
 
 ### Open-source license URL
 
