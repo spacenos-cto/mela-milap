@@ -1,38 +1,33 @@
 <template>
 <style>
 
-@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-900-normal.woff2") format("woff2");font-weight:900}
-@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-700-normal.woff2") format("woff2");font-weight:700}
-@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic}
-@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-300-normal.woff2") format("woff2");font-weight:300}
-@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-300-italic.woff2") format("woff2");font-weight:300;font-style:italic}
-@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-400-normal.woff2") format("woff2");font-weight:400}
-@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");font-weight:600}
+@font-face{font-family:"Geist";src:url("assets/fonts/geist-sans-latin-500-normal.woff2") format("woff2");font-weight:300 500}
+@font-face{font-family:"Geist";src:url("assets/fonts/geist-sans-latin-700-normal.woff2") format("woff2");font-weight:600 900}
+@font-face{font-family:"Geist Mono";src:url("assets/fonts/geist-mono-latin-700-normal.woff2") format("woff2");font-weight:400 900}
 @font-face{font-family:"Noto Serif Devanagari";src:url("assets/fonts/noto-serif-devanagari-devanagari-400-normal.woff2") format("woff2");font-weight:400}
-@font-face{font-family:"Pirata One";src:url("assets/fonts/pirata-one-latin-400-normal.woff2") format("woff2");font-weight:400}
 
 
-#root{position:absolute;inset:0;background:#e2dedb;color:#1d1d1b;overflow:hidden;font-family:"Source Serif 4",Georgia,serif;font-weight:300}
-.d{font-family:"Bodoni Moda",Georgia,serif;font-weight:900;letter-spacing:-.045em;line-height:.88}
-.it{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-style:italic;color:#c03f13}
-.cap{font-size:30px;letter-spacing:.12em;text-transform:uppercase;font-weight:400}
-.em{color:#c03f13}
+#root{position:absolute;inset:0;background:#0A1628;color:#E6EDF7;overflow:hidden;font-family:"Geist",sans-serif;font-weight:400;background-image:radial-gradient(ellipse 70% 55% at 70% 40%, rgba(59,130,246,.14), transparent 70%)}
+.d{font-family:"Geist",sans-serif;font-weight:700;letter-spacing:-.05em;line-height:.98}
+.it{font-family:"Geist",sans-serif;font-weight:700;font-style:normal;color:#60A5FA}
+.cap{font-family:"Geist Mono",monospace;font-size:27px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.em{color:#3B82F6}
 .abs{position:absolute}
-.card{position:absolute;border-radius:11.5px;box-shadow:-4px 4px 6px rgba(29,29,27,.2);overflow:hidden;background:#cdc6be}
+.card{position:absolute;border-radius:11.5px;box-shadow:0 20px 50px rgba(0,0,0,.5);overflow:hidden;background:#10203A}
 .card img{display:block;width:100%;height:auto}
-.phone{position:absolute;border-radius:34px;background:#1d1d1b;padding:12px;box-shadow:-4px 4px 6px rgba(29,29,27,.2)}
+.phone{position:absolute;border-radius:34px;background:#050B16;padding:12px;box-shadow:0 20px 50px rgba(0,0,0,.5)}
 .phone img{display:block;width:100%;height:auto;border-radius:24px}
-.rule{position:absolute;height:2px;background:#1d1d1b}
-.stamp{position:absolute;background:#c03f13;color:#e2dedb;font-family:"Source Serif 4";font-weight:400;text-transform:uppercase;letter-spacing:.08em;border-radius:3px;padding:10px 16px;font-size:30px}
+.rule{position:absolute;height:2px;background:#050B16}
+.stamp{position:absolute;background:#3B82F6;color:#E6EDF7;font-family:"Geist Mono",monospace;font-weight:700;text-transform:uppercase;letter-spacing:.08em;border-radius:6px;padding:10px 16px;font-size:30px}
 .w{display:inline-block;white-space:pre}
 
-#root{background:#e2dedb}
+#root{background:#0A1628}
 
 </style>
 <div id="root" data-composition-id="s06" data-width="1920" data-height="1080">
 
 <div id="s06-h" class="abs d" style="left:192px;top:140px;font-size:90px"><span class="w">Why </span><span class="w">isn&#x27;t </span><span class="w">this </span><span class="w">easy </span><span class="w">to </span><span class="w">fix?</span></div>
-<div id="s06-c0" class="abs d" style="left:192px;top:300px;font-size:66px">An app<span id="s06-s0" class="rule" style="left:-6px;top:34px;width:calc(100% + 12px);height:5px;background:#c03f13"></span></div><div id="s06-r0" class="abs" style="left:760px;top:310px;font-size:42px;font-style:italic">doesn't help someone with no phone</div><div class="rule" style="left:192px;top:404px;width:1536px;opacity:.25;height:1px"></div><div id="s06-c1" class="abs d" style="left:192px;top:428px;font-size:66px">The network<span id="s06-s1" class="rule" style="left:-6px;top:34px;width:calc(100% + 12px);height:5px;background:#c03f13"></span></div><div id="s06-r1" class="abs" style="left:760px;top:438px;font-size:42px;font-style:italic">slows at the peak</div><div class="rule" style="left:192px;top:532px;width:1536px;opacity:.25;height:1px"></div><div id="s06-c2" class="abs d" style="left:192px;top:556px;font-size:66px">Cloud AI<span id="s06-s2" class="rule" style="left:-6px;top:34px;width:calc(100% + 12px);height:5px;background:#c03f13"></span></div><div id="s06-r2" class="abs" style="left:760px;top:566px;font-size:42px;font-style:italic">needs signal · costs per message</div><div class="rule" style="left:192px;top:660px;width:1536px;opacity:.25;height:1px"></div><div id="s06-c3" class="abs d" style="left:192px;top:684px;font-size:66px">Face cameras<span id="s06-s3" class="rule" style="left:-6px;top:34px;width:calc(100% + 12px);height:5px;background:#c03f13"></span></div><div id="s06-r3" class="abs" style="left:760px;top:694px;font-size:42px;font-style:italic">need internet · infrastructure · privacy</div><div class="rule" style="left:192px;top:788px;width:1536px;opacity:.25;height:1px"></div>
+<div id="s06-c0" class="abs d" style="left:192px;top:300px;font-size:66px">An app<span id="s06-s0" class="rule" style="left:-6px;top:34px;width:calc(100% + 12px);height:5px;background:#3B82F6"></span></div><div id="s06-r0" class="abs" style="left:760px;top:310px;font-size:42px;font-style:normal">doesn't help someone with no phone</div><div class="rule" style="left:192px;top:404px;width:1536px;opacity:.25;height:1px"></div><div id="s06-c1" class="abs d" style="left:192px;top:428px;font-size:66px">The network<span id="s06-s1" class="rule" style="left:-6px;top:34px;width:calc(100% + 12px);height:5px;background:#3B82F6"></span></div><div id="s06-r1" class="abs" style="left:760px;top:438px;font-size:42px;font-style:normal">slows at the peak</div><div class="rule" style="left:192px;top:532px;width:1536px;opacity:.25;height:1px"></div><div id="s06-c2" class="abs d" style="left:192px;top:556px;font-size:66px">Cloud AI<span id="s06-s2" class="rule" style="left:-6px;top:34px;width:calc(100% + 12px);height:5px;background:#3B82F6"></span></div><div id="s06-r2" class="abs" style="left:760px;top:566px;font-size:42px;font-style:normal">needs signal · costs per message</div><div class="rule" style="left:192px;top:660px;width:1536px;opacity:.25;height:1px"></div><div id="s06-c3" class="abs d" style="left:192px;top:684px;font-size:66px">Face cameras<span id="s06-s3" class="rule" style="left:-6px;top:34px;width:calc(100% + 12px);height:5px;background:#3B82F6"></span></div><div id="s06-r3" class="abs" style="left:760px;top:694px;font-size:42px;font-style:normal">need internet · infrastructure · privacy</div><div class="rule" style="left:192px;top:788px;width:1536px;opacity:.25;height:1px"></div>
 <div id="s06-pct" class="abs d em" style="left:1300px;top:356px;font-size:170px">−40%</div>
 <div id="s06-pctl" class="abs" style="left:1310px;top:520px;font-size:30px;width:460px;line-height:1.25">5G speed on the busiest days of 2025, <i>even after hundreds of extra towers</i> (Ookla)</div>
 
@@ -44,7 +39,7 @@ const $ = (s) => document.querySelector(s);
 const blurIn = (s, t, d = 0.2) => tl.fromTo(s, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: d, ease: "power4.out" }, t);
 const fadeIn = (s, t, d = 0.35) => tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: d, ease: "power2.out" }, t);
 const out = (s, t, d = 0.2) => tl.to(s, { opacity: 0, filter: "blur(8px)", duration: d, ease: "power3.in" }, t);
-const inkWords = (s, t, gap = 0.07, from = "#b8b1a9", to = "#1d1d1b") => tl.fromTo(s + " .w", { opacity: 0.0, color: from }, { opacity: 1, color: to, duration: 0.22, stagger: gap, ease: "power2.out" }, t);
+const inkWords = (s, t, gap = 0.07, from = "#3A5070", to = "#E6EDF7") => tl.fromTo(s + " .w", { opacity: 0.0, color: from }, { opacity: 1, color: to, duration: 0.22, stagger: gap, ease: "power2.out" }, t);
 const wipe = (s, t, d = 0.55) => tl.fromTo(s, { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: d, ease: "power3.inOut" }, t);
 const stamp = (s, t) => tl.fromTo(s, { opacity: 0, scale: 1.9, rotation: -14 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.38, ease: "back.out(1.7)" }, t);
 const arrive = (s, t, x = 0, y = 40, d = 0.7) => tl.fromTo(s, { opacity: 0, x, y, scale: 1.03 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: d, ease: "expo.out" }, t);
