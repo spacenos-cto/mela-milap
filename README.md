@@ -72,7 +72,7 @@ Phones: join the same Wi-Fi or the laptop's hotspot (mobile data off), scan the 
 
 ## Firebase
 - Firebase AI Logic: `ONLY_ON_DEVICE` for Nano (desk, or a phone with Nano), `ONLY_IN_CLOUD` for cloud reading and second looks. A tripwire throws if an on-device call reports a cloud source.
-- App Check on every cloud call. Cloud Firestore (with local cache, so offline writes queue) for cross-desk sync: enable it in the console and deploy `firestore.rules`.
+- App Check on every cloud call. Cloud Firestore (with local cache, so offline writes queue) for cross-desk sync. Enabled on the demo project with `firestore.rules` deployed (anyone can read; writes must be a lost/found report with allowed fields; no deletes).
 - Firebase files are in `app/vendor/` so the app loads with no internet.
 
 ## Files
