@@ -1,0 +1,830 @@
+{
+ "note": "SYNTHETIC test set written for Mela Milap (30 Nov 2026). Every person, name and story is made up. Pairs 1-40: short desk-style notes. Pairs 41-50 (hard: true): free speech with numbers in words, Awadhi/Bhojpuri, no keywords. 15 distractor found reports (D01-D15) match nobody.",
+ "reports": [
+  {
+   "id": "L01",
+   "kind": "lost",
+   "desk": "Sector 4",
+   "pair": 1,
+   "text": "My mother Sita Devi, 72 years, from Gonda. Green saree, white shawl. Reported by son Ramesh."
+  },
+  {
+   "id": "F01",
+   "kind": "found",
+   "desk": "Sector 9",
+   "pair": 1,
+   "text": "old lady approx 70, hari saree, safed chadar, Gonda ki hai, beta Ramesh ko dhundh rahi"
+  },
+  {
+   "id": "L02",
+   "kind": "lost",
+   "desk": "Sector 4",
+   "pair": 2,
+   "text": "Hamaar babuji Ram Kishore, 78 saal, Basti jila. Safed dhoti kurta, bhura swetar. Beta Dinesh report kar raha."
+  },
+  {
+   "id": "F02",
+   "kind": "found",
+   "desk": "Sector 2",
+   "pair": 2,
+   "text": "baba 75-80 saal, white dhoti, brown sweater, bol rahe Basti ke hain, beta Dinesh. naam Ramkishor bataya"
+  },
+  {
+   "id": "L03",
+   "kind": "lost",
+   "desk": "Sector 1",
+   "pair": 3,
+   "text": "मेरी दादी कमला, उम्र 80 साल, बहराइच से। लाल साड़ी पहने हैं। पोता सुनील ने रिपोर्ट किया।"
+  },
+  {
+   "id": "F03",
+   "kind": "found",
+   "desk": "Sector 6",
+   "pair": 3,
+   "text": "budhiya amma 80 ke aas paas, laal saree, Behraich bol rahi, pota Sunil"
+  },
+  {
+   "id": "L04",
+   "kind": "lost",
+   "desk": "Sector 6",
+   "pair": 4,
+   "text": "Lost: my wife Geeta, age 45, from Varanasi. Yellow saree. Husband Mohan waiting at desk 6."
+  },
+  {
+   "id": "F04",
+   "kind": "found",
+   "desk": "Sector 3",
+   "pair": 4,
+   "text": "mahila 40-45, peeli sari, Banaras, pati Mohan ka naam le rahi"
+  },
+  {
+   "id": "L05",
+   "kind": "lost",
+   "desk": "Sector 2",
+   "pair": 5,
+   "text": "Child lost: Pinky, girl 7 years, pink frock, from Prayagraj. Mother Asha at sector 2."
+  },
+  {
+   "id": "F05",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": 5,
+   "text": "ladki 6-7 saal, gulabi frock, ro rahi hai, naam Pinki, Allahabad, maa Asha"
+  },
+  {
+   "id": "L06",
+   "kind": "lost",
+   "desk": "Sector 3",
+   "pair": 6,
+   "text": "Hamar mai Lalti, 68 baras, Ballia ke. Neeli saree, kala shawl. Beta Shambhu."
+  },
+  {
+   "id": "F06",
+   "kind": "found",
+   "desk": "Sector 8",
+   "pair": 6,
+   "text": "amma 65-70, blue saree black shawl, Baliya, beta Sambhu ko pukar rahi"
+  },
+  {
+   "id": "L07",
+   "kind": "lost",
+   "desk": "Sector 5",
+   "pair": 7,
+   "text": "Father Hari Prasad, 82, from Rewa, Madhya Pradesh. Kesariya kurta, white dhoti. Daughter Sunita looking."
+  },
+  {
+   "id": "F07",
+   "kind": "found",
+   "desk": "Sector 1",
+   "pair": 7,
+   "text": "elderly man 80+, saffron kurta, dhoti, says Reewa, beti Sunita. cannot walk well"
+  },
+  {
+   "id": "L08",
+   "kind": "lost",
+   "desk": "Sector 7",
+   "pair": 8,
+   "text": "मेरे पति रामचंद्र, 60 साल, जौनपुर, सफेद कुर्ता धोती, लाल गमछा। पत्नी शांति।"
+  },
+  {
+   "id": "F08",
+   "kind": "found",
+   "desk": "Sector 4",
+   "pair": 8,
+   "text": "aadmi 60 saal, white kurta dhoti, red gamchha, Jaunpur, patni Shanti"
+  },
+  {
+   "id": "L09",
+   "kind": "lost",
+   "desk": "Sector 8",
+   "pair": 9,
+   "text": "Mother-in-law Phoolmati, 75 years, Pratapgarh. Maroon saree. Bahu Rekha reporting."
+  },
+  {
+   "id": "F09",
+   "kind": "found",
+   "desk": "Sector 2",
+   "pair": 9,
+   "text": "dadi 75, mehroon saari, Partapgarh, bahu Rekha ka naam, naam Phulmati"
+  },
+  {
+   "id": "L10",
+   "kind": "lost",
+   "desk": "Sector 1",
+   "pair": 10,
+   "text": "Boy lost, Golu, 9 years, blue shirt, from Mirzapur. Father Rajesh."
+  },
+  {
+   "id": "F10",
+   "kind": "found",
+   "desk": "Sector 7",
+   "pair": 10,
+   "text": "ladka 9-10 saal, neela shirt, naam Golu, Mirzapur, papa Rajesh"
+  },
+  {
+   "id": "L11",
+   "kind": "lost",
+   "desk": "Sector 2",
+   "pair": 11,
+   "text": "Hamaar maai Shyama, 70 saal, Chhapra (Saran). Peeli saree, laal shawl. Beta Bablu."
+  },
+  {
+   "id": "F11",
+   "kind": "found",
+   "desk": "Sector 9",
+   "pair": 11,
+   "text": "old woman ~70, yellow saree red shawl, Chapra Bihar, son Bablu"
+  },
+  {
+   "id": "L12",
+   "kind": "lost",
+   "desk": "Sector 3",
+   "pair": 12,
+   "text": "Grandfather Shivnath, 85, from Deoria. Grey sweater, white dhoti, topi. Grandson Ankit."
+  },
+  {
+   "id": "F12",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": 12,
+   "text": "baba 85, sleti swetar, safed dhoti, topi, Devriya, nati Ankit"
+  },
+  {
+   "id": "L13",
+   "kind": "lost",
+   "desk": "Sector 4",
+   "pair": 13,
+   "text": "मेरी माँ सावित्री, 65 साल, गोरखपुर, हरी साड़ी। बेटा विनोद।"
+  },
+  {
+   "id": "F13",
+   "kind": "found",
+   "desk": "Sector 6",
+   "pair": 13,
+   "text": "mahila 60-65, green saree, Gorakhpur, beta Vinod, naam Savitri"
+  },
+  {
+   "id": "L14",
+   "kind": "lost",
+   "desk": "Sector 5",
+   "pair": 14,
+   "text": "Lost my husband Suresh, 55, Patna. Blue kurta, black jacket. Wife Meena."
+  },
+  {
+   "id": "F14",
+   "kind": "found",
+   "desk": "Sector 3",
+   "pair": 14,
+   "text": "aadmi 55, neela kurta, Patna, patni Meena ko phone nahi lag raha"
+  },
+  {
+   "id": "L15",
+   "kind": "lost",
+   "desk": "Sector 6",
+   "pair": 15,
+   "text": "Nani Gulabo, 77 saal, Satna. Safed saree, bhura shawl. Naati Rohit report kar raha."
+  },
+  {
+   "id": "F15",
+   "kind": "found",
+   "desk": "Sector 8",
+   "pair": 15,
+   "text": "amma 75-80, white saree brown shawl, Satna MP, naati Rohit"
+  },
+  {
+   "id": "L16",
+   "kind": "lost",
+   "desk": "Sector 7",
+   "pair": 16,
+   "text": "Father Bhagwan Das, 73, from Sultanpur. White kurta, saffron safa. Son Rakesh."
+  },
+  {
+   "id": "F16",
+   "kind": "found",
+   "desk": "Sector 1",
+   "pair": 16,
+   "text": "baba 70-75, kesariya pagdi, safed kurta, Sultanpur, beta Rakesh, naam Bhagwandas"
+  },
+  {
+   "id": "L17",
+   "kind": "lost",
+   "desk": "Sector 8",
+   "pair": 17,
+   "text": "Daughter Riya, 12 years, red kurti, from Kanpur. Mother Neelam."
+  },
+  {
+   "id": "F17",
+   "kind": "found",
+   "desk": "Sector 4",
+   "pair": 17,
+   "text": "girl 12, laal kurti, Kanpur, mummy Neelam, naam Riya"
+  },
+  {
+   "id": "L18",
+   "kind": "lost",
+   "desk": "Sector 1",
+   "pair": 18,
+   "text": "हमार माई सुगिया, 80 बरस, गया जिला, सफेद साड़ी। बेटा मुन्ना।"
+  },
+  {
+   "id": "F18",
+   "kind": "found",
+   "desk": "Sector 7",
+   "pair": 18,
+   "text": "bahut budhi amma 80+, white saree, Gaya Bihar, beta Munna ka naam"
+  },
+  {
+   "id": "L19",
+   "kind": "lost",
+   "desk": "Sector 2",
+   "pair": 19,
+   "text": "Mother Parvati, 69, Darbhanga. Purple saree. Son Manoj."
+  },
+  {
+   "id": "F19",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": 19,
+   "text": "lady about 70, baingani saree, Darbhanga, beta Manoj"
+  },
+  {
+   "id": "L20",
+   "kind": "lost",
+   "desk": "Sector 3",
+   "pair": 20,
+   "text": "Husband Kalu Ram, 66, Jaipur Rajasthan. White dhoti, red pagdi. Wife Bhanwari."
+  },
+  {
+   "id": "F20",
+   "kind": "found",
+   "desk": "Sector 9",
+   "pair": 20,
+   "text": "aadmi 65, laal pagri, dhoti, Jaipur, patni Bhanwari"
+  },
+  {
+   "id": "L21",
+   "kind": "lost",
+   "desk": "Sector 4",
+   "pair": 21,
+   "text": "Mother Champa, 74, from Ayodhya. Yellow saree, green shawl. Son Pappu."
+  },
+  {
+   "id": "F21",
+   "kind": "found",
+   "desk": "Sector 2",
+   "pair": 21,
+   "text": "amma 70-75, peeli saree, hari chadar, Faizabad ki, beta Pappu"
+  },
+  {
+   "id": "L22",
+   "kind": "lost",
+   "desk": "Sector 5",
+   "pair": 22,
+   "text": "Brother Gopal, 40, mentally weak, from Lucknow. Black shirt. Brother Sanjay reporting."
+  },
+  {
+   "id": "F22",
+   "kind": "found",
+   "desk": "Sector 6",
+   "pair": 22,
+   "text": "aadmi 40 ke kareeb, kala shirt, kuch bol nahi pa raha, Lakhnau likha card jeb me, bhai Sanjay ka number"
+  },
+  {
+   "id": "L23",
+   "kind": "lost",
+   "desk": "Sector 6",
+   "pair": 23,
+   "text": "मेरी पत्नी सरला, 50 साल, इंदौर, गुलाबी साड़ी। पति अशोक।"
+  },
+  {
+   "id": "F23",
+   "kind": "found",
+   "desk": "Sector 1",
+   "pair": 23,
+   "text": "mahila 50, pink saree, Indore, pati Ashok"
+  },
+  {
+   "id": "L24",
+   "kind": "lost",
+   "desk": "Sector 7",
+   "pair": 24,
+   "text": "Mother Anjali Das, 63, Kolkata. White saree red border. Son Subir."
+  },
+  {
+   "id": "F24",
+   "kind": "found",
+   "desk": "Sector 3",
+   "pair": 24,
+   "text": "Bengali lady 60-65, white saree laal border, Calcutta, chhele Subir (son)"
+  },
+  {
+   "id": "L25",
+   "kind": "lost",
+   "desk": "Sector 8",
+   "pair": 25,
+   "text": "Grandmother Dhanmati, 79, Basti. Green saree, blue shawl. Grandson Vikas."
+  },
+  {
+   "id": "F25",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": 25,
+   "text": "dadi 80, hari saree neela shawl, Basti, pota Vikas"
+  },
+  {
+   "id": "L26",
+   "kind": "lost",
+   "desk": "Sector 1",
+   "pair": 26,
+   "text": "Father Ganga Ram, 70, from Nepal (Kathmandu). Black topi, grey coat. Son Bishnu."
+  },
+  {
+   "id": "F26",
+   "kind": "found",
+   "desk": "Sector 8",
+   "pair": 26,
+   "text": "Nepali baba 70, kali topi, grey coat, Kathmandu, chhora Bishnu (son)"
+  },
+  {
+   "id": "L27",
+   "kind": "lost",
+   "desk": "Sector 2",
+   "pair": 27,
+   "text": "Mother Sushila, 71, Pune Maharashtra. Green nauvari saree. Son Prakash."
+  },
+  {
+   "id": "F27",
+   "kind": "found",
+   "desk": "Sector 4",
+   "pair": 27,
+   "text": "aaji 70ish, hirvi (green) saree, Poona, mulga Prakash = son"
+  },
+  {
+   "id": "L28",
+   "kind": "lost",
+   "desk": "Sector 3",
+   "pair": 28,
+   "text": "Hamaar bitiya Sonam, 16 saal, Gorakhpur, neela suit. Pitaji Ramesh."
+  },
+  {
+   "id": "F28",
+   "kind": "found",
+   "desk": "Sector 7",
+   "pair": 28,
+   "text": "girl 15-16, blue suit, Gorakhpur, papa Ramesh, naam Sonam"
+  },
+  {
+   "id": "L29",
+   "kind": "lost",
+   "desk": "Sector 4",
+   "pair": 29,
+   "text": "मेरे पिताजी शिवप्रसाद, 76 साल, प्रयागराज, सफेद धोती, केसरिया गमछा। बेटा राजू।"
+  },
+  {
+   "id": "F29",
+   "kind": "found",
+   "desk": "Sector 9",
+   "pair": 29,
+   "text": "baba 75, white dhoti, orange gamchha, Prayag, beta Raju"
+  },
+  {
+   "id": "L30",
+   "kind": "lost",
+   "desk": "Sector 5",
+   "pair": 30,
+   "text": "Mother Kalawati, 67, Agra. Red saree, yellow shawl. Daughter Pooja."
+  },
+  {
+   "id": "F30",
+   "kind": "found",
+   "desk": "Sector 2",
+   "pair": 30,
+   "text": "amma 65, laal saree peela shawl, Agra, beti Puja"
+  },
+  {
+   "id": "L31",
+   "kind": "lost",
+   "desk": "Sector 6",
+   "pair": 31,
+   "text": "Husband Ramdhani, 72, Bahraich. White kurta, brown shawl. Wife Kesari."
+  },
+  {
+   "id": "F31",
+   "kind": "found",
+   "desk": "Sector 3",
+   "pair": 31,
+   "text": "budhau 70, safed kurta bhura chadar, Bahraich, mehraru Kesari"
+  },
+  {
+   "id": "L32",
+   "kind": "lost",
+   "desk": "Sector 7",
+   "pair": 32,
+   "text": "Mother Jamuna, 81, Varanasi. Saffron saree. Son Om Prakash."
+  },
+  {
+   "id": "F32",
+   "kind": "found",
+   "desk": "Sector 6",
+   "pair": 32,
+   "text": "amma 80, bhagwa saree, Kashi, beta Omprakash"
+  },
+  {
+   "id": "L33",
+   "kind": "lost",
+   "desk": "Sector 8",
+   "pair": 33,
+   "text": "Boy Aman, 5 years, yellow t-shirt, from Ballia. Mother Rinki."
+  },
+  {
+   "id": "F33",
+   "kind": "found",
+   "desk": "Sector 1",
+   "pair": 33,
+   "text": "chhota bachcha ladka 5 saal, peela t-shirt, maa Rinki bol raha, Ballia"
+  },
+  {
+   "id": "L34",
+   "kind": "lost",
+   "desk": "Sector 1",
+   "pair": 34,
+   "text": "Grandmother Ramrati, 84, Sultanpur. White saree, black shawl. Grandson Deepak."
+  },
+  {
+   "id": "F34",
+   "kind": "found",
+   "desk": "Sector 4",
+   "pair": 34,
+   "text": "dadi 85, sufed saree, kali shawl, Sultanpur, pota Deepak"
+  },
+  {
+   "id": "L35",
+   "kind": "lost",
+   "desk": "Sector 2",
+   "pair": 35,
+   "text": "Father Mahadev, 69, Nashik. White kurta, saffron topi. Son Ganesh."
+  },
+  {
+   "id": "F35",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": 35,
+   "text": "baba 70, white kurta, kesariya topi, Nasik, beta Ganesh"
+  },
+  {
+   "id": "L36",
+   "kind": "lost",
+   "desk": "Sector 3",
+   "pair": 36,
+   "text": "मेरी माँ फूलकुमारी, 66 साल, पटना, नीली साड़ी, पीली शॉल। बेटी नेहा।"
+  },
+  {
+   "id": "F36",
+   "kind": "found",
+   "desk": "Sector 8",
+   "pair": 36,
+   "text": "mahila 65, neeli saree peeli shawl, Patna, beti Neha"
+  },
+  {
+   "id": "L37",
+   "kind": "lost",
+   "desk": "Sector 4",
+   "pair": 37,
+   "text": "Husband Lakhan, 58, Mirzapur. Green kurta. Wife Sunaina."
+  },
+  {
+   "id": "F37",
+   "kind": "found",
+   "desk": "Sector 7",
+   "pair": 37,
+   "text": "aadmi 55-60, hara kurta, Mirzapur, patni Sunaina"
+  },
+  {
+   "id": "L38",
+   "kind": "lost",
+   "desk": "Sector 5",
+   "pair": 38,
+   "text": "Mother Bitto, 73, Rewa. Pink saree, white shawl. Son Kallu."
+  },
+  {
+   "id": "F38",
+   "kind": "found",
+   "desk": "Sector 9",
+   "pair": 38,
+   "text": "amma 70+, gulabi saree, safed shawl, Rewa, beta Kallu"
+  },
+  {
+   "id": "L39",
+   "kind": "lost",
+   "desk": "Sector 6",
+   "pair": 39,
+   "text": "Father Shyam Lal, 77, Deoria. Maroon sweater, white dhoti. Son Ajay."
+  },
+  {
+   "id": "F39",
+   "kind": "found",
+   "desk": "Sector 2",
+   "pair": 39,
+   "text": "baba 75-78, mehroon swetar, dhoti, Deoria, beta Ajay, naam Shyamlal"
+  },
+  {
+   "id": "L40",
+   "kind": "lost",
+   "desk": "Sector 7",
+   "pair": 40,
+   "text": "Grandmother Lilavati, 88, Jaunpur. Cannot hear well. White saree. Grandson Nitin."
+  },
+  {
+   "id": "F40",
+   "kind": "found",
+   "desk": "Sector 3",
+   "pair": 40,
+   "text": "bahut budhi dadi, 85-90, kam sunai deta, white saree, Jaunpur, pota Nitin"
+  },
+  {
+   "id": "L41",
+   "kind": "lost",
+   "desk": "Sector 1",
+   "pair": 41,
+   "hard": true,
+   "text": "Ji hamaar mehraru bhulail baadi, naam Sukhdei, umar hoi sattar ke lagbhag, Gonda se aail rahin, hari rang ke dhoti pahine."
+  },
+  {
+   "id": "F41",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": 41,
+   "hard": true,
+   "text": "Ek amma mili hain, bahut ghabrayi hui. Apne aadmi ka naam Ramdular bata rahi. Gonda wali lag rahi, hare rang ki saree."
+  },
+  {
+   "id": "L42",
+   "kind": "lost",
+   "desk": "Sector 2",
+   "pair": 42,
+   "hard": true,
+   "text": "Our father went to bathe at Sangam at 5 am and did not come back. He is seventy-five, wears a white kurta and a brown woollen cap, we are from Bahraich. My name is Santosh, his elder son."
+  },
+  {
+   "id": "F42",
+   "kind": "found",
+   "desk": "Sector 6",
+   "pair": 42,
+   "hard": true,
+   "text": "Baba ji mile ghat number 3 pe, sardi se kaanp rahe. Bole Bahraich ke hain, bada beta Santosh. Bhura topi, safed kurta."
+  },
+  {
+   "id": "L43",
+   "kind": "lost",
+   "desk": "Sector 3",
+   "pair": 43,
+   "hard": true,
+   "text": "Didi ki saas kho gayin, naam Ramkali, pachattar ke upar hongi, laal saree, Sultanpur. Unke bete ka naam Bechan hai."
+  },
+  {
+   "id": "F43",
+   "kind": "found",
+   "desk": "Sector 7",
+   "pair": 43,
+   "hard": true,
+   "text": "Amma ji Bechan Bechan pukar rahi hain, Sultanpur ki hain, laal saree, umar 75-80."
+  },
+  {
+   "id": "L44",
+   "kind": "lost",
+   "desk": "Sector 4",
+   "pair": 44,
+   "hard": true,
+   "text": "मेरे बाबा जी को सुनाई कम देता है, उम्र अस्सी साल, देवरिया से, सफेद धोती, नाती अमन साथ था।"
+  },
+  {
+   "id": "F44",
+   "kind": "found",
+   "desk": "Sector 8",
+   "pair": 44,
+   "hard": true,
+   "text": "dada ji ko kam sunai deta, apne naati Aman ko yaad kar rahe, Deoria, white dhoti, 80 ke aas paas"
+  },
+  {
+   "id": "L45",
+   "kind": "lost",
+   "desk": "Sector 5",
+   "pair": 45,
+   "hard": true,
+   "text": "Maa ka naam Shakuntala, sixty-eight, from Patna. She had a blue saree. She only knows my name, Ritu, her daughter."
+  },
+  {
+   "id": "F45",
+   "kind": "found",
+   "desk": "Sector 9",
+   "pair": 45,
+   "hard": true,
+   "text": "lady approx 70 keeps saying Ritu Ritu, says she is from Patna, blue saree"
+  },
+  {
+   "id": "L46",
+   "kind": "lost",
+   "desk": "Sector 6",
+   "pair": 46,
+   "hard": true,
+   "text": "Mera chhota bhai Raju, baarah saal, kaala jacket, Mirzapur ka hai, papa ka naam Kailash."
+  },
+  {
+   "id": "F46",
+   "kind": "found",
+   "desk": "Sector 1",
+   "pair": 46,
+   "hard": true,
+   "text": "ek ladka 12 saal ka, black jacket, Mirzapur bol raha, papa Kailash, naam Raju"
+  },
+  {
+   "id": "L47",
+   "kind": "lost",
+   "desk": "Sector 7",
+   "pair": 47,
+   "hard": true,
+   "text": "Hamaar aaji, Dulari, assi barih ke, Ballia, ujjar saari, pota Golu ke naam leli."
+  },
+  {
+   "id": "F47",
+   "kind": "found",
+   "desk": "Sector 2",
+   "pair": 47,
+   "hard": true,
+   "text": "Budhi aaji mili, safed saree, Ballia ke, pota Golu"
+  },
+  {
+   "id": "L48",
+   "kind": "lost",
+   "desk": "Sector 8",
+   "pair": 48,
+   "hard": true,
+   "text": "My grandmother Vimla, age 79, from Jaipur. Pink odhni, yellow ghaghra. Grandson Harsh is at sector 3."
+  },
+  {
+   "id": "F48",
+   "kind": "found",
+   "desk": "Sector 3",
+   "pair": 48,
+   "hard": true,
+   "text": "Rajasthani dadi 80 ke kareeb, gulabi odhni, peela ghaghra, Jaipur, pota Harsh"
+  },
+  {
+   "id": "L49",
+   "kind": "lost",
+   "desk": "Sector 9",
+   "pair": 49,
+   "hard": true,
+   "text": "पत्नी का नाम गीता, पचपन साल, वाराणसी, पीली साड़ी, पति रमेश।"
+  },
+  {
+   "id": "F49",
+   "kind": "found",
+   "desk": "Sector 4",
+   "pair": 49,
+   "hard": true,
+   "text": "aurat 55, Banaras se, peeli saree, pati Ramesh ko dhundh rahi"
+  },
+  {
+   "id": "L50",
+   "kind": "lost",
+   "desk": "Sector 1",
+   "pair": 50,
+   "hard": true,
+   "text": "Nana ji Ram Avadh, 86, Ayodhya, kesariya chadar. Woh sirf apni beti Kusum ko pehchante hain."
+  },
+  {
+   "id": "F50",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": 50,
+   "hard": true,
+   "text": "Ayodhya ke baba, 85+, kesariya chadar odhe, beti Kusum ka naam le rahe"
+  },
+  {
+   "id": "D01",
+   "kind": "found",
+   "desk": "Sector 9",
+   "pair": null,
+   "text": "old lady 70, green saree, Gonda, beta Mahesh ko dhundh rahi"
+  },
+  {
+   "id": "D02",
+   "kind": "found",
+   "desk": "Sector 2",
+   "pair": null,
+   "text": "baba 78, white dhoti, Basti, beta Naresh"
+  },
+  {
+   "id": "D03",
+   "kind": "found",
+   "desk": "Sector 6",
+   "pair": null,
+   "text": "aadmi 45, peela kurta, Varanasi, patni Kamla"
+  },
+  {
+   "id": "D04",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": null,
+   "text": "ladka 7 saal, pink shirt, Prayagraj, papa Sunil"
+  },
+  {
+   "id": "D05",
+   "kind": "found",
+   "desk": "Sector 8",
+   "pair": null,
+   "text": "amma 68, neeli saree, Gorakhpur, beti Sunita"
+  },
+  {
+   "id": "D06",
+   "kind": "found",
+   "desk": "Sector 1",
+   "pair": null,
+   "text": "elderly man 82, kesariya kurta, Satna, beta Raju"
+  },
+  {
+   "id": "D07",
+   "kind": "found",
+   "desk": "Sector 4",
+   "pair": null,
+   "text": "mahila 30, laal saree, Jaunpur, pati Ramesh"
+  },
+  {
+   "id": "D08",
+   "kind": "found",
+   "desk": "Sector 7",
+   "pair": null,
+   "text": "girl 12, red frock, Lucknow, mummy Neelam"
+  },
+  {
+   "id": "D09",
+   "kind": "found",
+   "desk": "Sector 3",
+   "pair": null,
+   "text": "dadi 75, maroon saree, Pratapgarh, pota Rahul"
+  },
+  {
+   "id": "D10",
+   "kind": "found",
+   "desk": "Sector 9",
+   "pair": null,
+   "text": "budhiya 80, white saree, Gaya, beti Munni"
+  },
+  {
+   "id": "D11",
+   "kind": "found",
+   "desk": "Sector 2",
+   "pair": null,
+   "text": "baba 85, grey sweater, Kushinagar, nati Ankit"
+  },
+  {
+   "id": "D12",
+   "kind": "found",
+   "desk": "Sector 6",
+   "pair": null,
+   "text": "amma 72, yellow saree, Ayodhya, beta Guddu"
+  },
+  {
+   "id": "D13",
+   "kind": "found",
+   "desk": "Sector 5",
+   "pair": null,
+   "text": "aadmi 60, white kurta, Rewa, patni Shanti"
+  },
+  {
+   "id": "D14",
+   "kind": "found",
+   "desk": "Sector 8",
+   "pair": null,
+   "text": "lady 50, pink saree, Bhopal, pati Ashok"
+  },
+  {
+   "id": "D15",
+   "kind": "found",
+   "desk": "Sector 1",
+   "pair": null,
+   "text": "chhota ladka 5, yellow t-shirt, Mau, maa Pinky"
+  }
+ ]
+}

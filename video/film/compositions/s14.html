@@ -1,0 +1,71 @@
+<template>
+<style>
+
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-900-normal.woff2") format("woff2");font-weight:900}
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-300-normal.woff2") format("woff2");font-weight:300}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-300-italic.woff2") format("woff2");font-weight:300;font-style:italic}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");font-weight:600}
+@font-face{font-family:"Noto Serif Devanagari";src:url("assets/fonts/noto-serif-devanagari-devanagari-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Pirata One";src:url("assets/fonts/pirata-one-latin-400-normal.woff2") format("woff2");font-weight:400}
+
+
+#root{position:absolute;inset:0;background:#e2dedb;color:#1d1d1b;overflow:hidden;font-family:"Source Serif 4",Georgia,serif;font-weight:300}
+.d{font-family:"Bodoni Moda",Georgia,serif;font-weight:900;letter-spacing:-.045em;line-height:.88}
+.it{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-style:italic;color:#c03f13}
+.cap{font-size:30px;letter-spacing:.12em;text-transform:uppercase;font-weight:400}
+.em{color:#c03f13}
+.abs{position:absolute}
+.card{position:absolute;border-radius:11.5px;box-shadow:-4px 4px 6px rgba(29,29,27,.2);overflow:hidden;background:#cdc6be}
+.card img{display:block;width:100%;height:auto}
+.phone{position:absolute;border-radius:34px;background:#1d1d1b;padding:12px;box-shadow:-4px 4px 6px rgba(29,29,27,.2)}
+.phone img{display:block;width:100%;height:auto;border-radius:24px}
+.rule{position:absolute;height:2px;background:#1d1d1b}
+.stamp{position:absolute;background:#c03f13;color:#e2dedb;font-family:"Source Serif 4";font-weight:400;text-transform:uppercase;letter-spacing:.08em;border-radius:3px;padding:10px 16px;font-size:30px}
+.w{display:inline-block;white-space:pre}
+
+#root{background:#1d1d1b}
+.l{display:inline-block;white-space:pre}
+</style>
+<div id="root" data-composition-id="s14" data-width="1920" data-height="1080">
+
+<div id="s14-g" class="abs" style="inset:0;background:#1d1d1b"></div>
+<svg id="s14-seal" class="abs" viewBox="0 0 24 24" style="left:1690px;top:120px;width:130px;height:130px"><path fill="#c03f13" d="M12 0l2.4 4.6 5.1-1.2-.9 5.1L23 12l-4.4 3.5.9 5.1-5.1-1.2L12 24l-2.4-4.6-5.1 1.2.9-5.1L1 12l4.4-3.5-.9-5.1 5.1 1.2z"/><circle cx="12" cy="12" r="4.2" fill="#1d1d1b"/></svg>
+<div id="s14-name" class="abs d" style="left:170px;top:220px;font-size:250px;color:#e2dedb;letter-spacing:-.065em;text-transform:uppercase"><span class="l">M</span><span class="l">e</span><span class="l">l</span><span class="l">a</span><span class="l"> </span><span class="l">M</span><span class="l">i</span><span class="l">l</span><span class="l">a</span><span class="l">p</span></div>
+<div id="s14-rule" class="rule" style="left:192px;top:500px;width:1536px;background:#69645f"></div>
+<div id="s14-tag" class="abs" style="left:192px;top:530px;font-size:54px;color:#e2dedb;width:1560px;white-space:nowrap"><span class="w">When </span><span class="w">phones </span><span class="w">can&#x27;t </span><span class="w">help, </span><span class="w">the </span><span class="w">crowd </span><span class="w">becomes </span><span class="w">the </span><span class="w">network.</span></div>
+<div id="s14-nashik" class="abs d em" style="left:192px;top:640px;font-size:76px">Ready for Nashik 2027</div>
+<div id="s14-url" class="abs" style="left:192px;top:750px;font-size:44px;color:#cdc6be;font-style:italic">mela-milap.web.app</div>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+
+const $ = (s) => document.querySelector(s);
+const blurIn = (s, t, d = 0.2) => tl.fromTo(s, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: d, ease: "power4.out" }, t);
+const fadeIn = (s, t, d = 0.35) => tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: d, ease: "power2.out" }, t);
+const out = (s, t, d = 0.2) => tl.to(s, { opacity: 0, filter: "blur(8px)", duration: d, ease: "power3.in" }, t);
+const inkWords = (s, t, gap = 0.07, from = "#b8b1a9", to = "#1d1d1b") => tl.fromTo(s + " .w", { opacity: 0.0, color: from }, { opacity: 1, color: to, duration: 0.22, stagger: gap, ease: "power2.out" }, t);
+const wipe = (s, t, d = 0.55) => tl.fromTo(s, { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: d, ease: "power3.inOut" }, t);
+const stamp = (s, t) => tl.fromTo(s, { opacity: 0, scale: 1.9, rotation: -14 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.38, ease: "back.out(1.7)" }, t);
+const arrive = (s, t, x = 0, y = 40, d = 0.7) => tl.fromTo(s, { opacity: 0, x, y, scale: 1.03 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: d, ease: "expo.out" }, t);
+const count = (s, from, to, t, d, fmt = (v) => Math.round(v).toLocaleString("en-IN")) => {
+  const o = { v: from }; $(s).textContent = fmt(from);
+  tl.fromTo(o, { v: from }, { v: to, duration: d, ease: "power2.out", onUpdate: () => { $(s).textContent = fmt(o.v); } }, t);
+};
+const strike = (s, t, d = 0.35) => tl.fromTo(s, { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: d, ease: "power3.out" }, t);
+
+
+tl.fromTo("#s14-g", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.inOut" }, 0);
+tl.fromTo("#s14-name .l", { opacity: 0.2, filter: "blur(4px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, stagger: 0.06 }, 0.15);
+tl.fromTo("#s14-seal", { scale: 0, rotation: -90 }, { scale: 1, rotation: 0, duration: 0.6, ease: "back.out(1.6)" }, 0.6);
+strike("#s14-rule", 1.1, 0.5);
+inkWords("#s14-tag", 1.36, 0.25, "#5a5753", "#e2dedb");
+blurIn("#s14-nashik", 4.8, 0.25);
+blurIn("#s14-url", 5.6, 0.25);
+
+window.__timelines["s14"] = tl;
+</script>
+</template>

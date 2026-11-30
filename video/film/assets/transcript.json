@@ -1,0 +1,2408 @@
+[
+  {
+    "id": "w0",
+    "text": "In",
+    "start": 0,
+    "end": 0.24
+  },
+  {
+    "id": "w1",
+    "text": "2025,",
+    "start": 0.24,
+    "end": 1.12
+  },
+  {
+    "id": "w2",
+    "text": "the",
+    "start": 1.12,
+    "end": 1.28
+  },
+  {
+    "id": "w3",
+    "text": "Maha",
+    "start": 1.28,
+    "end": 1.68
+  },
+  {
+    "id": "w4",
+    "text": "Kumbh",
+    "start": 1.84,
+    "end": 2.16
+  },
+  {
+    "id": "w5",
+    "text": "at",
+    "start": 2.16,
+    "end": 2.24
+  },
+  {
+    "id": "w6",
+    "text": "Praya",
+    "start": 2.24,
+    "end": 2.64
+  },
+  {
+    "id": "w7",
+    "text": "Graj",
+    "start": 2.8,
+    "end": 3.12
+  },
+  {
+    "id": "w8",
+    "text": "drew",
+    "start": 3.44,
+    "end": 3.84
+  },
+  {
+    "id": "w9",
+    "text": "66",
+    "start": 3.84,
+    "end": 4.32
+  },
+  {
+    "id": "w10",
+    "text": "crore",
+    "start": 4.48,
+    "end": 5.04
+  },
+  {
+    "id": "w11",
+    "text": "visits",
+    "start": 5.04,
+    "end": 5.44
+  },
+  {
+    "id": "w12",
+    "text": "in",
+    "start": 5.44,
+    "end": 5.68
+  },
+  {
+    "id": "w13",
+    "text": "45",
+    "start": 5.68,
+    "end": 6.4
+  },
+  {
+    "id": "w14",
+    "text": "days.",
+    "start": 6.4,
+    "end": 7.2
+  },
+  {
+    "id": "w15",
+    "text": "The",
+    "start": 7.2,
+    "end": 7.44
+  },
+  {
+    "id": "w16",
+    "text": "largest",
+    "start": 7.44,
+    "end": 8
+  },
+  {
+    "id": "w17",
+    "text": "gathering",
+    "start": 8,
+    "end": 8.56
+  },
+  {
+    "id": "w18",
+    "text": "in",
+    "start": 8.56,
+    "end": 8.8
+  },
+  {
+    "id": "w19",
+    "text": "human",
+    "start": 8.8,
+    "end": 9.28
+  },
+  {
+    "id": "w20",
+    "text": "history.",
+    "start": 9.28,
+    "end": 10.16
+  },
+  {
+    "id": "w21",
+    "text": "More",
+    "start": 10.16,
+    "end": 10.56
+  },
+  {
+    "id": "w22",
+    "text": "than",
+    "start": 10.56,
+    "end": 10.8
+  },
+  {
+    "id": "w23",
+    "text": "5,000",
+    "start": 10.8,
+    "end": 11.84
+  },
+  {
+    "id": "w24",
+    "text": "people",
+    "start": 11.84,
+    "end": 12.16
+  },
+  {
+    "id": "w25",
+    "text": "were",
+    "start": 12.16,
+    "end": 12.48
+  },
+  {
+    "id": "w26",
+    "text": "separated",
+    "start": 12.48,
+    "end": 13.2
+  },
+  {
+    "id": "w27",
+    "text": "from",
+    "start": 13.2,
+    "end": 13.44
+  },
+  {
+    "id": "w28",
+    "text": "their",
+    "start": 13.44,
+    "end": 13.68
+  },
+  {
+    "id": "w29",
+    "text": "families.",
+    "start": 13.68,
+    "end": 14.72
+  },
+  {
+    "id": "w30",
+    "text": "On",
+    "start": 14.72,
+    "end": 14.96
+  },
+  {
+    "id": "w31",
+    "text": "a",
+    "start": 14.96,
+    "end": 15.12
+  },
+  {
+    "id": "w32",
+    "text": "single",
+    "start": 15.12,
+    "end": 15.52
+  },
+  {
+    "id": "w33",
+    "text": "day,",
+    "start": 15.52,
+    "end": 16.08
+  },
+  {
+    "id": "w34",
+    "text": "Mauni",
+    "start": 16.08,
+    "end": 16.56
+  },
+  {
+    "id": "w35",
+    "text": "Amavasya,",
+    "start": 16.72,
+    "end": 17.92
+  },
+  {
+    "id": "w36",
+    "text": "8,725",
+    "start": 17.92,
+    "end": 20.4
+  },
+  {
+    "id": "w37",
+    "text": "people",
+    "start": 20.4,
+    "end": 20.72
+  },
+  {
+    "id": "w38",
+    "text": "were",
+    "start": 20.8,
+    "end": 21.04
+  },
+  {
+    "id": "w39",
+    "text": "reunited",
+    "start": 21.04,
+    "end": 22
+  },
+  {
+    "id": "w40",
+    "text": "at",
+    "start": 22,
+    "end": 22.24
+  },
+  {
+    "id": "w41",
+    "text": "the",
+    "start": 22.24,
+    "end": 22.4
+  },
+  {
+    "id": "w42",
+    "text": "digital",
+    "start": 22.4,
+    "end": 22.96
+  },
+  {
+    "id": "w43",
+    "text": "lost",
+    "start": 22.96,
+    "end": 23.44
+  },
+  {
+    "id": "w44",
+    "text": "and",
+    "start": 23.44,
+    "end": 23.6
+  },
+  {
+    "id": "w45",
+    "text": "found",
+    "start": 23.6,
+    "end": 23.92
+  },
+  {
+    "id": "w46",
+    "text": "desks",
+    "start": 24.08,
+    "end": 24.72
+  },
+  {
+    "id": "w47",
+    "text": "alone.",
+    "start": 24.72,
+    "end": 25.44
+  },
+  {
+    "id": "w48",
+    "text": "And",
+    "start": 25.44,
+    "end": 25.68
+  },
+  {
+    "id": "w49",
+    "text": "it",
+    "start": 25.68,
+    "end": 25.84
+  },
+  {
+    "id": "w50",
+    "text": "happens",
+    "start": 25.84,
+    "end": 26.4
+  },
+  {
+    "id": "w51",
+    "text": "again.",
+    "start": 26.4,
+    "end": 26.96
+  },
+  {
+    "id": "w52",
+    "text": "The",
+    "start": 26.96,
+    "end": 27.2
+  },
+  {
+    "id": "w53",
+    "text": "Simhasta",
+    "start": 27.2,
+    "end": 28.08
+  },
+  {
+    "id": "w54",
+    "text": "Kumbh",
+    "start": 28.08,
+    "end": 28.48
+  },
+  {
+    "id": "w55",
+    "text": "at",
+    "start": 28.48,
+    "end": 28.56
+  },
+  {
+    "id": "w56",
+    "text": "Nashik",
+    "start": 28.56,
+    "end": 29.28
+  },
+  {
+    "id": "w57",
+    "text": "expects",
+    "start": 29.44,
+    "end": 30.08
+  },
+  {
+    "id": "w58",
+    "text": "3",
+    "start": 30.08,
+    "end": 30.48
+  },
+  {
+    "id": "w59",
+    "text": "to",
+    "start": 30.48,
+    "end": 30.64
+  },
+  {
+    "id": "w60",
+    "text": "20",
+    "start": 30.72,
+    "end": 31.04
+  },
+  {
+    "id": "w61",
+    "text": "crore",
+    "start": 31.04,
+    "end": 31.52
+  },
+  {
+    "id": "w62",
+    "text": "pilgrims.",
+    "start": 31.6,
+    "end": 32.64
+  },
+  {
+    "id": "w63",
+    "text": "The",
+    "start": 32.64,
+    "end": 32.88
+  },
+  {
+    "id": "w64",
+    "text": "same",
+    "start": 32.88,
+    "end": 33.28
+  },
+  {
+    "id": "w65",
+    "text": "problem",
+    "start": 33.28,
+    "end": 33.6
+  },
+  {
+    "id": "w66",
+    "text": "appears",
+    "start": 33.68,
+    "end": 34.24
+  },
+  {
+    "id": "w67",
+    "text": "at",
+    "start": 34.24,
+    "end": 34.4
+  },
+  {
+    "id": "w68",
+    "text": "the",
+    "start": 34.4,
+    "end": 34.56
+  },
+  {
+    "id": "w69",
+    "text": "Hajj,",
+    "start": 34.56,
+    "end": 35.44
+  },
+  {
+    "id": "w70",
+    "text": "at",
+    "start": 35.44,
+    "end": 35.6
+  },
+  {
+    "id": "w71",
+    "text": "stadiums,",
+    "start": 35.6,
+    "end": 36.48
+  },
+  {
+    "id": "w72",
+    "text": "at",
+    "start": 36.48,
+    "end": 36.72
+  },
+  {
+    "id": "w73",
+    "text": "festivals,",
+    "start": 36.72,
+    "end": 37.68
+  },
+  {
+    "id": "w74",
+    "text": "and",
+    "start": 37.68,
+    "end": 37.92
+  },
+  {
+    "id": "w75",
+    "text": "in",
+    "start": 37.92,
+    "end": 38.08
+  },
+  {
+    "id": "w76",
+    "text": "floods.",
+    "start": 38.08,
+    "end": 39.04
+  },
+  {
+    "id": "w77",
+    "text": "The",
+    "start": 39.04,
+    "end": 39.28
+  },
+  {
+    "id": "w78",
+    "text": "people",
+    "start": 39.28,
+    "end": 39.6
+  },
+  {
+    "id": "w79",
+    "text": "who",
+    "start": 39.6,
+    "end": 39.84
+  },
+  {
+    "id": "w80",
+    "text": "get",
+    "start": 39.84,
+    "end": 40.08
+  },
+  {
+    "id": "w81",
+    "text": "lost",
+    "start": 40.08,
+    "end": 40.48
+  },
+  {
+    "id": "w82",
+    "text": "are",
+    "start": 40.48,
+    "end": 40.64
+  },
+  {
+    "id": "w83",
+    "text": "the",
+    "start": 40.64,
+    "end": 40.72
+  },
+  {
+    "id": "w84",
+    "text": "ones",
+    "start": 40.72,
+    "end": 41.12
+  },
+  {
+    "id": "w85",
+    "text": "a",
+    "start": 41.12,
+    "end": 41.28
+  },
+  {
+    "id": "w86",
+    "text": "smartphone",
+    "start": 41.28,
+    "end": 41.92
+  },
+  {
+    "id": "w87",
+    "text": "can't",
+    "start": 41.92,
+    "end": 42.24
+  },
+  {
+    "id": "w88",
+    "text": "help.",
+    "start": 42.24,
+    "end": 42.88
+  },
+  {
+    "id": "w89",
+    "text": "An",
+    "start": 42.88,
+    "end": 43.04
+  },
+  {
+    "id": "w90",
+    "text": "80-year-old",
+    "start": 43.04,
+    "end": 44.08
+  },
+  {
+    "id": "w91",
+    "text": "who",
+    "start": 44.08,
+    "end": 44.24
+  },
+  {
+    "id": "w92",
+    "text": "can't",
+    "start": 44.24,
+    "end": 44.56
+  },
+  {
+    "id": "w93",
+    "text": "read",
+    "start": 44.56,
+    "end": 44.88
+  },
+  {
+    "id": "w94",
+    "text": "and",
+    "start": 44.96,
+    "end": 45.2
+  },
+  {
+    "id": "w95",
+    "text": "has",
+    "start": 45.2,
+    "end": 45.52
+  },
+  {
+    "id": "w96",
+    "text": "no",
+    "start": 45.52,
+    "end": 45.76
+  },
+  {
+    "id": "w97",
+    "text": "phone.",
+    "start": 45.76,
+    "end": 46.56
+  },
+  {
+    "id": "w98",
+    "text": "A",
+    "start": 46.56,
+    "end": 46.8
+  },
+  {
+    "id": "w99",
+    "text": "child.",
+    "start": 46.8,
+    "end": 47.6
+  },
+  {
+    "id": "w100",
+    "text": "A",
+    "start": 47.6,
+    "end": 47.76
+  },
+  {
+    "id": "w101",
+    "text": "pilgrim",
+    "start": 47.76,
+    "end": 48.4
+  },
+  {
+    "id": "w102",
+    "text": "who",
+    "start": 48.4,
+    "end": 48.56
+  },
+  {
+    "id": "w103",
+    "text": "only",
+    "start": 48.56,
+    "end": 48.72
+  },
+  {
+    "id": "w104",
+    "text": "speaks",
+    "start": 48.72,
+    "end": 49.2
+  },
+  {
+    "id": "w105",
+    "text": "Awadhi",
+    "start": 49.2,
+    "end": 49.92
+  },
+  {
+    "id": "w106",
+    "text": "or",
+    "start": 49.92,
+    "end": 50
+  },
+  {
+    "id": "w107",
+    "text": "Bojpuri.",
+    "start": 50,
+    "end": 51.2
+  },
+  {
+    "id": "w108",
+    "text": "Today,",
+    "start": 51.2,
+    "end": 51.84
+  },
+  {
+    "id": "w109",
+    "text": "a",
+    "start": 51.84,
+    "end": 52
+  },
+  {
+    "id": "w110",
+    "text": "volunteer",
+    "start": 52,
+    "end": 52.72
+  },
+  {
+    "id": "w111",
+    "text": "writes",
+    "start": 52.72,
+    "end": 53.2
+  },
+  {
+    "id": "w112",
+    "text": "her",
+    "start": 53.2,
+    "end": 53.44
+  },
+  {
+    "id": "w113",
+    "text": "story",
+    "start": 53.44,
+    "end": 53.92
+  },
+  {
+    "id": "w114",
+    "text": "by",
+    "start": 53.92,
+    "end": 54.16
+  },
+  {
+    "id": "w115",
+    "text": "hand.",
+    "start": 54.16,
+    "end": 54.8
+  },
+  {
+    "id": "w116",
+    "text": "10",
+    "start": 54.8,
+    "end": 55.2
+  },
+  {
+    "id": "w117",
+    "text": "desks",
+    "start": 55.2,
+    "end": 55.76
+  },
+  {
+    "id": "w118",
+    "text": "can't",
+    "start": 55.76,
+    "end": 56.16
+  },
+  {
+    "id": "w119",
+    "text": "see",
+    "start": 56.16,
+    "end": 56.4
+  },
+  {
+    "id": "w120",
+    "text": "each",
+    "start": 56.4,
+    "end": 56.64
+  },
+  {
+    "id": "w121",
+    "text": "other's",
+    "start": 56.64,
+    "end": 57.04
+  },
+  {
+    "id": "w122",
+    "text": "notes.",
+    "start": 57.04,
+    "end": 57.76
+  },
+  {
+    "id": "w123",
+    "text": "A",
+    "start": 57.76,
+    "end": 57.92
+  },
+  {
+    "id": "w124",
+    "text": "loudspeaker",
+    "start": 57.92,
+    "end": 58.8
+  },
+  {
+    "id": "w125",
+    "text": "calls",
+    "start": 58.8,
+    "end": 59.28
+  },
+  {
+    "id": "w126",
+    "text": "out",
+    "start": 59.28,
+    "end": 59.52
+  },
+  {
+    "id": "w127",
+    "text": "names",
+    "start": 59.52,
+    "end": 60
+  },
+  {
+    "id": "w128",
+    "text": "for",
+    "start": 60,
+    "end": 60.24
+  },
+  {
+    "id": "w129",
+    "text": "hours.",
+    "start": 60.24,
+    "end": 60.88
+  },
+  {
+    "id": "w130",
+    "text": "and",
+    "start": 60.95,
+    "end": 61.27
+  },
+  {
+    "id": "w131",
+    "text": "a",
+    "start": 61.27,
+    "end": 61.43
+  },
+  {
+    "id": "w132",
+    "text": "child",
+    "start": 61.43,
+    "end": 61.83
+  },
+  {
+    "id": "w133",
+    "text": "can",
+    "start": 61.83,
+    "end": 61.99
+  },
+  {
+    "id": "w134",
+    "text": "be",
+    "start": 61.99,
+    "end": 62.15
+  },
+  {
+    "id": "w135",
+    "text": "handed",
+    "start": 62.15,
+    "end": 62.63
+  },
+  {
+    "id": "w136",
+    "text": "to",
+    "start": 62.63,
+    "end": 62.79
+  },
+  {
+    "id": "w137",
+    "text": "the",
+    "start": 62.79,
+    "end": 62.87
+  },
+  {
+    "id": "w138",
+    "text": "wrong",
+    "start": 62.87,
+    "end": 63.27
+  },
+  {
+    "id": "w139",
+    "text": "adult.",
+    "start": 63.27,
+    "end": 64.15
+  },
+  {
+    "id": "w140",
+    "text": "Why",
+    "start": 64.15,
+    "end": 64.55
+  },
+  {
+    "id": "w141",
+    "text": "isn't",
+    "start": 64.55,
+    "end": 64.87
+  },
+  {
+    "id": "w142",
+    "text": "this",
+    "start": 64.87,
+    "end": 65.11
+  },
+  {
+    "id": "w143",
+    "text": "easy",
+    "start": 65.11,
+    "end": 65.51
+  },
+  {
+    "id": "w144",
+    "text": "to",
+    "start": 65.51,
+    "end": 65.67
+  },
+  {
+    "id": "w145",
+    "text": "fix?",
+    "start": 65.67,
+    "end": 66.39
+  },
+  {
+    "id": "w146",
+    "text": "An",
+    "start": 66.39,
+    "end": 66.63
+  },
+  {
+    "id": "w147",
+    "text": "app",
+    "start": 66.63,
+    "end": 66.95
+  },
+  {
+    "id": "w148",
+    "text": "doesn't",
+    "start": 67.03,
+    "end": 67.35
+  },
+  {
+    "id": "w149",
+    "text": "help",
+    "start": 67.35,
+    "end": 67.67
+  },
+  {
+    "id": "w150",
+    "text": "the",
+    "start": 67.67,
+    "end": 67.83
+  },
+  {
+    "id": "w151",
+    "text": "person",
+    "start": 67.83,
+    "end": 68.15
+  },
+  {
+    "id": "w152",
+    "text": "who",
+    "start": 68.15,
+    "end": 68.31
+  },
+  {
+    "id": "w153",
+    "text": "has",
+    "start": 68.31,
+    "end": 68.55
+  },
+  {
+    "id": "w154",
+    "text": "no",
+    "start": 68.55,
+    "end": 68.79
+  },
+  {
+    "id": "w155",
+    "text": "phone.",
+    "start": 68.79,
+    "end": 69.51
+  },
+  {
+    "id": "w156",
+    "text": "Networks",
+    "start": 69.51,
+    "end": 70.31
+  },
+  {
+    "id": "w157",
+    "text": "slowed",
+    "start": 70.31,
+    "end": 70.79
+  },
+  {
+    "id": "w158",
+    "text": "down",
+    "start": 70.79,
+    "end": 70.95
+  },
+  {
+    "id": "w159",
+    "text": "at",
+    "start": 70.95,
+    "end": 71.11
+  },
+  {
+    "id": "w160",
+    "text": "the",
+    "start": 71.11,
+    "end": 71.27
+  },
+  {
+    "id": "w161",
+    "text": "peak.",
+    "start": 71.27,
+    "end": 71.91
+  },
+  {
+    "id": "w162",
+    "text": "In",
+    "start": 71.91,
+    "end": 72.15
+  },
+  {
+    "id": "w163",
+    "text": "2025,",
+    "start": 72.15,
+    "end": 73.35
+  },
+  {
+    "id": "w164",
+    "text": "5G",
+    "start": 73.35,
+    "end": 74.15
+  },
+  {
+    "id": "w165",
+    "text": "speeds",
+    "start": 74.23,
+    "end": 74.55
+  },
+  {
+    "id": "w166",
+    "text": "fell",
+    "start": 74.71,
+    "end": 74.95
+  },
+  {
+    "id": "w167",
+    "text": "by",
+    "start": 74.95,
+    "end": 75.19
+  },
+  {
+    "id": "w168",
+    "text": "more",
+    "start": 75.19,
+    "end": 75.35
+  },
+  {
+    "id": "w169",
+    "text": "than",
+    "start": 75.35,
+    "end": 75.51
+  },
+  {
+    "id": "w170",
+    "text": "40%",
+    "start": 75.51,
+    "end": 76.23
+  },
+  {
+    "id": "w171",
+    "text": "on",
+    "start": 76.39,
+    "end": 76.55
+  },
+  {
+    "id": "w172",
+    "text": "the",
+    "start": 76.55,
+    "end": 76.71
+  },
+  {
+    "id": "w173",
+    "text": "busiest",
+    "start": 76.71,
+    "end": 77.27
+  },
+  {
+    "id": "w174",
+    "text": "days.",
+    "start": 77.27,
+    "end": 77.91
+  },
+  {
+    "id": "w175",
+    "text": "Even",
+    "start": 77.91,
+    "end": 78.23
+  },
+  {
+    "id": "w176",
+    "text": "after",
+    "start": 78.23,
+    "end": 78.55
+  },
+  {
+    "id": "w177",
+    "text": "hundreds",
+    "start": 78.55,
+    "end": 79.03
+  },
+  {
+    "id": "w178",
+    "text": "of",
+    "start": 79.03,
+    "end": 79.19
+  },
+  {
+    "id": "w179",
+    "text": "extra",
+    "start": 79.19,
+    "end": 79.67
+  },
+  {
+    "id": "w180",
+    "text": "towers.",
+    "start": 79.67,
+    "end": 80.55
+  },
+  {
+    "id": "w181",
+    "text": "Cloud",
+    "start": 80.55,
+    "end": 81.19
+  },
+  {
+    "id": "w182",
+    "text": "AI",
+    "start": 81.19,
+    "end": 81.67
+  },
+  {
+    "id": "w183",
+    "text": "needs",
+    "start": 81.67,
+    "end": 81.91
+  },
+  {
+    "id": "w184",
+    "text": "signal",
+    "start": 81.99,
+    "end": 82.47
+  },
+  {
+    "id": "w185",
+    "text": "and",
+    "start": 82.63,
+    "end": 82.87
+  },
+  {
+    "id": "w186",
+    "text": "every",
+    "start": 82.87,
+    "end": 83.19
+  },
+  {
+    "id": "w187",
+    "text": "message",
+    "start": 83.19,
+    "end": 83.67
+  },
+  {
+    "id": "w188",
+    "text": "costs",
+    "start": 83.67,
+    "end": 84.15
+  },
+  {
+    "id": "w189",
+    "text": "money.",
+    "start": 84.15,
+    "end": 84.79
+  },
+  {
+    "id": "w190",
+    "text": "And",
+    "start": 84.79,
+    "end": 85.11
+  },
+  {
+    "id": "w191",
+    "text": "face",
+    "start": 85.11,
+    "end": 85.35
+  },
+  {
+    "id": "w192",
+    "text": "cameras",
+    "start": 85.59,
+    "end": 86.15
+  },
+  {
+    "id": "w193",
+    "text": "need",
+    "start": 86.15,
+    "end": 86.31
+  },
+  {
+    "id": "w194",
+    "text": "internet",
+    "start": 86.47,
+    "end": 86.63
+  },
+  {
+    "id": "w195",
+    "text": "infrastructure",
+    "start": 87.11,
+    "end": 87.83
+  },
+  {
+    "id": "w196",
+    "text": "and",
+    "start": 87.91,
+    "end": 88.15
+  },
+  {
+    "id": "w197",
+    "text": "raise",
+    "start": 88.15,
+    "end": 88.55
+  },
+  {
+    "id": "w198",
+    "text": "privacy",
+    "start": 88.55,
+    "end": 89.03
+  },
+  {
+    "id": "w199",
+    "text": "worries.",
+    "start": 89.03,
+    "end": 89.75
+  },
+  {
+    "id": "w200",
+    "text": "Mela",
+    "start": 89.75,
+    "end": 90.07
+  },
+  {
+    "id": "w201",
+    "text": "Milap",
+    "start": 90.31,
+    "end": 90.79
+  },
+  {
+    "id": "w202",
+    "text": "works",
+    "start": 91.03,
+    "end": 91.35
+  },
+  {
+    "id": "w203",
+    "text": "with",
+    "start": 91.35,
+    "end": 91.59
+  },
+  {
+    "id": "w204",
+    "text": "or",
+    "start": 91.59,
+    "end": 91.75
+  },
+  {
+    "id": "w205",
+    "text": "without",
+    "start": 91.75,
+    "end": 92.23
+  },
+  {
+    "id": "w206",
+    "text": "internet",
+    "start": 92.23,
+    "end": 92.47
+  },
+  {
+    "id": "w207",
+    "text": "in",
+    "start": 93.03,
+    "end": 93.27
+  },
+  {
+    "id": "w208",
+    "text": "four",
+    "start": 93.27,
+    "end": 93.59
+  },
+  {
+    "id": "w209",
+    "text": "steps.",
+    "start": 93.59,
+    "end": 94.47
+  },
+  {
+    "id": "w210",
+    "text": "1.",
+    "start": 94.47,
+    "end": 95.35
+  },
+  {
+    "id": "w211",
+    "text": "A",
+    "start": 95.35,
+    "end": 95.51
+  },
+  {
+    "id": "w212",
+    "text": "wristband",
+    "start": 95.51,
+    "end": 96.31
+  },
+  {
+    "id": "w213",
+    "text": "at",
+    "start": 96.31,
+    "end": 96.47
+  },
+  {
+    "id": "w214",
+    "text": "the",
+    "start": 96.47,
+    "end": 96.63
+  },
+  {
+    "id": "w215",
+    "text": "gate.",
+    "start": 96.63,
+    "end": 97.35
+  },
+  {
+    "id": "w216",
+    "text": "Familiar",
+    "start": 97.35,
+    "end": 98.87
+  },
+  {
+    "id": "w217",
+    "text": "band",
+    "start": 98.87,
+    "end": 99.19
+  },
+  {
+    "id": "w218",
+    "text": "on",
+    "start": 99.19,
+    "end": 99.35
+  },
+  {
+    "id": "w219",
+    "text": "children",
+    "start": 99.35,
+    "end": 99.75
+  },
+  {
+    "id": "w220",
+    "text": "and",
+    "start": 99.75,
+    "end": 99.99
+  },
+  {
+    "id": "w221",
+    "text": "elders",
+    "start": 99.99,
+    "end": 100.55
+  },
+  {
+    "id": "w222",
+    "text": "and",
+    "start": 100.71,
+    "end": 100.95
+  },
+  {
+    "id": "w223",
+    "text": "keep",
+    "start": 100.95,
+    "end": 101.27
+  },
+  {
+    "id": "w224",
+    "text": "a",
+    "start": 101.27,
+    "end": 101.35
+  },
+  {
+    "id": "w225",
+    "text": "card",
+    "start": 101.35,
+    "end": 101.67
+  },
+  {
+    "id": "w226",
+    "text": "with",
+    "start": 101.67,
+    "end": 101.83
+  },
+  {
+    "id": "w227",
+    "text": "a",
+    "start": 101.83,
+    "end": 101.99
+  },
+  {
+    "id": "w228",
+    "text": "secret",
+    "start": 101.99,
+    "end": 102.39
+  },
+  {
+    "id": "w229",
+    "text": "reunion",
+    "start": 102.39,
+    "end": 103.11
+  },
+  {
+    "id": "w230",
+    "text": "code.",
+    "start": 103.11,
+    "end": 103.83
+  },
+  {
+    "id": "w231",
+    "text": "2",
+    "start": 103.83,
+    "end": 104.31
+  },
+  {
+    "id": "w232",
+    "text": "Any",
+    "start": 104.71,
+    "end": 105.03
+  },
+  {
+    "id": "w233",
+    "text": "phone",
+    "start": 105.03,
+    "end": 105.43
+  },
+  {
+    "id": "w234",
+    "text": "becomes",
+    "start": 105.43,
+    "end": 105.83
+  },
+  {
+    "id": "w235",
+    "text": "a",
+    "start": 105.83,
+    "end": 105.99
+  },
+  {
+    "id": "w236",
+    "text": "beacon.",
+    "start": 105.99,
+    "end": 106.79
+  },
+  {
+    "id": "w237",
+    "text": "No",
+    "start": 106.79,
+    "end": 107.11
+  },
+  {
+    "id": "w238",
+    "text": "signal.",
+    "start": 107.11,
+    "end": 107.99
+  },
+  {
+    "id": "w239",
+    "text": "Her",
+    "start": 107.99,
+    "end": 108.31
+  },
+  {
+    "id": "w240",
+    "text": "words",
+    "start": 108.31,
+    "end": 108.71
+  },
+  {
+    "id": "w241",
+    "text": "become",
+    "start": 108.71,
+    "end": 109.03
+  },
+  {
+    "id": "w242",
+    "text": "a",
+    "start": 109.03,
+    "end": 109.19
+  },
+  {
+    "id": "w243",
+    "text": "code",
+    "start": 109.19,
+    "end": 109.51
+  },
+  {
+    "id": "w244",
+    "text": "on",
+    "start": 109.51,
+    "end": 109.67
+  },
+  {
+    "id": "w245",
+    "text": "the",
+    "start": 109.67,
+    "end": 109.75
+  },
+  {
+    "id": "w246",
+    "text": "screen.",
+    "start": 109.75,
+    "end": 110.39
+  },
+  {
+    "id": "w247",
+    "text": "A",
+    "start": 110.39,
+    "end": 110.55
+  },
+  {
+    "id": "w248",
+    "text": "volunteer's",
+    "start": 110.55,
+    "end": 111.35
+  },
+  {
+    "id": "w249",
+    "text": "phone",
+    "start": 111.35,
+    "end": 111.67
+  },
+  {
+    "id": "w250",
+    "text": "scans",
+    "start": 111.67,
+    "end": 112.07
+  },
+  {
+    "id": "w251",
+    "text": "it",
+    "start": 112.07,
+    "end": 112.23
+  },
+  {
+    "id": "w252",
+    "text": "and",
+    "start": 112.23,
+    "end": 112.39
+  },
+  {
+    "id": "w253",
+    "text": "carries",
+    "start": 112.39,
+    "end": 112.79
+  },
+  {
+    "id": "w254",
+    "text": "it",
+    "start": 112.79,
+    "end": 112.95
+  },
+  {
+    "id": "w255",
+    "text": "to",
+    "start": 112.95,
+    "end": 113.11
+  },
+  {
+    "id": "w256",
+    "text": "the",
+    "start": 113.11,
+    "end": 113.27
+  },
+  {
+    "id": "w257",
+    "text": "desk.",
+    "start": 113.27,
+    "end": 113.75
+  },
+  {
+    "id": "w258",
+    "text": "3",
+    "start": 113.99,
+    "end": 114.47
+  },
+  {
+    "id": "w259",
+    "text": "The",
+    "start": 114.71,
+    "end": 114.95
+  },
+  {
+    "id": "w260",
+    "text": "desk",
+    "start": 114.95,
+    "end": 115.35
+  },
+  {
+    "id": "w261",
+    "text": "lends",
+    "start": 115.35,
+    "end": 115.91
+  },
+  {
+    "id": "w262",
+    "text": "its",
+    "start": 115.91,
+    "end": 115.99
+  },
+  {
+    "id": "w263",
+    "text": "AI.",
+    "start": 116.15,
+    "end": 117.03
+  },
+  {
+    "id": "w264",
+    "text": "One",
+    "start": 117.03,
+    "end": 117.35
+  },
+  {
+    "id": "w265",
+    "text": "laptop",
+    "start": 117.35,
+    "end": 117.83
+  },
+  {
+    "id": "w266",
+    "text": "runs",
+    "start": 117.83,
+    "end": 118.15
+  },
+  {
+    "id": "w267",
+    "text": "Google's",
+    "start": 118.15,
+    "end": 118.55
+  },
+  {
+    "id": "w268",
+    "text": "Gemini",
+    "start": 118.55,
+    "end": 119.03
+  },
+  {
+    "id": "w269",
+    "text": "Nano.",
+    "start": 119.19,
+    "end": 119.75
+  },
+  {
+    "id": "w270",
+    "text": "Inside",
+    "start": 119.9,
+    "end": 120.54
+  },
+  {
+    "id": "w271",
+    "text": "Chrome.",
+    "start": 120.54,
+    "end": 121.26
+  },
+  {
+    "id": "w272",
+    "text": "Cheap",
+    "start": 121.26,
+    "end": 121.74
+  },
+  {
+    "id": "w273",
+    "text": "phones",
+    "start": 121.74,
+    "end": 122.14
+  },
+  {
+    "id": "w274",
+    "text": "with",
+    "start": 122.14,
+    "end": 122.3
+  },
+  {
+    "id": "w275",
+    "text": "no",
+    "start": 122.3,
+    "end": 122.54
+  },
+  {
+    "id": "w276",
+    "text": "AI",
+    "start": 122.54,
+    "end": 123.02
+  },
+  {
+    "id": "w277",
+    "text": "borrow",
+    "start": 123.02,
+    "end": 123.42
+  },
+  {
+    "id": "w278",
+    "text": "it",
+    "start": 123.42,
+    "end": 123.66
+  },
+  {
+    "id": "w279",
+    "text": "over",
+    "start": 123.66,
+    "end": 123.9
+  },
+  {
+    "id": "w280",
+    "text": "local",
+    "start": 123.9,
+    "end": 124.22
+  },
+  {
+    "id": "w281",
+    "text": "Wi-Fi.",
+    "start": 124.3,
+    "end": 125.1
+  },
+  {
+    "id": "w282",
+    "text": "So",
+    "start": 125.1,
+    "end": 125.42
+  },
+  {
+    "id": "w283",
+    "text": "messy",
+    "start": 125.42,
+    "end": 125.9
+  },
+  {
+    "id": "w284",
+    "text": "Hindi",
+    "start": 125.9,
+    "end": 126.14
+  },
+  {
+    "id": "w285",
+    "text": "and",
+    "start": 126.22,
+    "end": 126.38
+  },
+  {
+    "id": "w286",
+    "text": "Awades",
+    "start": 126.38,
+    "end": 127.34
+  },
+  {
+    "id": "w287",
+    "text": "are",
+    "start": 127.34,
+    "end": 127.5
+  },
+  {
+    "id": "w288",
+    "text": "read",
+    "start": 127.5,
+    "end": 127.74
+  },
+  {
+    "id": "w289",
+    "text": "on",
+    "start": 127.74,
+    "end": 127.9
+  },
+  {
+    "id": "w290",
+    "text": "the",
+    "start": 127.9,
+    "end": 128.06
+  },
+  {
+    "id": "w291",
+    "text": "device.",
+    "start": 128.06,
+    "end": 128.78
+  },
+  {
+    "id": "w292",
+    "text": "No",
+    "start": 128.78,
+    "end": 129.1
+  },
+  {
+    "id": "w293",
+    "text": "internet.",
+    "start": 129.1,
+    "end": 129.98
+  },
+  {
+    "id": "w294",
+    "text": "No",
+    "start": 129.98,
+    "end": 130.22
+  },
+  {
+    "id": "w295",
+    "text": "cost",
+    "start": 130.22,
+    "end": 130.54
+  },
+  {
+    "id": "w296",
+    "text": "per",
+    "start": 130.7,
+    "end": 130.94
+  },
+  {
+    "id": "w297",
+    "text": "message.",
+    "start": 130.94,
+    "end": 131.82
+  },
+  {
+    "id": "w298",
+    "text": "4.",
+    "start": 131.82,
+    "end": 132.62
+  },
+  {
+    "id": "w299",
+    "text": "Match,",
+    "start": 132.62,
+    "end": 133.26
+  },
+  {
+    "id": "w300",
+    "text": "Announce,",
+    "start": 133.26,
+    "end": 133.98
+  },
+  {
+    "id": "w301",
+    "text": "and",
+    "start": 133.98,
+    "end": 134.22
+  },
+  {
+    "id": "w302",
+    "text": "Handover.",
+    "start": 134.22,
+    "end": 135.18
+  },
+  {
+    "id": "w303",
+    "text": "Simple",
+    "start": 135.18,
+    "end": 135.66
+  },
+  {
+    "id": "w304",
+    "text": "rules",
+    "start": 135.66,
+    "end": 135.98
+  },
+  {
+    "id": "w305",
+    "text": "find",
+    "start": 136.14,
+    "end": 136.46
+  },
+  {
+    "id": "w306",
+    "text": "the",
+    "start": 136.46,
+    "end": 136.54
+  },
+  {
+    "id": "w307",
+    "text": "match",
+    "start": 136.54,
+    "end": 136.94
+  },
+  {
+    "id": "w308",
+    "text": "and",
+    "start": 137.02,
+    "end": 137.18
+  },
+  {
+    "id": "w309",
+    "text": "show",
+    "start": 137.18,
+    "end": 137.58
+  },
+  {
+    "id": "w310",
+    "text": "why.",
+    "start": 137.58,
+    "end": 138.14
+  },
+  {
+    "id": "w311",
+    "text": "The",
+    "start": 138.14,
+    "end": 138.38
+  },
+  {
+    "id": "w312",
+    "text": "desk",
+    "start": 138.38,
+    "end": 138.78
+  },
+  {
+    "id": "w313",
+    "text": "announces",
+    "start": 138.78,
+    "end": 139.34
+  },
+  {
+    "id": "w314",
+    "text": "it",
+    "start": 139.34,
+    "end": 139.58
+  },
+  {
+    "id": "w315",
+    "text": "on",
+    "start": 139.58,
+    "end": 139.66
+  },
+  {
+    "id": "w316",
+    "text": "the",
+    "start": 139.66,
+    "end": 139.82
+  },
+  {
+    "id": "w317",
+    "text": "loudspeaker",
+    "start": 139.82,
+    "end": 140.7
+  },
+  {
+    "id": "w318",
+    "text": "in",
+    "start": 140.86,
+    "end": 141.1
+  },
+  {
+    "id": "w319",
+    "text": "Hindi.",
+    "start": 141.1,
+    "end": 141.9
+  },
+  {
+    "id": "w320",
+    "text": "Same",
+    "start": 141.9,
+    "end": 142.38
+  },
+  {
+    "id": "w321",
+    "text": "band,",
+    "start": 142.38,
+    "end": 143.02
+  },
+  {
+    "id": "w322",
+    "text": "same",
+    "start": 143.02,
+    "end": 143.42
+  },
+  {
+    "id": "w323",
+    "text": "person.",
+    "start": 143.42,
+    "end": 144.14
+  },
+  {
+    "id": "w324",
+    "text": "And",
+    "start": 144.14,
+    "end": 144.38
+  },
+  {
+    "id": "w325",
+    "text": "she",
+    "start": 144.38,
+    "end": 144.7
+  },
+  {
+    "id": "w326",
+    "text": "goes",
+    "start": 144.7,
+    "end": 145.02
+  },
+  {
+    "id": "w327",
+    "text": "home",
+    "start": 145.02,
+    "end": 145.34
+  },
+  {
+    "id": "w328",
+    "text": "only",
+    "start": 145.34,
+    "end": 145.66
+  },
+  {
+    "id": "w329",
+    "text": "with",
+    "start": 145.66,
+    "end": 145.82
+  },
+  {
+    "id": "w330",
+    "text": "her",
+    "start": 145.82,
+    "end": 146.06
+  },
+  {
+    "id": "w331",
+    "text": "family's",
+    "start": 146.06,
+    "end": 146.7
+  },
+  {
+    "id": "w332",
+    "text": "code.",
+    "start": 146.7,
+    "end": 147.34
+  },
+  {
+    "id": "w333",
+    "text": "When",
+    "start": 147.34,
+    "end": 147.58
+  },
+  {
+    "id": "w334",
+    "text": "the",
+    "start": 147.58,
+    "end": 147.82
+  },
+  {
+    "id": "w335",
+    "text": "signal",
+    "start": 147.82,
+    "end": 148.3
+  },
+  {
+    "id": "w336",
+    "text": "returns,",
+    "start": 148.3,
+    "end": 149.02
+  },
+  {
+    "id": "w337",
+    "text": "Firebase",
+    "start": 149.02,
+    "end": 149.82
+  },
+  {
+    "id": "w338",
+    "text": "AI",
+    "start": 149.82,
+    "end": 150.3
+  },
+  {
+    "id": "w339",
+    "text": "logic",
+    "start": 150.3,
+    "end": 150.7
+  },
+  {
+    "id": "w340",
+    "text": "matches",
+    "start": 150.7,
+    "end": 151.18
+  },
+  {
+    "id": "w341",
+    "text": "across",
+    "start": 151.18,
+    "end": 151.58
+  },
+  {
+    "id": "w342",
+    "text": "every",
+    "start": 151.58,
+    "end": 151.82
+  },
+  {
+    "id": "w343",
+    "text": "desk",
+    "start": 151.82,
+    "end": 152.22
+  },
+  {
+    "id": "w344",
+    "text": "in",
+    "start": 152.22,
+    "end": 152.38
+  },
+  {
+    "id": "w345",
+    "text": "the",
+    "start": 152.38,
+    "end": 152.54
+  },
+  {
+    "id": "w346",
+    "text": "cloud.",
+    "start": 152.54,
+    "end": 153.34
+  },
+  {
+    "id": "w347",
+    "text": "We",
+    "start": 153.34,
+    "end": 153.58
+  },
+  {
+    "id": "w348",
+    "text": "tested",
+    "start": 153.58,
+    "end": 154.06
+  },
+  {
+    "id": "w349",
+    "text": "it",
+    "start": 154.06,
+    "end": 154.22
+  },
+  {
+    "id": "w350",
+    "text": "on",
+    "start": 154.22,
+    "end": 154.38
+  },
+  {
+    "id": "w351",
+    "text": "50",
+    "start": 154.38,
+    "end": 154.94
+  },
+  {
+    "id": "w352",
+    "text": "lost",
+    "start": 154.94,
+    "end": 155.34
+  },
+  {
+    "id": "w353",
+    "text": "and",
+    "start": 155.34,
+    "end": 155.5
+  },
+  {
+    "id": "w354",
+    "text": "found",
+    "start": 155.5,
+    "end": 155.9
+  },
+  {
+    "id": "w355",
+    "text": "pairs.",
+    "start": 155.9,
+    "end": 156.62
+  },
+  {
+    "id": "w356",
+    "text": "In",
+    "start": 156.62,
+    "end": 156.86
+  },
+  {
+    "id": "w357",
+    "text": "mixed",
+    "start": 156.86,
+    "end": 157.26
+  },
+  {
+    "id": "w358",
+    "text": "Hindi,",
+    "start": 157.26,
+    "end": 157.98
+  },
+  {
+    "id": "w359",
+    "text": "Awad,",
+    "start": 157.98,
+    "end": 158.78
+  },
+  {
+    "id": "w360",
+    "text": "and",
+    "start": 158.78,
+    "end": 158.94
+  },
+  {
+    "id": "w361",
+    "text": "Bojburi.",
+    "start": 158.94,
+    "end": 160.14
+  },
+  {
+    "id": "w362",
+    "text": "On",
+    "start": 160.14,
+    "end": 160.38
+  },
+  {
+    "id": "w363",
+    "text": "device",
+    "start": 160.38,
+    "end": 160.7
+  },
+  {
+    "id": "w364",
+    "text": "Nano",
+    "start": 160.94,
+    "end": 161.34
+  },
+  {
+    "id": "w365",
+    "text": "helped",
+    "start": 161.5,
+    "end": 161.9
+  },
+  {
+    "id": "w366",
+    "text": "the",
+    "start": 161.9,
+    "end": 161.98
+  },
+  {
+    "id": "w367",
+    "text": "desk",
+    "start": 161.98,
+    "end": 162.3
+  },
+  {
+    "id": "w368",
+    "text": "act",
+    "start": 162.3,
+    "end": 162.62
+  },
+  {
+    "id": "w369",
+    "text": "on",
+    "start": 162.62,
+    "end": 162.78
+  },
+  {
+    "id": "w370",
+    "text": "37",
+    "start": 162.78,
+    "end": 163.5
+  },
+  {
+    "id": "w371",
+    "text": "families",
+    "start": 163.5,
+    "end": 164.22
+  },
+  {
+    "id": "w372",
+    "text": "instead",
+    "start": 164.38,
+    "end": 164.86
+  },
+  {
+    "id": "w373",
+    "text": "of",
+    "start": 164.86,
+    "end": 165.02
+  },
+  {
+    "id": "w374",
+    "text": "30,",
+    "start": 165.02,
+    "end": 165.82
+  },
+  {
+    "id": "w375",
+    "text": "with",
+    "start": 165.82,
+    "end": 166.06
+  },
+  {
+    "id": "w376",
+    "text": "zero",
+    "start": 166.06,
+    "end": 166.46
+  },
+  {
+    "id": "w377",
+    "text": "wrong",
+    "start": 166.46,
+    "end": 166.86
+  },
+  {
+    "id": "w378",
+    "text": "matches",
+    "start": 166.86,
+    "end": 167.34
+  },
+  {
+    "id": "w379",
+    "text": "marked",
+    "start": 167.34,
+    "end": 167.82
+  },
+  {
+    "id": "w380",
+    "text": "likely,",
+    "start": 167.82,
+    "end": 168.46
+  },
+  {
+    "id": "w381",
+    "text": "and",
+    "start": 168.46,
+    "end": 168.7
+  },
+  {
+    "id": "w382",
+    "text": "we",
+    "start": 168.7,
+    "end": 168.94
+  },
+  {
+    "id": "w383",
+    "text": "published",
+    "start": 168.94,
+    "end": 169.42
+  },
+  {
+    "id": "w384",
+    "text": "what",
+    "start": 169.42,
+    "end": 169.66
+  },
+  {
+    "id": "w385",
+    "text": "failed.",
+    "start": 169.66,
+    "end": 170.3
+  },
+  {
+    "id": "w386",
+    "text": "Mela",
+    "start": 170.3,
+    "end": 170.62
+  },
+  {
+    "id": "w387",
+    "text": "Mila.",
+    "start": 170.86,
+    "end": 171.66
+  },
+  {
+    "id": "w388",
+    "text": "When",
+    "start": 171.66,
+    "end": 171.9
+  },
+  {
+    "id": "w389",
+    "text": "phones",
+    "start": 171.9,
+    "end": 172.38
+  },
+  {
+    "id": "w390",
+    "text": "can't",
+    "start": 172.38,
+    "end": 172.78
+  },
+  {
+    "id": "w391",
+    "text": "help,",
+    "start": 172.78,
+    "end": 173.26
+  },
+  {
+    "id": "w392",
+    "text": "the",
+    "start": 173.26,
+    "end": 173.42
+  },
+  {
+    "id": "w393",
+    "text": "crowd",
+    "start": 173.42,
+    "end": 173.9
+  },
+  {
+    "id": "w394",
+    "text": "becomes",
+    "start": 173.9,
+    "end": 174.3
+  },
+  {
+    "id": "w395",
+    "text": "the",
+    "start": 174.3,
+    "end": 174.46
+  },
+  {
+    "id": "w396",
+    "text": "network.",
+    "start": 174.46,
+    "end": 175.1
+  },
+  {
+    "id": "w397",
+    "text": "Ready",
+    "start": 175.1,
+    "end": 175.42
+  },
+  {
+    "id": "w398",
+    "text": "for",
+    "start": 175.42,
+    "end": 175.66
+  },
+  {
+    "id": "w399",
+    "text": "Nashik",
+    "start": 175.66,
+    "end": 176.3
+  },
+  {
+    "id": "w400",
+    "text": "2027.",
+    "start": 176.54,
+    "end": 177.98
+  }
+]

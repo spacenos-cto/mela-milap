@@ -1,0 +1,27 @@
+In 2025, the Maha Kumbh at Prayagraj drew sixty-six crore visits in forty-five days. The largest gathering in human history.
+
+More than fifty thousand people were separated from their families. On a single day, Mauni Amavasya, eight thousand seven hundred and twenty-five people were reunited at the digital lost-and-found desks alone.
+
+And it happens again. The Simhastha Kumbh at Nashik expects three to twenty crore pilgrims. The same problem appears at the Hajj, at stadiums, at festivals, and in floods.
+
+The people who get lost are the ones a smartphone can't help. An eighty-year-old who can't read and has no phone. A child. A pilgrim who only speaks Awadhi or Bhojpuri.
+
+Today, a volunteer writes her story by hand. Ten desks can't see each other's notes. A loudspeaker calls out names for hours. And a child can be handed to the wrong adult.
+
+Why isn't this easy to fix? An app doesn't help the person who has no phone. Networks slow down at the peak: in 2025, 5G speeds fell by more than forty percent on the busiest days, even after hundreds of extra towers. Cloud AI needs signal, and every message costs money. And face cameras need internet, infrastructure, and raise privacy worries.
+
+Mela Milap works with or without internet, in four steps.
+
+One. A wristband at the gate. Families put a QR band on children and elders, and keep a card with a secret reunion code.
+
+Two. Any phone becomes a beacon. No signal? Her words become a code on the screen. A volunteer's phone scans it, and carries it to the desk.
+
+Three. The desk lends its AI. One laptop runs Google's Gemini Nano, inside Chrome. Cheap phones with no AI borrow it over local Wi-Fi. So messy Hindi and Awadhi notes are read on the device. No internet. No cost per message.
+
+Four. Match, announce, and hand over. Simple rules find the match, and show why. The desk announces it on the loudspeaker, in Hindi. Same band, same person. And she goes home only with her family's code.
+
+When the signal returns, Firebase AI Logic matches across every desk in the cloud.
+
+We tested it on fifty lost-and-found pairs, in mixed Hindi, Awadhi and Bhojpuri. On-device Nano helped the desk act on thirty-seven families instead of thirty, with zero wrong matches marked likely. And we published what failed.
+
+Mela Milap. When phones can't help, the crowd becomes the network. Ready for Nashik, twenty twenty-seven.

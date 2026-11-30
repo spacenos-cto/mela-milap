@@ -1,0 +1,13 @@
+rules_version = '2';
+// Demo rules for the synthetic study. Before any real use: require Auth for desks, and limit reads to desk accounts.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    match /melaMilapReports/{id} {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['id','kind','text','fields','desk','where','at','reunited','demo'])
+        && request.resource.data.kind in ['lost', 'found']
+        && request.resource.data.text is string && request.resource.data.text.size() < 2000;
+      allow delete: if false;
+    }
+  }
+}

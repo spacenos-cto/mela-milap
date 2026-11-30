@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#060b13" />
+  <title>Mela Milap · Beacon</title>
+  <link rel="icon" href="icon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="mark"><i data-ic="beacon" data-size="17"></i></span><span class="name">Mela Milap</span> <span class="sub">Beacon</span></div>
+  <span class="led" id="sig">Scanning</span>
+</header>
+<section class="banner"><svg class="seal" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0l2.4 4.6 5.1-1.2-.9 5.1L23 12l-4.4 3.5.9 5.1-5.1-1.2L12 24l-2.4-4.6-5.1 1.2.9-5.1L1 12l4.4-3.5-.9-5.1 5.1 1.2z"/><circle cx="12" cy="12" r="4.2" fill="#1d1d1b"/></svg><span class="big sm">Beacon</span><div class="line"><span><b>Mela Milap</b> · for every pilgrim</span><span>हर यात्री के लिए</span></div></section>
+
+<main class="wrap narrow">
+  <!-- 1 -->
+  <section class="panel fade-in" id="s1">
+    <span class="label signal">No internet needed</span>
+    <h1 class="h1">Who is lost? <span class="muted" style="font-weight:500">कौन खोया है?</span></h1>
+    <p class="lede">Your phone turns your message into a beacon. The nearest volunteer's phone picks it up and carries it to the lost-and-found desk.</p>
+    <div class="choices one">
+      <button class="choice k-lost" data-k="lost"><span class="tile"><i data-ic="family" data-size="22"></i></span><span><span class="t">I lost someone</span><span class="s">मेरा कोई खो गया</span></span><i data-ic="arrow" class="go"></i></button>
+      <button class="choice k-found" data-k="found"><span class="tile"><i data-ic="person" data-size="22"></i></span><span><span class="t">I found someone alone</span><span class="s">मुझे कोई अकेला मिला</span></span><i data-ic="arrow" class="go"></i></button>
+      <button class="choice k-self" data-k="self"><span class="tile"><i data-ic="sos" data-size="22"></i></span><span><span class="t">I am lost</span><span class="s">मैं खो गया / गई हूँ</span></span><i data-ic="arrow" class="go"></i></button>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="panel hidden fade-in" id="s2">
+    <div class="panel-head"><div class="step"><span class="n">02</span><span class="h2" id="q"></span></div><button class="btn btn-ghost icon-btn" id="back" aria-label="Back"><i data-ic="back" data-size="18"></i></button></div>
+    <p class="muted small" id="qsub"></p>
+    <textarea id="text"></textarea>
+    <div id="live"></div>
+    <div class="row" style="flex-wrap:nowrap">
+      <button class="btn btn-primary btn-lg" id="go" style="flex:1"><i data-ic="beacon" data-size="18"></i>Send beacon</button>
+      <button class="btn btn-lg icon-btn" id="mic" aria-label="Speak"><i data-ic="mic" data-size="20"></i></button>
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section class="panel hidden fade-in" id="s3">
+    <div id="beaconView" style="display:grid; gap:6px">
+      <span class="label signal" style="text-align:center">Beacon live</span>
+      <div class="beacon-stage"><div class="sweep"></div><div class="waves"><span></span><span></span><span></span></div><div id="qr"></div></div>
+      <div class="callsign" id="bid"></div>
+      <p class="lede" style="text-align:center; margin:4px auto 0">Show this to anyone in an <b style="color:var(--ember)">orange Mela Milap vest</b>.<br>Keep the screen bright.</p>
+    </div>
+    <div class="track" id="track"></div>
+    <div class="notice" id="status"></div>
+    <div class="row">
+      <button class="btn btn-signal" id="scanReply"><i data-ic="camera" data-size="16"></i>Scan the volunteer's reply</button>
+      <button class="btn btn-ghost" id="newOne"><i data-ic="plus" data-size="16"></i>New beacon</button>
+    </div>
+    <div class="stack hidden" id="scanBox">
+      <div class="reticle"><video id="cam" playsinline muted></video><span class="scanline"></span></div>
+      <button class="btn btn-ghost btn-sm" id="stopScan" style="justify-self:start">Close camera</button>
+    </div>
+  </section>
+
+  <details class="panel"><summary>How does this work without internet?</summary>
+    <ol class="steps" style="margin-top:10px">
+      <li>Your phone turns the message into a beacon code. Nothing goes over the internet.</li>
+      <li>A volunteer scans it. Their phone carries it to the Khoya-Paya desk over the desk's own Wi-Fi, or hands it to another volunteer on the way.</li>
+      <li>The desk's computer reads it with on-device AI and checks it against every other report.</li>
+      <li>The volunteer shows you a reply code. Scan it to see what happened.</li>
+    </ol>
+  </details>
+  <p class="foot">Prototype · use made-up details only · <a href="index.html">Volunteer</a></p>
+</main>
+<script src="vendor/qrcode.js"></script>
+<script src="vendor/jsQR.js"></script>
+<script type="module" src="src/sos.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<template>
+<style>
+
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-900-normal.woff2") format("woff2");font-weight:900}
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-300-normal.woff2") format("woff2");font-weight:300}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-300-italic.woff2") format("woff2");font-weight:300;font-style:italic}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");font-weight:600}
+@font-face{font-family:"Noto Serif Devanagari";src:url("assets/fonts/noto-serif-devanagari-devanagari-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Pirata One";src:url("assets/fonts/pirata-one-latin-400-normal.woff2") format("woff2");font-weight:400}
+
+
+#root{position:absolute;inset:0;background:#e2dedb;color:#1d1d1b;overflow:hidden;font-family:"Source Serif 4",Georgia,serif;font-weight:300}
+.d{font-family:"Bodoni Moda",Georgia,serif;font-weight:900;letter-spacing:-.045em;line-height:.88}
+.it{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-style:italic;color:#c03f13}
+.cap{font-size:30px;letter-spacing:.12em;text-transform:uppercase;font-weight:400}
+.em{color:#c03f13}
+.abs{position:absolute}
+.card{position:absolute;border-radius:11.5px;box-shadow:-4px 4px 6px rgba(29,29,27,.2);overflow:hidden;background:#cdc6be}
+.card img{display:block;width:100%;height:auto}
+.phone{position:absolute;border-radius:34px;background:#1d1d1b;padding:12px;box-shadow:-4px 4px 6px rgba(29,29,27,.2)}
+.phone img{display:block;width:100%;height:auto;border-radius:24px}
+.rule{position:absolute;height:2px;background:#1d1d1b}
+.stamp{position:absolute;background:#c03f13;color:#e2dedb;font-family:"Source Serif 4";font-weight:400;text-transform:uppercase;letter-spacing:.08em;border-radius:3px;padding:10px 16px;font-size:30px}
+.w{display:inline-block;white-space:pre}
+
+#root{background:#e2dedb}
+
+.hop{display:inline-block;padding:8px 12px;border-radius:3px;background:#1d1d1b;color:#e2dedb}
+.hop.em2{background:#c03f13}
+.ar{color:#69645f;margin:0 6px}
+
+</style>
+<div id="root" data-composition-id="s09" data-width="1920" data-height="1080">
+
+<div id="s09-n" class="abs it" style="left:192px;top:150px;font-size:120px">II.</div>
+<div id="s09-t" class="abs d" style="left:192px;top:280px;font-size:92px;width:640px"><span class="w">Any </span><span class="w">phone </span><span class="w">becomes </span><span class="w">a </span><span class="w">beacon</span></div>
+<div id="s09-air" class="stamp" style="left:192px;top:600px">✈ Airplane mode · no signal</div>
+<div id="s09-p1" class="phone" style="left:930px;top:96px;width:330px"><img id="s09-img1" src="assets/shots/beacon-write.png" alt="Pilgrim writes"/><img id="s09-img2" class="abs" style="left:12px;top:12px;width:306px" src="assets/shots/beacon-live.png" alt="Beacon live"/></div>
+<div id="s09-p2" class="phone" style="left:1390px;top:96px;width:330px"><img src="assets/shots/volunteer-carry.png" alt="Volunteer carries"/></div>
+<div id="s09-hop" class="abs" style="left:192px;top:720px;font-size:30px;letter-spacing:.08em;text-transform:uppercase">
+  <span id="s09-h1" class="hop">Pilgrim</span> <span class="ar">→</span> <span id="s09-h2" class="hop">Volunteer</span> <span class="ar">→</span> <span id="s09-h3" class="hop em2">Desk</span></div>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+
+const $ = (s) => document.querySelector(s);
+const blurIn = (s, t, d = 0.2) => tl.fromTo(s, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: d, ease: "power4.out" }, t);
+const fadeIn = (s, t, d = 0.35) => tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: d, ease: "power2.out" }, t);
+const out = (s, t, d = 0.2) => tl.to(s, { opacity: 0, filter: "blur(8px)", duration: d, ease: "power3.in" }, t);
+const inkWords = (s, t, gap = 0.07, from = "#b8b1a9", to = "#1d1d1b") => tl.fromTo(s + " .w", { opacity: 0.0, color: from }, { opacity: 1, color: to, duration: 0.22, stagger: gap, ease: "power2.out" }, t);
+const wipe = (s, t, d = 0.55) => tl.fromTo(s, { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: d, ease: "power3.inOut" }, t);
+const stamp = (s, t) => tl.fromTo(s, { opacity: 0, scale: 1.9, rotation: -14 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.38, ease: "back.out(1.7)" }, t);
+const arrive = (s, t, x = 0, y = 40, d = 0.7) => tl.fromTo(s, { opacity: 0, x, y, scale: 1.03 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: d, ease: "expo.out" }, t);
+const count = (s, from, to, t, d, fmt = (v) => Math.round(v).toLocaleString("en-IN")) => {
+  const o = { v: from }; $(s).textContent = fmt(from);
+  tl.fromTo(o, { v: from }, { v: to, duration: d, ease: "power2.out", onUpdate: () => { $(s).textContent = fmt(o.v); } }, t);
+};
+const strike = (s, t, d = 0.35) => tl.fromTo(s, { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: d, ease: "power3.out" }, t);
+
+
+blurIn("#s09-n", 0.1); inkWords("#s09-t", 0.3, 0.12);
+arrive("#s09-p1", 0.5, 0, 60, 0.8);
+stamp("#s09-air", 2.96);
+tl.fromTo("#s09-img2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 4.2);
+arrive("#s09-p2", 6.56, 80, 0, 0.7);
+blurIn("#s09-h1", 7.0, 0.15); blurIn("#s09-h2", 7.8, 0.15); blurIn("#s09-h3", 9.3, 0.15);
+tl.fromTo("#s09-hop .ar", { opacity: 0 }, { opacity: 1, duration: 0.2, stagger: 0.8 }, 7.4);
+
+window.__timelines["s09"] = tl;
+</script>
+</template>

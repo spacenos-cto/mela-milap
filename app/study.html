@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mela Milap · study</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header><h1>Mela Milap · study <small>50 synthetic lost/found pairs (10 hard) + 15 distractors</small></h1><div class="chips" id="status"></div></header>
+<main>
+  <section class="card">
+    <p class="muted">For each lost report: is the top match its real pair? Same plain-code matcher every time; only the field reader changes.
+      "Strong &amp; right" = desk can act. "Maybe &amp; right" = a human or the cloud should look. "Wrong top" = the dangerous case.</p>
+    <div class="row">
+      <button id="code" class="primary">1 · Code only</button>
+      <button id="nano">2 · Gemini Nano + code on this laptop (~10 min)</button>
+      <button id="rescore">2b · Re-score saved Nano lines (instant)</button>
+      <button id="cloud">3 · Cloud Gemini (needs signal, free tier)</button>
+      <button id="dl" class="small">Download results JSON</button>
+    </div>
+    <pre id="summary" style="white-space:pre-wrap"></pre>
+  </section>
+  <section class="card"><h2>Rows</h2><table class="log"><thead><tr><th>lost</th><th>truth</th><th>top</th><th>score</th><th>verdict</th><th>why</th></tr></thead><tbody id="rows"></tbody></table></section>
+</main>
+<script type="module">
+  import { extractOnDevice, extractInCloud, nanoStatus } from "./src/ai.js";
+  import { rulesExtract } from "./src/core/rules-extract.js";
+  import { normalizeFields, mergeRaw } from "./src/core/fields.js";
+  import { evaluate, summary } from "./src/core/study.js";
+  const $ = (s) => document.querySelector(s);
+  const data = (await (await fetch("data/reports.json")).json()).reports;
+  const results = {};
+  $("#status").innerHTML = `<span class="chip">Nano: ${await nanoStatus()}</span>`;
+  async function run(name, reader) {
+    const t0 = performance.now(); const times = []; let fails = 0; const out = [];
+    for (const [i, r] of data.entries()) {
+      $("#summary").textContent = `${name}: reading ${i + 1}/${data.length}…`;
+      try { const x = await reader(r); out.push({ ...r, fields: x.fields }); if (x.ms != null) times.push(x.ms); }
+      catch (e) { fails++; out.push({ ...r, fields: normalizeFields({}, r.kind) }); }
+    }
+    const e = evaluate(out);
+    times.sort((a, b) => a - b);
+    const lat = times.length ? ` · median ${(times[Math.floor(times.length / 2)] / 1000).toFixed(2)} s per report, slowest ${(times.at(-1) / 1000).toFixed(2)} s` : "";
+    results[name] = { ...e, readFailures: fails, medianMs: times[Math.floor(times.length / 2)] ?? null, totalSec: Math.round((performance.now() - t0) / 1000), at: new Date().toISOString(),
+      fields: out.map((o) => ({ id: o.id, fields: o.fields })) };
+    $("#summary").textContent = Object.entries(results).map(([n, x]) => summary(n, x) + (x.readFailures ? ` · ${x.readFailures} read failures` : "") + (x.medianMs ? ` · median ${(x.medianMs / 1000).toFixed(2)} s` : "")).join("\n") + lat;
+    $("#rows").innerHTML = e.rows.map((x) => `<tr><td>${x.id}</td><td>${x.truth}</td><td>${x.top}</td><td>${x.score ?? ""}</td><td>${x.verdict}</td><td class="muted">${x.reasons.join(" · ")}</td></tr>`).join("");
+  }
+  $("#code").onclick = () => run("code only", async (r) => ({ fields: normalizeFields(rulesExtract(r.text), r.kind) }));
+  const LINES = "melaMilap.study.nanoLines";
+  const lines = JSON.parse(localStorage.getItem(LINES) || "{}");
+  $("#nano").onclick = () => run("Gemini Nano + code", async (r) => {
+    const x = await extractOnDevice(r.text, r.kind);
+    lines[r.id] = { line: x.line, ms: x.ms }; localStorage.setItem(LINES, JSON.stringify(lines));
+    return x;
+  });
+  // Same Nano output, current matcher/reader code: lets us change the rules without paying Nano time again.
+  $("#rescore").onclick = () => run("Gemini Nano + code (saved lines)", async (r) => {
+    const s = lines[r.id];
+    if (!s) return { fields: normalizeFields(rulesExtract(r.text), r.kind) };   // Nano failed: the desk app falls back to code, so does this
+    return { fields: normalizeFields(mergeRaw(rulesExtract(r.text), rulesExtract(String(s.line).replace(/\?/g, " "))), r.kind), ms: s.ms };
+  });
+  $("#cloud").onclick = () => run("cloud Gemini", (r) => extractInCloud(r.text, r.kind));
+  $("#dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(results, null, 2)])); a.download = "mela-milap-study.json"; a.click(); };
+</script>
+</body>
+</html>

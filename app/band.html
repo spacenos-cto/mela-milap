@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#e2dedb" />
+  <title>Mela Milap · Entry gate wristbands</title>
+  <link rel="icon" href="icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="mark"><i data-ic="qr" data-size="16"></i></span><span class="name">Mela Milap</span> <span class="sub">Entry gate · wristbands</span></div>
+  <span class="led ok">Works offline</span>
+</header>
+<section class="banner"><svg class="seal" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0l2.4 4.6 5.1-1.2-.9 5.1L23 12l-4.4 3.5.9 5.1-5.1-1.2L12 24l-2.4-4.6-5.1 1.2.9-5.1L1 12l4.4-3.5-.9-5.1 5.1 1.2z"/><circle cx="12" cy="12" r="4.2" fill="#1d1d1b"/></svg><span class="big sm">Wristband</span>
+  <div class="line"><span><b>Before you enter</b> · for children and elders</span><span>प्रवेश से पहले · बच्चों और बुज़ुर्गों के लिए</span></div></section>
+
+<main class="wrap">
+  <div class="grid2">
+    <section class="panel no-print">
+      <div class="step"><span class="n">I.</span><span class="h2">Who will wear it?</span></div>
+      <p class="muted">If they get lost, any volunteer scans the band and the desk knows who they are and who to call. Nothing is typed, nothing needs internet.</p>
+      <div class="fields">
+        <label class="field"><span>Name · नाम</span><input type="text" id="name" placeholder="Kamla Devi" autocomplete="off" /></label>
+        <label class="field"><span>Age · उम्र</span><input type="number" id="age" min="1" max="110" placeholder="80" /></label>
+        <label class="field"><span>Woman / man</span><select id="g"><option value="f">Woman · महिला</option><option value="m">Man · पुरुष</option></select></label>
+        <label class="field"><span>Home district · ज़िला</span><input type="text" id="home" placeholder="Bahraich" /></label>
+      </div>
+      <label class="field"><span>Wearing today · कपड़े</span><input type="text" id="wear" placeholder="red saree, white shawl" /></label>
+      <div class="step" style="margin-top:6px"><span class="n">II.</span><span class="h2">Who looks after them?</span></div>
+      <div class="fields">
+        <label class="field"><span>Family member's name</span><input type="text" id="fam" placeholder="Sunil" /></label>
+        <label class="field"><span>Is their…</span><select id="rel">
+          <option value="grandson">Grandson · पोता</option><option value="son">Son · बेटा</option><option value="daughter">Daughter · बेटी</option>
+          <option value="husband">Husband · पति</option><option value="wife">Wife · पत्नी</option><option value="father">Father · पिता</option>
+          <option value="mother">Mother · माँ</option><option value="brother">Brother · भाई</option><option value="other">Other family</option></select></label>
+      </div>
+      <div class="row"><button class="btn btn-primary btn-lg" id="make"><i data-ic="qr" data-size="18"></i>Make wristband</button><button class="btn btn-ghost" id="example">Use an example</button></div>
+    </section>
+
+    <section class="stack" id="out" style="gap:22px">
+      <div class="empty no-print" id="placeholder"><span>The wristband and the family card appear here.</span></div>
+    </section>
+  </div>
+
+  <section class="panel no-print">
+    <div class="panel-head"><span class="label signal">Made at this gate</span><span class="count quiet" id="madeCount">0</span></div>
+    <div class="list" id="made"></div>
+  </section>
+  <p class="foot no-print">Prototype · use made-up details only · <a href="desk.html">Desk</a> · <a href="index.html">Volunteer</a> · <a href="sos.html">Pilgrim beacon</a></p>
+</main>
+<script src="vendor/qrcode.js"></script>
+<script type="module" src="src/band-page.js"></script>
+</body>
+</html>

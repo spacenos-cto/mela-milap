@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#060b13" />
+  <title>Mela Milap · Desk</title>
+  <link rel="icon" href="icon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="bar">
+  <div class="brand"><span class="mark"><i data-ic="radar" data-size="17"></i></span><span class="name">Mela Milap</span> <span class="sub">Khoya-Paya desk · <b id="deskLabel"></b></span></div>
+  <div class="status" id="status"></div>
+</header>
+<section class="banner"><svg class="seal" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0l2.4 4.6 5.1-1.2-.9 5.1L23 12l-4.4 3.5.9 5.1-5.1-1.2L12 24l-2.4-4.6-5.1 1.2.9-5.1L1 12l4.4-3.5-.9-5.1 5.1 1.2z"/><circle cx="12" cy="12" r="4.2" fill="#1d1d1b"/></svg><span class="big">Mela Milap</span><div class="line"><span><b>Khoya-Paya Desk</b> · lost &amp; found</span><span>Works with no internet · on-device AI</span><span>Kumbh Mela</span></div></section>
+
+<main class="wrap">
+  <section class="panel hero">
+    <div class="stack" id="heroText" style="gap:16px"></div>
+    <div class="scope"><canvas id="radar"></canvas></div>
+  </section>
+
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="add" aria-selected="true"><i data-ic="plus" data-size="16"></i>New report</button>
+    <button role="tab" data-tab="matches" aria-selected="false"><i data-ic="link" data-size="16"></i>Matches <span class="count hidden" id="matchCount"></span></button>
+    <button role="tab" data-tab="board" aria-selected="false"><i data-ic="list" data-size="16"></i>All reports <span class="count quiet" id="boardCount"></span></button>
+    <button role="tab" data-tab="tools" aria-selected="false"><i data-ic="gear" data-size="16"></i>Tools</button>
+  </nav>
+
+  <!-- New report -->
+  <section data-panel="add" class="panel">
+    <div class="step"><span class="n">01</span><span class="h2">Who is at the desk?</span></div>
+    <div class="choices">
+      <button class="choice k-found" data-kind="found"><span class="tile"><i data-ic="person" data-size="22"></i></span><span><span class="t">A person who is lost</span><span class="s">Brought here alone, needs their family</span></span></button>
+      <button class="choice k-lost" data-kind="lost"><span class="tile"><i data-ic="family" data-size="22"></i></span><span><span class="t">A family looking for someone</span><span class="s">Their relative is missing</span></span></button>
+      <button class="choice k-band" id="scanBand"><span class="tile"><i data-ic="qr" data-size="22"></i></span><span><span class="t">Scan a wristband<span class="new">New</span></span><span class="s">Or the family card. Instant, no typing</span></span></button>
+    </div>
+    <div id="bandScan" class="stack hidden" style="max-width:420px">
+      <div class="reticle"><video id="bandCam" playsinline muted></video><span class="scanline"></span></div>
+      <div class="row spread"><span class="hint" id="bandHint">Hold the wristband or the family card up to this laptop's camera.</span><button class="btn btn-ghost btn-sm" id="bandStop">Close camera</button></div>
+    </div>
+    <div id="writeStep" class="stack hidden" style="gap:12px; margin-top:6px">
+      <div class="step"><span class="n">02</span><span class="h2" id="writePrompt"></span></div>
+      <textarea id="deskText"></textarea>
+      <div id="liveCheck"></div>
+      <div class="row spread"><span class="hint">Any language. Each ticked detail makes a match more likely.</span><button id="deskSample" class="btn btn-ghost btn-sm">Use an example</button></div>
+      <div><button id="deskAdd" class="btn btn-primary btn-lg"><i data-ic="search" data-size="18"></i>Find a match</button></div>
+    </div>
+    <div id="deskResult"></div>
+  </section>
+
+  <!-- Matches -->
+  <section data-panel="matches" class="stack hidden" style="gap:22px">
+    <div class="panel-head"><div><div class="h2">Possible reunions</div><p class="muted small">Confirm with the family, then mark it.</p></div></div>
+    <div class="list" id="matchList"></div>
+  </section>
+
+  <!-- Board -->
+  <section data-panel="board" class="grid2 hidden">
+    <div class="panel"><div class="panel-head"><span class="label" style="color:var(--ember)">Families looking</span><span class="count quiet" id="lostCount"></span></div><div class="list scroll" id="lostList"></div></div>
+    <div class="panel"><div class="panel-head"><span class="label" style="color:var(--ink)">People who need their family</span><span class="count quiet" id="foundCount"></span></div><div class="list scroll" id="foundList"></div></div>
+  </section>
+
+  <!-- Tools -->
+  <section data-panel="tools" class="grid2 hidden" style="grid-template-columns: repeat(auto-fit, minmax(420px, 1fr))">
+    <div class="panel">
+      <span class="label signal">Pair a phone directly</span>
+      <p class="lede small">For a phone that opened the app from the web instead of this desk's Wi-Fi page. Works with no internet.</p>
+      <ol class="steps"><li>Show the pairing code. The phone scans it with its normal camera.</li><li>The phone shows a code back. Hold it up to this laptop's camera.</li></ol>
+      <div class="row"><button id="pair" class="btn btn-signal"><i data-ic="qr" data-size="16"></i>Show pairing code</button><span id="pairState" class="small muted"></span></div>
+      <div id="pairBox" class="stack hidden" style="justify-items:start">
+        <div id="offerQr"></div>
+        <div class="reticle hidden" id="camWrap" style="width:100%; max-width:360px"><video id="cam" playsinline muted></video><span class="scanline"></span></div>
+        <details><summary>No camera on this laptop? Paste the phone's code</summary>
+          <div class="row" style="margin-top:8px"><input type="text" id="answerCode" placeholder="Phone's code" /><button id="acceptAnswer" class="btn btn-sm">Connect</button></div></details>
+      </div>
+      <div id="peers" class="row"></div>
+      <details><summary>Phone app address</summary><input type="text" id="phoneUrl" style="margin-top:8px" /></details>
+    </div>
+    <div class="stack" style="gap:18px">
+      <div class="panel">
+        <span class="label signal">All desks</span>
+        <p class="lede small">When there is internet: share this desk's reports, receive other desks', and let cloud AI double-check unsure matches.</p>
+        <div class="row"><button id="sync" class="btn"><i data-ic="cloud" data-size="16"></i>Match across all desks</button></div>
+        <span id="syncResult" class="small muted"></span>
+      </div>
+      <div class="panel">
+        <span class="label">This desk</span>
+        <div class="row"><input type="text" id="deskName" style="max-width:240px" aria-label="Desk name" /></div>
+        <div class="row"><button id="loadDemo" class="btn btn-sm">Reset to clean demo</button><button id="clearBoard" class="btn btn-ghost btn-sm">Clear this desk</button>
+          <a href="study.html" class="btn btn-ghost btn-sm">Accuracy study</a><a href="index.html" class="btn btn-ghost btn-sm">Volunteer screen</a><a href="sos.html" class="btn btn-ghost btn-sm">Pilgrim beacon</a><a href="band.html" class="btn btn-ghost btn-sm">Entry gate wristbands</a><a href="landing.html" class="btn btn-ghost btn-sm">About page (for judges)</a></div>
+      </div>
+    </div>
+    <div class="panel" style="grid-column: 1 / -1">
+      <span class="label">Signal log</span>
+      <table class="log"><thead><tr><th>Time</th><th>Route</th><th>Link</th><th>Read by</th><th>Result</th></tr></thead><tbody id="log"></tbody></table>
+    </div>
+  </section>
+  <p class="foot">Prototype · synthetic data only</p>
+</main>
+<script src="vendor/qrcode.js"></script>
+<script src="vendor/jsQR.js"></script>
+<script type="module" src="src/desk.js"></script>
+</body>
+</html>

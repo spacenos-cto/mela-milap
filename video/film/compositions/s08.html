@@ -1,0 +1,68 @@
+<template>
+<style>
+
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-900-normal.woff2") format("woff2");font-weight:900}
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-700-normal.woff2") format("woff2");font-weight:700}
+@font-face{font-family:"Bodoni Moda";src:url("assets/fonts/bodoni-moda-latin-400-italic.woff2") format("woff2");font-weight:400;font-style:italic}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-300-normal.woff2") format("woff2");font-weight:300}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-300-italic.woff2") format("woff2");font-weight:300;font-style:italic}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Source Serif 4";src:url("assets/fonts/source-serif-4-latin-600-normal.woff2") format("woff2");font-weight:600}
+@font-face{font-family:"Noto Serif Devanagari";src:url("assets/fonts/noto-serif-devanagari-devanagari-400-normal.woff2") format("woff2");font-weight:400}
+@font-face{font-family:"Pirata One";src:url("assets/fonts/pirata-one-latin-400-normal.woff2") format("woff2");font-weight:400}
+
+
+#root{position:absolute;inset:0;background:#e2dedb;color:#1d1d1b;overflow:hidden;font-family:"Source Serif 4",Georgia,serif;font-weight:300}
+.d{font-family:"Bodoni Moda",Georgia,serif;font-weight:900;letter-spacing:-.045em;line-height:.88}
+.it{font-family:"Bodoni Moda",Georgia,serif;font-weight:400;font-style:italic;color:#c03f13}
+.cap{font-size:30px;letter-spacing:.12em;text-transform:uppercase;font-weight:400}
+.em{color:#c03f13}
+.abs{position:absolute}
+.card{position:absolute;border-radius:11.5px;box-shadow:-4px 4px 6px rgba(29,29,27,.2);overflow:hidden;background:#cdc6be}
+.card img{display:block;width:100%;height:auto}
+.phone{position:absolute;border-radius:34px;background:#1d1d1b;padding:12px;box-shadow:-4px 4px 6px rgba(29,29,27,.2)}
+.phone img{display:block;width:100%;height:auto;border-radius:24px}
+.rule{position:absolute;height:2px;background:#1d1d1b}
+.stamp{position:absolute;background:#c03f13;color:#e2dedb;font-family:"Source Serif 4";font-weight:400;text-transform:uppercase;letter-spacing:.08em;border-radius:3px;padding:10px 16px;font-size:30px}
+.w{display:inline-block;white-space:pre}
+
+#root{background:#e2dedb}
+
+</style>
+<div id="root" data-composition-id="s08" data-width="1920" data-height="1080">
+
+<div id="s08-n" class="abs it" style="left:192px;top:150px;font-size:120px">I.</div>
+<div id="s08-t" class="abs d" style="left:192px;top:280px;font-size:96px;width:640px"><span class="w">A </span><span class="w">wristband </span><span class="w">at </span><span class="w">the </span><span class="w">gate</span></div>
+<div id="s08-a" class="abs" style="left:192px;top:520px;font-size:40px;width:620px;line-height:1.25">Families put a QR band on children and elders…</div>
+<div id="s08-b" class="abs" style="left:192px;top:650px;font-size:40px;width:620px;line-height:1.25">…and keep a card with a <span class="em">secret reunion code</span>.</div>
+<div id="s08-card" class="card" style="left:930px;top:150px;width:840px"><img src="assets/shots/gate.png" alt="Gate page with wristband and family card"/></div>
+<div id="s08-ring" class="abs" style="left:1018px;top:560px;width:300px;height:110px;border:4px solid #c03f13;border-radius:8px"></div>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+
+const $ = (s) => document.querySelector(s);
+const blurIn = (s, t, d = 0.2) => tl.fromTo(s, { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: d, ease: "power4.out" }, t);
+const fadeIn = (s, t, d = 0.35) => tl.fromTo(s, { opacity: 0 }, { opacity: 1, duration: d, ease: "power2.out" }, t);
+const out = (s, t, d = 0.2) => tl.to(s, { opacity: 0, filter: "blur(8px)", duration: d, ease: "power3.in" }, t);
+const inkWords = (s, t, gap = 0.07, from = "#b8b1a9", to = "#1d1d1b") => tl.fromTo(s + " .w", { opacity: 0.0, color: from }, { opacity: 1, color: to, duration: 0.22, stagger: gap, ease: "power2.out" }, t);
+const wipe = (s, t, d = 0.55) => tl.fromTo(s, { clipPath: "inset(0 100% 0 0)" }, { clipPath: "inset(0 0% 0 0)", duration: d, ease: "power3.inOut" }, t);
+const stamp = (s, t) => tl.fromTo(s, { opacity: 0, scale: 1.9, rotation: -14 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.38, ease: "back.out(1.7)" }, t);
+const arrive = (s, t, x = 0, y = 40, d = 0.7) => tl.fromTo(s, { opacity: 0, x, y, scale: 1.03 }, { opacity: 1, x: 0, y: 0, scale: 1, duration: d, ease: "expo.out" }, t);
+const count = (s, from, to, t, d, fmt = (v) => Math.round(v).toLocaleString("en-IN")) => {
+  const o = { v: from }; $(s).textContent = fmt(from);
+  tl.fromTo(o, { v: from }, { v: to, duration: d, ease: "power2.out", onUpdate: () => { $(s).textContent = fmt(o.v); } }, t);
+};
+const strike = (s, t, d = 0.35) => tl.fromTo(s, { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: d, ease: "power3.out" }, t);
+
+
+blurIn("#s08-n", 0.1); inkWords("#s08-t", 0.3, 0.12);
+arrive("#s08-card", 0.8, 60, 0, 0.8);
+blurIn("#s08-a", 2.9, 0.25);
+blurIn("#s08-b", 6.24, 0.25);
+tl.fromTo("#s08-ring", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.6)" }, 7.6);
+
+window.__timelines["s08"] = tl;
+</script>
+</template>

@@ -1,0 +1,11 @@
+node_modules/
+video/film/node_modules/
+video/film/renders/
+*.log
+video/*.mp4
+.firebase/
+video/film/snapshots/
+video/film/.hyperframes/
+video/film/.thumbnails/
+video/film/.waveform-cache/
+video/assets/voiceover-raw.mp3
