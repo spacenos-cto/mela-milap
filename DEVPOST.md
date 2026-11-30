@@ -126,4 +126,6 @@ No login or credentials are needed. Use **Chrome desktop 139 or newer**.
 
 ### Open-source license URL
 
-`<REPO_URL>/blob/main/LICENSE` (Apache-2.0), once the public GitHub repository is created.
+https://github.com/spacenos-cto/mela-milap/blob/main/LICENSE (Apache-2.0)
+
+Repository: https://github.com/spacenos-cto/mela-milap
