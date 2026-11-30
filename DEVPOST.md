@@ -86,15 +86,15 @@ javascript, html5, css3, node.js, chrome, gemini-nano, chrome-prompt-api, fireba
 
 ## Image gallery (upload in this order, 3:2, from `devpost/`)
 
-1. `gallery-1.png`: Borrow-a-Nano: one laptop lends its AI to every cheap phone nearby, with no internet.
-2. `gallery-2.png`: Step 1. At the entry gate every pilgrim gets a wristband; the family keeps a card with a reunion code.
-3. `gallery-3.png`: Step 2. No internet? Anyone in the crowd raises a beacon, shown as a QR code any volunteer can scan.
-4. `gallery-4.png`: Step 3. A volunteer's cheap phone carries it to the desk and borrows the laptop's Gemini Nano over local Wi-Fi.
-5. `gallery-5.png`: Step 4. The desk finds the family and shows every reason for the match.
-6. `gallery-6.png`: The desk radar: every phone borrowing the desk's Nano, on one screen.
-7. `gallery-7.png`: A match is announced on the speaker in Hindi and English, for people a smartphone can't help.
+1. `gallery-1.png`: Lost in a crowd of 660 million, found by one laptop: the desk's Gemini Nano is lent to every phone nearby, with no internet.
+2. `gallery-2.png`: The problem: 660M visits in 45 days, 50,000+ people lost and reunited, mobile 5G 40% slower at the peak.
+3. `gallery-3.png`: Step 1. At the entry gate, elders and kids get a wristband; the family keeps a card with a 4-digit reunion code.
+4. `gallery-4.png`: Step 2. No signal? Anyone's phone becomes a beacon: a code any volunteer can scan.
+5. `gallery-5.png`: Step 3. Borrow-a-Nano: a cheap phone sends the note over local Wi-Fi and the desk laptop's Gemini Nano reads it.
+6. `gallery-6.png`: Step 4. The desk finds the family and lists every reason for the match.
+7. `gallery-7.png`: A match is announced on the loudspeaker in Hindi, for people a smartphone can't help.
 8. `gallery-8.png`: Wrong reunion code? No handover. AI suggests, a person decides.
-9. `gallery-9.png`: Proof: Nano + code matched 74% of families confidently vs 60% for code alone, with 0 wrong "strong" matches.
+9. `gallery-9.png`: Measured: Nano + code confidently matched 74% of families vs 60% for code alone, with 0 wrong "likely" matches.
 
 ---
 

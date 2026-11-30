@@ -4,219 +4,139 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#e2dedb" />
-  <title>Mela Milap · Lost and found for the world's largest crowds, with no internet</title>
-  <meta name="description" content="When a crowd of millions jams the mobile network, Mela Milap still reunites families: wristbands, phone-to-phone beacons and a lost-and-found desk that lends its on-device AI." />
+  <title>Mela Milap · Lost in a crowd of 660 million, found with no internet</title>
+  <meta name="description" content="At the Kumbh Mela, one lost-and-found desk laptop runs Gemini Nano on-device and lends it to every cheap phone nearby, over local Wi-Fi, to reunite families." />
   <link rel="icon" href="icon.svg" />
   <link rel="stylesheet" href="style.css" />
   <style>
-    .lp { max-width: 1240px; margin: 0 auto; padding: 0 22px; }
-    .lp section { padding: 43px 0; border-bottom: 1px solid var(--ink); }
-    .kicker { font: 400 14px var(--serif); letter-spacing: .1em; text-transform: uppercase; color: var(--ember); }
-    .lead-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 43px; align-items: center; }
-    .lead-grid .h1 { font-size: clamp(40px, 5.2vw, 72px); line-height: .92; }
-    .lead-grid .lede { font-size: 22px; margin-top: 18px; }
-    .radar-fig { display: grid; justify-items: center; gap: 22px; }
-    .radar-fig .scope { width: min(380px, 80vw); }
-    .radar-fig figcaption { font-style: italic; color: var(--charcoal); text-align: center; max-width: 34ch; }
-    .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ink); }
-    .stat { padding: 18px 18px 0 0; border-right: 1px solid var(--ink); margin-right: 18px; }
-    .stat:last-child { border: 0; }
-    .stat .v { font: 900 clamp(40px, 5.4vw, 72px)/.82 var(--display); letter-spacing: -.05em; }
-    .stat .v.em { color: var(--ember); }
-    .stat .k { margin-top: 10px; font-size: 16px; line-height: 1.25; }
-    .stat .src { margin-top: 6px; font-size: 13px; font-style: italic; color: var(--charcoal); }
-    .cols4 { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--ink); }
-    .col { padding: 20px 20px 4px 0; border-right: 1px solid var(--ink); margin-right: 20px; display: grid; gap: 10px; align-content: start; }
-    .col:last-child { border: 0; margin: 0; }
-    .col .num { font: 400 italic 44px/.8 var(--display); color: var(--ember); }
-    .col h3 { font: 700 26px/1.02 var(--display); letter-spacing: -.03em; }
-    .col p { font-size: 17px; line-height: 1.3; }
-    .col .tile { width: 44px; height: 44px; border-radius: var(--r-tag); display: grid; place-items: center; background: var(--ink); color: var(--parchment); }
-    .story { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 43px; align-items: center; }
-    .story .say { font: 300 italic 24px/1.3 var(--serif); letter-spacing: -.015em; border-left: 3px solid var(--ember); padding-left: 18px; }
-    .loop { background: var(--bone); border-radius: var(--r-card); padding: 28px; display: grid; gap: 22px; box-shadow: var(--shadow); }
-    .loop .msg { font: 700 26px/1.1 var(--display); letter-spacing: -.025em; min-height: 2.3em; }
-    .gallery { display: grid; grid-template-columns: repeat(12, 1fr); gap: 22px; }
-    .gallery figure { margin: 0; display: grid; gap: 10px; align-content: start; }
-    .gallery img { width: 100%; height: auto; display: block; box-shadow: var(--shadow); border: 1px solid var(--ink); background: var(--bone); }
-    .gallery figcaption { font-size: 15px; line-height: 1.3; } .gallery figcaption b { font-weight: 600; }
-    .g-wide { grid-column: span 7; } .g-tall { grid-column: span 3; } .g-mid { grid-column: span 5; } .g-third { grid-column: span 4; }
-    .proof { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 43px; }
-    table.lp-t { width: 100%; border-collapse: collapse; font-size: 17px; }
-    table.lp-t th, table.lp-t td { text-align: left; padding: 12px 10px 12px 0; border-bottom: 1px solid var(--ink); vertical-align: bottom; }
-    table.lp-t th { font: 400 13px var(--serif); letter-spacing: .09em; text-transform: uppercase; color: var(--charcoal); }
-    table.lp-t td.n { font: 900 40px/.8 var(--display); letter-spacing: -.04em; }
-    table.lp-t tr.hl td.n { color: var(--ember); }
-    ul.plain { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
-    ul.plain li { padding-left: 22px; position: relative; font-size: 18px; line-height: 1.3; }
-    ul.plain li::before { content: "\2014"; position: absolute; left: 0; color: var(--ember); }
-    .gloss { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 28px; }
-    .gloss dt { font: 700 24px/1.05 var(--display); letter-spacing: -.02em; margin-top: 14px; }
-    .gloss dd { margin: 6px 0 0; font-size: 17px; line-height: 1.3; }
-    .try { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 1px solid var(--ink); }
-    .try a { text-decoration: none; color: var(--ink); padding: 20px 18px 20px 0; border-right: 1px solid var(--ink); margin-right: 18px; display: grid; gap: 8px; align-content: start; }
-    .try a:last-child { border: 0; }
-    .try a:hover .t { text-decoration: underline; text-underline-offset: 4px; }
-    .try .t { font: 700 28px/1 var(--display); letter-spacing: -.03em; display: flex; justify-content: space-between; align-items: center; }
-    .try .s { font-size: 16px; color: var(--charcoal); font-style: italic; }
-    .stack-tags { display: flex; flex-wrap: wrap; gap: 8px; }
-    .stack-tags span { font: 400 14px var(--serif); padding: 6px 9px; border: 1px solid var(--ink); border-radius: var(--r-tag); }
-    .stack-tags span.em { background: var(--ink); color: var(--parchment); }
-    @media (max-width: 900px) {
-      .lead-grid, .story, .proof { grid-template-columns: minmax(0, 1fr); }
-      .stats, .cols4, .try { grid-template-columns: 1fr 1fr; }
-      .stat:nth-child(2n), .col:nth-child(2n), .try a:nth-child(2n) { border-right: 0; margin-right: 0; }
-      .gloss { grid-template-columns: 1fr; }
-      .g-wide, .g-tall, .g-mid, .g-third { grid-column: span 12; }
+    .lp { max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+    .lp-kick { font: 600 14px var(--serif); letter-spacing: .16em; text-transform: uppercase; color: var(--ember); }
+    /* Screen 1 */
+    .lp-hero { min-height: calc(100vh - 62px); display: grid; grid-template-rows: 1fr auto; gap: 22px; padding: 26px 0 22px; }
+    .lp-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 48px; align-items: center; }
+    .lp-hero h1 { font: 900 clamp(40px, 4.4vw, 64px)/.94 var(--display); letter-spacing: -.04em; margin: 14px 0 0; }
+    .lp-hero h1 em { font-weight: 400; font-style: italic; color: var(--ember); letter-spacing: -.02em; }
+    .lp-hero .lp-lede { font-size: 19px; line-height: 1.38; margin-top: 18px; max-width: 34em; }
+    .lp-hero .lp-lede b { font-weight: 600; }
+    .lp-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .lp-ctas .btn { padding: 13px 16px; font-size: 16px; }
+    /* product shot: laptop + phone */
+    .lp-shot { position: relative; padding: 0 26px 120px 70px; overflow-x: clip; }
+    .lp-laptop { border: 12px solid var(--ink); border-bottom-width: 16px; border-radius: 12px 12px 4px 4px; background: var(--ink); box-shadow: rgba(29,29,27,.28) -8px 14px 28px; }
+    .lp-laptop img { display: block; width: 100%; border-radius: 3px; }
+    .lp-laptop + .lp-base { height: 12px; margin: 0 -26px; background: #2b2a28; border-radius: 0 0 12px 12px; }
+    .lp-phone { position: absolute; left: 0; bottom: 0; width: 29%; border: 7px solid var(--ink); border-radius: 12px; overflow: hidden; background: var(--ink); box-shadow: rgba(29,29,27,.35) -6px 12px 24px; }
+    .lp-phone img { display: block; width: 100%; }
+    .lp-tagpill { position: absolute; right: 10px; top: -14px; background: var(--ember); color: var(--parchment); font: 600 13px var(--serif); letter-spacing: .12em; text-transform: uppercase; padding: 7px 11px; border-radius: var(--r-tag); }
+    .lp-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 2px solid var(--ink); }
+    .lp-fact { padding: 16px 20px 0 0; margin-right: 20px; border-right: 1px solid var(--ink); }
+    .lp-fact:last-child { border: 0; margin: 0; }
+    .lp-fact .v { font: 900 clamp(34px, 3.6vw, 52px)/.9 var(--display); letter-spacing: -.04em; }
+    .lp-fact .v.em { color: var(--ember); }
+    .lp-fact .k { font-size: 16px; line-height: 1.3; margin-top: 8px; }
+    .lp-fact .s { font-size: 13px; color: var(--charcoal); font-style: italic; margin-top: 4px; }
+    /* Screen 2 */
+    .lp-how { min-height: 100vh; padding: 56px 0 28px; display: grid; grid-template-rows: auto 1fr auto auto; gap: 26px; border-top: 2px solid var(--ink); }
+    .lp-how h2 { font: 900 clamp(32px, 3.8vw, 54px)/.95 var(--display); letter-spacing: -.035em; margin-top: 10px; }
+    .lp-how h2 em { font-weight: 400; font-style: italic; color: var(--ember); }
+    .lp-steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+    .lp-step { display: grid; grid-template-rows: auto auto auto; gap: 12px; align-content: start; }
+    .lp-pic { height: 290px; background: var(--ink); border-radius: var(--r-card); overflow: hidden; display: grid; place-items: start center; padding: 52px 18px 0; position: relative; }
+    .lp-pic img { width: 100%; border-radius: 6px 6px 0 0; display: block; }
+    .lp-pic.fill img { height: 100%; object-fit: cover; object-position: left top; }
+    .lp-pic.ph img { width: 72%; }
+    .lp-pic .n { position: absolute; left: 14px; top: 10px; font: 400 italic 30px/1 var(--display); color: var(--ember); z-index: 1; }
+    .lp-step h3 { font: 700 25px/1.05 var(--display); letter-spacing: -.025em; }
+    .lp-step p { font-size: 16.5px; line-height: 1.35; }
+    .lp-safe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; background: var(--bone); border-radius: var(--r-card); padding: 18px 22px; }
+    .lp-safe div { font-size: 16.5px; line-height: 1.35; }
+    .lp-safe b { display: block; font: 700 20px/1.1 var(--display); letter-spacing: -.02em; margin-bottom: 4px; }
+    .lp-try { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+    .lp-try .lp-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    .lp-try .lp-note { font-size: 14px; color: var(--charcoal); font-style: italic; max-width: 46ch; }
+    @media (max-width: 960px) {
+      .lp-hero-grid { grid-template-columns: minmax(0, 1fr); }
+      .lp-shot { padding-left: 50px; max-width: 640px; }
+      .lp-facts, .lp-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 18px; }
+      .lp-fact:nth-child(2n) { border-right: 0; margin-right: 0; }
+      .lp-safe { grid-template-columns: minmax(0, 1fr); }
+      .lp-hero, .lp-how { min-height: 0; }
     }
-    @media (max-width: 520px) { .lead-grid .lede { font-size: 18px; } .story .say { font-size: 20px; } .stats, .cols4, .try { grid-template-columns: 1fr; } .stat, .col, .try a { border-right: 0; margin-right: 0; border-bottom: 1px solid var(--ink); padding-bottom: 16px; } }
+    @media (max-width: 560px) {
+      .lp { padding: 0 18px; }
+      .lp-hero .lp-lede { font-size: 18px; }
+      .lp-steps { grid-template-columns: minmax(0, 1fr); }
+      .lp-pic { height: 260px; }
+    }
   </style>
 </head>
 <body>
 <header class="bar">
-  <div class="brand"><span class="mark"><i data-ic="radar" data-size="16"></i></span><span class="name">Mela Milap</span> <span class="sub">lost &amp; found that works with no internet</span></div>
-  <a class="btn btn-primary btn-sm" href="#try">Try the prototype</a>
+  <div class="brand"><span class="mark"><i data-ic="radar" data-size="16"></i></span><span class="name">Mela Milap</span> <span class="sub">lost &amp; found with no internet</span></div>
+  <a class="btn btn-primary btn-sm" href="desk.html">Open the live desk</a>
 </header>
-<section class="banner"><svg class="seal" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0l2.4 4.6 5.1-1.2-.9 5.1L23 12l-4.4 3.5.9 5.1-5.1-1.2L12 24l-2.4-4.6-5.1 1.2.9-5.1L1 12l4.4-3.5-.9-5.1 5.1 1.2z"/><circle cx="12" cy="12" r="4.2" fill="#1d1d1b"/></svg>
-  <span class="big">Mela Milap</span>
-  <div class="line"><span><b>मेला मिलाप</b> · "reunion at the fair"</span><span>When phones can't help, the crowd becomes the network</span><span>Prototype · 2026</span></div>
-</section>
 
 <main class="lp">
-  <!-- I. The problem -->
-  <section>
-    <div class="lead-grid">
+  <!-- Screen 1: what it is -->
+  <section class="lp-hero">
+    <div class="lp-hero-grid">
       <div>
-        <div class="kicker">The problem</div>
-        <h1 class="h1" style="margin-top:12px">In a crowd of 66 crore, the people who get lost are the ones a smartphone can't help.</h1>
-        <p class="lede">At the Kumbh Mela, the world's largest gathering, an 80-year-old grandmother who can't read and has no phone gets separated from her grandson. Volunteers write her story by hand; ten desks can't see each other's notes; at peak hours the network slows to a crawl. <b style="font-weight:600">Mela Milap reunites her with or without internet.</b></p>
+        <div class="lp-kick">Kumbh Mela, India · the world's biggest crowd</div>
+        <h1>Lost in a crowd of 660 million. <em>Found by one laptop,</em> with no internet.</h1>
+        <p class="lp-lede">The lost-and-found desk's laptop runs <b>Gemini Nano on-device</b> and <b>lends it to every cheap phone nearby</b> over local Wi-Fi. Volunteers scan a wristband or a pilgrim's beacon, the desk finds the family, and the loudspeaker calls them in Hindi.</p>
+        <div class="lp-ctas">
+          <a class="btn btn-primary" href="desk.html"><i data-ic="radar" data-size="18"></i>Open the live desk</a>
+          <a class="btn btn-ghost" href="#how">How it works <i data-ic="arrow" data-size="16"></i></a>
+          <a class="btn btn-ghost" href="https://github.com/spacenos-cto/mela-milap" target="_blank" rel="noopener">Code on GitHub</a>
+        </div>
       </div>
-      <figure class="radar-fig">
-        <div class="scope"><canvas id="radar"></canvas></div>
-        <figcaption id="radarCap">Live simulation: reports from pilgrims and volunteers hop to the desk at the centre.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section style="padding-top:0; border-bottom:0">
-    <div class="stats">
-      <div class="stat"><div class="v">66 cr</div><div class="k">visits (660 million) to the 2025 Maha Kumbh, in 45 days</div><div class="src">UP government / PIB estimate</div></div>
-      <div class="stat"><div class="v">50,000+</div><div class="k">people separated from family, then reunited</div><div class="src">UP government, Feb 2025</div></div>
-      <div class="stat"><div class="v">35,083</div><div class="k">of them through 10 digital lost-and-found desks</div><div class="src">UP Police / UP government</div></div>
-      <div class="stat"><div class="v em">&minus;40%</div><div class="k">5G speed on peak bathing days, even after hundreds of extra towers</div><div class="src">Ookla, Jan 2025</div></div>
-    </div>
-    <p class="hint" style="margin-top:16px">Next: the Simhastha Kumbh at Nashik–Trimbakeshwar (Oct 2026 – Sep 2027) expects 3 to 20 crore pilgrims, at a new site whose network has to be built up again. The same problem appears at the Hajj, stadium evacuations, festivals, floods and earthquakes.</p>
-  </section>
-
-  <!-- II. How it works -->
-  <section>
-    <div class="kicker">How it works</div>
-    <h2 class="h1" style="margin:12px 0 26px; font-size:clamp(34px,5vw,65px)">Four steps. No internet in any of them.</h2>
-    <div class="cols4">
-      <div class="col"><span class="num">I.</span><span class="tile"><i data-ic="qr" data-size="20"></i></span><h3>A wristband at the gate</h3><p>Families put a QR band on children and elders as they enter. They keep a family card with a secret 4-digit reunion code.</p></div>
-      <div class="col"><span class="num">II.</span><span class="tile"><i data-ic="beacon" data-size="20"></i></span><h3>Any phone becomes a beacon</h3><p>Anyone can report "I lost someone", "I found someone" or "I am lost". The phone shows a code; the nearest volunteer scans it and <b style="font-weight:600">carries it</b> to the desk.</p></div>
-      <div class="col"><span class="num">III.</span><span class="tile"><i data-ic="chip" data-size="20"></i></span><h3>The desk lends its AI</h3><p>One laptop at the lost-and-found desk runs Google's Gemini Nano inside Chrome. Cheap volunteer phones borrow it over local Wi-Fi to read messy notes in Hindi, Awadhi, Bhojpuri or English.</p></div>
-      <div class="col"><span class="num">IV.</span><span class="tile"><i data-ic="check" data-size="20"></i></span><h3>Match, announce, hand over</h3><p>Simple, auditable rules find the match and show why. The desk announces it on the loudspeaker in Hindi, and the person goes home only with the family's code.</p></div>
-    </div>
-  </section>
-
-  <!-- III. One story -->
-  <section>
-    <div class="story">
-      <div class="stack" style="gap:18px">
-        <div class="kicker">One reunion, step by step</div>
-        <h2 class="h1" style="font-size:clamp(32px,4.4vw,56px)">Kamla, 80, from Bahraich.</h2>
-        <p class="say">"Main Kamla, 80 saal, Bahraich se. Laal saree. Pota Sunil ke saath aayi thi."<br><span style="font-size:17px; color:var(--charcoal)">"I'm Kamla, 80, from Bahraich. Red saree. I came with my grandson Sunil."</span></p>
-      </div>
-      <div class="loop" aria-live="polite">
-        <div class="track" id="track"></div>
-        <div class="msg" id="loopMsg"></div>
-        <div class="small muted" id="loopSub"></div>
+      <div class="lp-shot">
+        <div class="lp-laptop"><img src="landing/d-radar.jpg" alt="The desk laptop: a live radar of nearby phones borrowing its Gemini Nano" /></div>
+        <div class="lp-base"></div>
+        <div class="lp-phone"><img src="landing/p-volunteer.jpg" alt="A volunteer phone: likely match found for wristband MM-Z6EBN" /></div>
+        <span class="lp-tagpill">Gemini Nano · on-device</span>
       </div>
     </div>
-  </section>
-
-  <!-- IV. Screens -->
-  <section>
-    <div class="kicker">The product</div>
-    <h2 class="h1" style="margin:12px 0 26px; font-size:clamp(34px,5vw,65px)">Four screens, one job.</h2>
-    <div class="gallery">
-      <figure class="g-wide"><img src="landing/desk-matches.jpg" alt="Desk screen listing possible reunions with reasons" loading="lazy" /><figcaption><b>The desk.</b> Every possible reunion, with the reasons in plain words. Marked "likely" only when a name also matches.</figcaption></figure>
-      <figure class="g-tall"><img src="landing/pilgrim-beacon.jpg" alt="Pilgrim phone showing a beacon QR code" loading="lazy" /><figcaption><b>The beacon.</b> A pilgrim's phone with no signal turns the report into a code.</figcaption></figure>
-      <figure class="g-tall" style="grid-column: span 2"><img src="landing/volunteer-match.jpg" alt="Volunteer phone showing a likely match" loading="lazy" /><figcaption><b>The volunteer.</b> Scans, carries, gets the answer.</figcaption></figure>
-      <figure class="g-third"><img src="landing/gate-wristband.jpg" alt="Entry gate page with a printable wristband and family card" loading="lazy" /><figcaption><b>The gate.</b> Wristband plus family card with the reunion code.</figcaption></figure>
-      <figure class="g-third"><img src="landing/speaker-announcement.jpg" alt="Full-screen Hindi loudspeaker announcement" loading="lazy" /><figcaption><b>The speaker.</b> A Hindi announcement, written and read aloud offline.</figcaption></figure>
-      <figure class="g-third"><img src="landing/handover-code-check.jpg" alt="Reunion code check before handover" loading="lazy" /><figcaption><b>The handover.</b> A wrong code stops it: no child goes home with a stranger.</figcaption></figure>
+    <div class="lp-facts">
+      <div class="lp-fact"><div class="v">660M</div><div class="k">visits to the 2025 Maha Kumbh, in 45 days</div><div class="s">UP government / PIB</div></div>
+      <div class="lp-fact"><div class="v">50,000+</div><div class="k">people lost, then reunited by desks still run on paper</div><div class="s">UP government, Feb 2025</div></div>
+      <div class="lp-fact"><div class="v em">&minus;40%</div><div class="k">mobile 5G speed on peak bathing days</div><div class="s">Ookla, Jan 2025</div></div>
+      <div class="lp-fact"><div class="v em">74%</div><div class="k">families confidently matched with Nano, vs 60% by code alone</div><div class="s">Our test: 50 pairs + 15 decoys, synthetic</div></div>
     </div>
   </section>
 
-  <!-- V. Proof -->
-  <section>
-    <div class="proof">
-      <div class="stack" style="gap:18px">
-        <div class="kicker">Measured, not claimed</div>
-        <h2 class="h1" style="font-size:clamp(32px,4.4vw,56px)">On-device AI lets the desk act on 7 more families out of 50.</h2>
-        <p class="lede">We tested 50 lost/found pairs plus 15 look-alike decoys, written in mixed Hindi, Awadhi, Bhojpuri and English, on a real laptop's Gemini Nano. Same matching rules every time; only the reader changes.</p>
-        <table class="lp-t">
-          <thead><tr><th>Reader</th><th>Likely &amp; right</th><th>Wrong but "likely"</th><th>Time per note</th></tr></thead>
-          <tbody>
-            <tr><td>Word rules only</td><td class="n">30</td><td class="n">0</td><td>under 1 ms</td></tr>
-            <tr class="hl"><td>Gemini Nano + rules</td><td class="n">37</td><td class="n">0</td><td>5.2 s median</td></tr>
-          </tbody>
-        </table>
-        <p class="hint">Synthetic notes written by the team; the rest needed a person to check. Full method and failures: STUDY.md.</p>
+  <!-- Screen 2: how it works -->
+  <section class="lp-how" id="how">
+    <div>
+      <div class="lp-kick">How it works</div>
+      <h2>Four steps. <em>None of them needs the internet.</em></h2>
+    </div>
+    <div class="lp-steps">
+      <div class="lp-step"><div class="lp-pic"><span class="n">I.</span><img src="landing/gate.jpg" alt="Wristband and family card with reunion code" /></div>
+        <h3>A wristband at the gate</h3><p>Elders and kids get a QR band. The family keeps a card with a 4-digit reunion code.</p></div>
+      <div class="lp-step"><div class="lp-pic ph"><span class="n">II.</span><img src="landing/p-beacon.jpg" alt="Pilgrim phone showing a live beacon QR" /></div>
+        <h3>Any phone becomes a beacon</h3><p>"I lost someone", "I found someone" or "I am lost". No signal? It shows a code to scan.</p></div>
+      <div class="lp-step"><div class="lp-pic ph"><span class="n">III.</span><img src="landing/p-volunteer.jpg" alt="Volunteer phone carrying a report to the desk" /></div>
+        <h3>Volunteers borrow the desk's AI</h3><p>A cheap phone carries the report to the desk and uses the laptop's Gemini Nano over Wi-Fi.</p></div>
+      <div class="lp-step"><div class="lp-pic fill"><span class="n">IV.</span><img src="landing/d-match-zoom.jpg" alt="Desk showing a likely match with reasons" /></div>
+        <h3>Match, announce, hand over</h3><p>The desk shows why it matched, calls the family in Hindi, and checks their code.</p></div>
+    </div>
+    <div class="lp-safe">
+      <div><b>0 wrong "likely" matches</b>"Likely" needs a name clue. Look-alikes go to a person to check.</div>
+      <div><b>AI fills gaps, never vetoes</b>Plain code reads first; Nano's guesses can add evidence but never cancel a match.</div>
+      <div><b>Hybrid, by signal</b>Own Nano → the desk's Nano → cloud Gemini when online → an offline queue.</div>
+    </div>
+    <div class="lp-try">
+      <div class="lp-links">
+        <a class="btn btn-primary" href="desk.html">Desk</a>
+        <a class="btn btn-ghost" href="sos.html">Pilgrim beacon</a>
+        <a class="btn btn-ghost" href="index.html">Volunteer</a>
+        <a class="btn btn-ghost" href="band.html">Gate wristband</a>
       </div>
-      <div class="stack" style="gap:18px">
-        <div class="kicker">What we changed after failing</div>
-        <ul class="plain">
-          <li>Asking Nano for exact fields took 19 s per note and it made things up (a woman marked male, a saree colour that wasn't there). <b style="font-weight:600">Now plain rules read first and Nano only fills gaps.</b></li>
-          <li>Nano's guesses blocked two real matches. <b style="font-weight:600">Now a model's guess can add evidence but never cancel a match.</b></li>
-          <li>Two look-alikes were marked "likely". <b style="font-weight:600">Now "likely" needs a matching name.</b> Safety over speed.</li>
-          <li>Wristbands remove guessing entirely: <b style="font-weight:600">same band = same person</b>, no AI needed.</li>
-        </ul>
-        <div class="kicker" style="margin-top:12px">Privacy and safety</div>
-        <ul class="plain">
-          <li>No face photos. Reports stay on the desk; they go to the cloud only to match across desks when signal returns.</li>
-          <li>A 4-digit code from the family card is required before anyone is handed over.</li>
-        </ul>
-      </div>
+      <p class="lp-note">Best in Chrome with Gemini Nano on. Without it, notes are read by word rules and everything else still works. All names are made up.</p>
     </div>
-  </section>
-
-  <!-- VI. Built with -->
-  <section>
-    <div class="kicker">Built with</div>
-    <div class="stack-tags" style="margin-top:14px">
-      <span class="em">Firebase AI Logic · on-device + cloud</span><span class="em">Gemini Nano in Chrome (Prompt API)</span><span>Cloud Gemini, only when online</span>
-      <span>Cloud Firestore · offline queue</span><span>Firebase App Check</span><span>WebRTC + QR, no server</span><span>Offline web app · works in any phone browser</span>
-    </div>
-    <p class="lede" style="margin-top:18px">Each report goes to the best reader available: this phone's own AI, then the desk's borrowed AI over local Wi-Fi, then cloud AI when there's signal, otherwise it waits on the phone and sends itself later.</p>
-  </section>
-
-  <!-- VII. Words -->
-  <section>
-    <div class="kicker">Words you'll see</div>
-    <dl class="gloss">
-      <div><dt>Kumbh Mela</dt><dd>A Hindu pilgrimage held every few years on India's rivers. The 2025 one in Prayagraj drew an estimated 660 million visits.</dd></div>
-      <div><dt>Khoya-Paya</dt><dd>"Lost-found": the official lost-and-found desks at the Mela, run by police and volunteers.</dd></div>
-      <div><dt>Borrowed AI</dt><dd>A phone with no on-device AI sends its text to a nearby laptop that has one, over local Wi-Fi. No internet involved.</dd></div>
-    </dl>
-  </section>
-
-  <!-- VIII. Try it -->
-  <section id="try" style="border-bottom:0">
-    <div class="kicker">Try it</div>
-    <h2 class="h1" style="margin:12px 0 22px; font-size:clamp(34px,5vw,65px)">Open the four screens.</h2>
-    <div class="try">
-      <a href="desk.html"><span class="t">Desk <i data-ic="arrow" data-size="22"></i></span><span class="s">Press "Reset to clean demo" in Tools, then add a family's report.</span></a>
-      <a href="sos.html"><span class="t">Beacon <i data-ic="arrow" data-size="22"></i></span><span class="s">Be a pilgrim: "I am lost".</span></a>
-      <a href="index.html"><span class="t">Volunteer <i data-ic="arrow" data-size="22"></i></span><span class="s">Scan beacons and wristbands, carry them to the desk.</span></a>
-      <a href="band.html"><span class="t">Gate <i data-ic="arrow" data-size="22"></i></span><span class="s">Make a wristband and a family card.</span></a>
-    </div>
-    <p class="hint" style="margin-top:18px">Best in Chrome on a laptop with Gemini Nano enabled. Without it, reports are read with word rules and everything else still works. All names and reports are made up.</p>
   </section>
 </main>
-<footer class="lp"><p class="foot">Mela Milap · open-source prototype (Apache-2.0) · built for India's Kumbh Mela, useful for any crowd</p></footer>
-<script type="module" src="src/landing.js"></script>
+<script type="module">import { hydrateIcons } from "./src/icons.js"; hydrateIcons();</script>
 </body>
 </html>

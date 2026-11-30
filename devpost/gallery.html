@@ -2,86 +2,89 @@
 <html><head><meta charset="utf-8">
 <style>
 @font-face { font-family: "Bodoni Moda"; src: url(../app/fonts/bodoni-moda-latin-900-normal.woff2); font-weight: 900; }
+@font-face { font-family: "Bodoni Moda"; src: url(../app/fonts/bodoni-moda-latin-700-normal.woff2); font-weight: 700; }
 @font-face { font-family: "Bodoni Moda"; src: url(../app/fonts/bodoni-moda-latin-400-italic.woff2); font-weight: 400; font-style: italic; }
 @font-face { font-family: "Source Serif 4"; src: url(../app/fonts/source-serif-4-latin-600-normal.woff2); font-weight: 600; }
 @font-face { font-family: "Source Serif 4"; src: url(../app/fonts/source-serif-4-latin-400-normal.woff2); font-weight: 400; }
 @font-face { font-family: "Pirata One"; src: url(../app/fonts/pirata-one-latin-400-normal.woff2); }
+:root { --ink: #1d1d1b; --par: #e2dedb; --bone: #cdc6be; --char: #9b958e; --em: #c03f13; --em2: #e0592a; }
 * { margin: 0; box-sizing: border-box; }
-body { width: 1200px; height: 800px; background: #e2dedb; color: #1d1d1b; overflow: hidden; position: relative; font-family: "Source Serif 4", serif; }
-.bar { position: absolute; left: 0; right: 0; top: 0; height: 72px; background: #1d1d1b; color: #e2dedb; display: flex; align-items: center; justify-content: space-between; padding: 0 56px; }
-.bar .mast { font-family: "Pirata One"; font-size: 40px; }
-.bar .step { font-size: 18px; letter-spacing: .18em; text-transform: uppercase; }
-.bar .step b { background: #c03f13; padding: 5px 11px; border-radius: 3px; font-weight: 600; margin-right: 10px; }
-.kicker { font-size: 20px; letter-spacing: .16em; text-transform: uppercase; color: #c03f13; font-weight: 600; white-space: nowrap; }
-h1 { font-family: "Bodoni Moda"; font-weight: 900; line-height: .98; margin-top: 14px; letter-spacing: -.01em; }
-h1 em { font-weight: 400; font-style: italic; color: #c03f13; }
-.rule { height: 3px; background: #1d1d1b; margin: 24px 0 20px; }
-p.sub { font-size: 28px; line-height: 1.3; }
-p.sub span { color: #69645f; }
-.frame { border: 3px solid #1d1d1b; border-radius: 8px; overflow: hidden; background: #e2dedb; }
-.frame img { display: block; width: 100%; }
-/* phone + side layouts: text left, picture right */
-.left { position: absolute; left: 56px; top: 132px; width: 590px; }
-.left h1 { font-size: 80px; }
-.phone { position: absolute; right: 110px; top: 112px; width: 330px; height: 660px; border: 12px solid #1d1d1b; border-radius: 12px; overflow: hidden; }
-.phone img { width: 100%; display: block; }
-.side { position: absolute; right: 56px; top: 150px; width: 460px; }
-/* wide layout: text top, picture below */
-.top { position: absolute; left: 56px; right: 56px; top: 104px; }
-.top h1 { font-size: 60px; }
-.top p.sub { font-size: 24px; margin-top: 10px; }
-.below { position: absolute; left: 56px; right: 56px; top: 318px; bottom: 40px; display: flex; justify-content: center; }
-.below .frame { height: 100%; }
-.below .frame img { height: 100%; width: auto; }
-/* stat */
-.stats { position: absolute; left: 56px; right: 56px; top: 330px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 28px; }
-.stat { border-top: 3px solid #1d1d1b; padding-top: 18px; }
-.stat .n { font-family: "Bodoni Moda"; font-weight: 900; font-size: 96px; line-height: 1; }
-.stat .n.e { color: #c03f13; }
-.stat .l { font-size: 24px; line-height: 1.3; margin-top: 10px; }
-.foot { position: absolute; left: 56px; bottom: 44px; font-size: 20px; color: #69645f; letter-spacing: .04em; }
-.radarbg { position: absolute; right: -200px; top: 90px; width: 900px; height: 900px; }
+body { width: 1200px; height: 800px; overflow: hidden; position: relative; background: var(--ink); color: var(--par); font-family: "Source Serif 4", serif; }
+body.light { background: var(--par); color: var(--ink); }
+.top { position: absolute; left: 60px; right: 60px; top: 40px; display: flex; justify-content: space-between; align-items: center; z-index: 2; }
+.mast { font-family: "Pirata One"; font-size: 34px; line-height: 1; }
+.chip { font: 600 15px "Source Serif 4"; letter-spacing: .16em; text-transform: uppercase; color: var(--par); background: var(--em); padding: 7px 12px; border-radius: 3px; }
+.rule { position: absolute; left: 60px; right: 60px; top: 96px; height: 1px; background: currentColor; opacity: .3; }
+.txt { position: absolute; left: 60px; top: 150px; width: 470px; z-index: 2; }
+.kick { font: 600 17px "Source Serif 4"; letter-spacing: .16em; text-transform: uppercase; color: var(--em2); }
+body.light .kick { color: var(--em); }
+h1 { font: 900 64px/.98 "Bodoni Moda"; letter-spacing: -.035em; margin-top: 16px; }
+h1 em { font-weight: 400; font-style: italic; color: var(--em2); }
+body.light h1 em { color: var(--em); }
+p.sub { font-size: 25px; line-height: 1.35; margin-top: 24px; color: var(--bone); }
+p.sub b { color: var(--par); font-weight: 600; }
+.laptop { position: absolute; border: 12px solid #0d0d0c; border-bottom-width: 16px; border-radius: 14px 14px 4px 4px; background: #0d0d0c; box-shadow: 0 30px 60px rgba(0,0,0,.45); }
+.laptop img { display: block; width: 100%; border-radius: 3px; }
+.laptop .base { position: absolute; left: -40px; right: -40px; bottom: -30px; height: 14px; background: #3a3936; border-radius: 0 0 14px 14px; }
+.phone { position: absolute; border: 9px solid #0d0d0c; border-radius: 26px; overflow: hidden; background: #0d0d0c; box-shadow: 0 30px 60px rgba(0,0,0,.5); }
+.phone img { display: block; width: 100%; border-radius: 17px; }
+.card { position: absolute; border-radius: 10px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,.45); background: var(--par); }
+.card img { display: block; width: 100%; }
+.glow { position: absolute; border-radius: 50%; background: radial-gradient(circle, rgba(192,63,19,.32), rgba(192,63,19,0) 65%); }
+.ring { position: absolute; border-radius: 50%; border: 1.5px solid rgba(226,222,219,.14); }
+.arrow { position: absolute; font: 400 italic 24px "Bodoni Moda"; color: var(--em2); }
+.stats { position: absolute; left: 60px; right: 60px; bottom: 80px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+.st { border-top: 2px solid currentColor; padding-top: 18px; }
+.st .v { font: 900 90px/.9 "Bodoni Moda"; letter-spacing: -.045em; }
+.st .v.e { color: var(--em); }
+.st .k { font-size: 23px; line-height: 1.3; margin-top: 12px; }
+.st .s { font-size: 16px; font-style: italic; color: #6f6a65; margin-top: 8px; }
 </style></head>
 <body>
 <div id="root"></div>
 <script>
-const S = "../video/film/assets/shots/";
+const L = "../app/landing/";
+const ring = (x, y, r) => `<div class="ring" style="left:${x - r}px;top:${y - r}px;width:${2 * r}px;height:${2 * r}px"></div>`;
+const rings = (x, y) => `<div class="glow" style="left:${x - 320}px;top:${y - 320}px;width:640px;height:640px"></div>` + ring(x, y, 180) + ring(x, y, 300) + ring(x, y, 420);
 const CARDS = [
-  { layout: "side", step: "Step 1 of 4", img: "gate.png", kicker: "Entry gate",
-    h: "Every pilgrim gets a <em>wristband.</em>", p: "The family keeps a card with a reunion code. <span>Grandma needs no phone at all.</span>" },
-  { layout: "phone", step: "Step 2 of 4", img: "beacon-live.png", kicker: "Anyone in the crowd",
-    h: "No internet? Raise a <em>beacon.</em>", p: "“I lost someone”, “I found someone alone” or “I am lost”. <span>It becomes a QR code any volunteer can scan.</span>" },
-  { layout: "phone", step: "Step 3 of 4", img: "volunteer-carry.png", kicker: "Volunteer phone",
-    h: "A cheap phone <em>borrows</em> the desk's AI.", p: "It reaches the laptop's Gemini Nano over local Wi-Fi, <span>hopping phone to phone if needed.</span>" },
-  { layout: "wide", step: "Step 4 of 4", img: "desk-match.png", kicker: "The desk laptop",
-    h: "The desk finds the <em>family.</em>", p: "Plain code reads the note, on-device Gemini Nano fills the gaps, <span>and every reason for the match is shown.</span>", cropBottom: 7 },
-  { layout: "wide", step: "Live", img: "desk-hero-live.png", kicker: "The desk radar",
-    h: "Every phone in range, <em>on one screen.</em>", p: "Each ping is a phone borrowing the desk's Nano. <span>One laptop thinks for the whole crowd.</span>" },
-  { layout: "wide", step: "Speaker", img: "announce.png", kicker: "Out loud, in Hindi",
-    h: "A match is <em>announced</em> on the speaker.", p: "For the people a smartphone can't help. <span>Hindi and English, with a chime.</span>", crop: true },
-  { layout: "wide", step: "Safety", img: "handover-wrong.png", kicker: "Handover check",
-    h: "Wrong reunion code? <em>No handover.</em>", p: "AI suggests. A person decides. <span>The family's code is the final key.</span>" },
-  { layout: "stat", step: "Proof", kicker: "Tested on 50 lost/found pairs + 15 look-alike decoys",
-    h: "Nano + code beats <em>code alone.</em>" },
+  { chip: "Gemini Nano · on-device", kick: "Kumbh Mela, India", h: "Lost in a crowd of 660 million. <em>Found by one laptop.</em>",
+    p: "The desk's Gemini Nano, <b>lent to every phone nearby</b>, with no internet.",
+    art: rings(870, 430) + `<div class="laptop" style="left:620px;top:200px;width:540px"><img src="${L}d-radar.jpg"><div class="base"></div></div>
+      <div class="phone" style="left:560px;top:330px;width:200px"><img src="${L}p-volunteer.jpg"></div>` },
+  { light: true, chip: "The problem", stats: "problem", kick: "The world's biggest crowd", h: "The people who get lost are the ones <em>a smartphone can't help.</em>" },
+  { chip: "Step 1 of 4", kick: "At the entry gate", h: "Every elder and kid gets a <em>wristband.</em>",
+    p: "The family keeps a card with a <b>4-digit reunion code</b>. Grandma needs no phone.",
+    art: rings(870, 440) + `<div class="card" style="left:630px;top:190px;width:500px;transform:rotate(-2deg)"><img src="${L}gate.jpg"></div>` },
+  { chip: "Step 2 of 4", kick: "Anyone in the crowd", h: "No signal? Your phone becomes a <em>beacon.</em>",
+    p: "“I lost someone” or “I am lost” becomes <b>a code any volunteer can scan</b>.",
+    art: rings(870, 450) + `<div class="phone" style="left:730px;top:140px;width:290px"><img src="${L}p-beacon.jpg"></div>` },
+  { chip: "Step 3 of 4", kick: "Borrow-a-Nano", h: "A cheap phone <em>borrows</em> the desk's AI.",
+    p: "It sends the note to the desk laptop over <b>local Wi-Fi</b>. The laptop's Gemini Nano reads it.",
+    art: rings(900, 420) + `<div class="laptop" style="left:670px;top:190px;width:490px"><img src="${L}d-radar.jpg"><div class="base"></div></div>
+      <div class="phone" style="left:570px;top:300px;width:190px"><img src="${L}p-volunteer.jpg"></div>
+      <div class="arrow" style="left:800px;top:600px">phone &rarr; Wi-Fi &rarr; desk&rsquo;s Nano</div>` },
+  { chip: "Step 4 of 4", kick: "The desk", h: "The desk finds the family, <em>and shows why.</em>",
+    p: "Plain code reads first, <b>Nano fills the gaps</b>, and every reason for the match is listed.",
+    art: rings(880, 430) + `<div class="card" style="left:590px;top:220px;width:570px"><img src="${L}d-match-zoom.jpg"></div>` },
+  { chip: "Out loud", kick: "The loudspeaker", h: "A match is announced <em>in Hindi.</em>",
+    p: "For the people a smartphone can't help, <b>written and read aloud offline</b>.",
+    art: rings(880, 430) + `<div class="card" style="left:580px;top:220px;width:580px;background:#1d1d1b;border:1.5px solid #3a3936"><img src="announce.jpg"></div>` },
+  { chip: "Safety", kick: "The handover", h: "Wrong code? <em>No handover.</em>",
+    p: "AI suggests, a person decides, and <b>the family's code is the final key</b>.",
+    art: rings(880, 430) + `<div class="card" style="left:640px;top:170px;width:500px"><img src="handover.jpg"></div>` },
+  { light: true, chip: "Measured", stats: "proof", kick: "50 lost/found pairs + 15 look-alike decoys", h: "Nano + code <em>beats code alone.</em>" },
 ];
+const STATS = {
+  problem: [["660M", "visits to the 2025 Maha Kumbh, in 45 days", "UP government / PIB", ""], ["50,000+", "people lost, then reunited by desks still run on paper", "UP government, 2025", ""], ["−40%", "mobile 5G speed on peak bathing days", "Ookla, Jan 2025", "e"]],
+  proof: [["74%", "families confidently matched with Nano + code (37 of 50)", "Gemini Nano in Chrome, on-device", "e"], ["60%", "with plain code alone (30 of 50)", "Same matching rules", ""], ["0", "wrong matches marked “likely”, in every run", "Failures published in STUDY.md", "e"]],
+};
 const n = +new URLSearchParams(location.search).get("n") || 1;
 const c = CARDS[n - 1];
-const bar = `<div class="bar"><div class="mast">Mela Milap</div><div class="step"><b>${c.step}</b>Borrow-a-Nano</div></div>`;
-let body = "";
-if (c.layout === "phone") body = `<div class="left"><div class="kicker">${c.kicker}</div><h1>${c.h}</h1><div class="rule"></div><p class="sub">${c.p}</p></div><div class="phone"><img src="${S + c.img}"></div>`;
-if (c.layout === "side") body = `<div class="left" style="width:560px"><div class="kicker">${c.kicker}</div><h1>${c.h}</h1><div class="rule"></div><p class="sub">${c.p}</p></div><div class="side frame"><img src="${S + c.img}"></div>`;
-if (c.layout === "wide") {
-  const fs = c.crop ? ' style="width:880px;height:425px;align-self:flex-start"' : c.cropBottom ? ` style="height:auto;align-self:flex-start;max-height:100%"` : "";
-  const is = c.crop ? ' style="width:100%;height:auto"' : c.cropBottom ? ` style="width:auto;height:440px;margin-bottom:-${c.cropBottom * 4.4}px"` : "";
-  body = `<div class="top"><div class="kicker">${c.kicker}</div><h1>${c.h}</h1><p class="sub">${c.p}</p></div><div class="below"><div class="frame"${fs}><img src="${S + c.img}"${is}></div></div>`;
-}
-if (c.layout === "stat") body = `<div class="top"><div class="kicker">${c.kicker}</div><h1 style="font-size:76px">${c.h}</h1></div>
-  <div class="stats">
-    <div class="stat"><div class="n e">74%</div><div class="l">families matched with confidence by <b>Nano + code</b> (37 of 50)</div></div>
-    <div class="stat"><div class="n">60%</div><div class="l">by plain code alone<br>(30 of 50)</div></div>
-    <div class="stat"><div class="n e">0</div><div class="l">wrong matches marked “strong”, in every run</div></div>
-  </div>
-  <div class="foot">Synthetic test set. Failures published in STUDY.md, including the run where Nano made things worse.</div>`;
-document.getElementById("root").innerHTML = bar + body;
+if (c.light) document.body.classList.add("light");
+let html = `<div class="top"><div class="mast">Mela Milap</div><div class="chip">${c.chip}</div></div><div class="rule"></div>`;
+if (c.stats) html += `<div class="txt" style="width:1080px"><div class="kick">${c.kick}</div><h1 style="font-size:66px">${c.h}</h1></div>
+    <div class="stats">${STATS[c.stats].map(([v, k, s, e]) => `<div class="st"><div class="v ${e}">${v}</div><div class="k">${k}</div><div class="s">${s}</div></div>`).join("")}</div>`;
+else html += (c.art || "") + `<div class="txt"><div class="kick">${c.kick}</div><h1>${c.h}</h1><p class="sub">${c.p}</p></div>`;
+document.getElementById("root").innerHTML = html;
 </script>
 </body></html>
